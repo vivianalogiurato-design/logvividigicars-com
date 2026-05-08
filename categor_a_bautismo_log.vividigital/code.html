@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#eef5f7",
+                        "surface-container": "#e8eff1",
+                        "on-primary-fixed-variant": "#5a00c6",
+                        "inverse-primary": "#d2bbff",
+                        "surface-dim": "#d4dbdd",
+                        "on-secondary-fixed-variant": "#8c1520",
+                        "on-secondary-fixed": "#410006",
+                        "primary": "#630ed4",
+                        "on-surface": "#161d1f",
+                        "inverse-on-surface": "#ebf2f4",
+                        "primary-container": "#7c3aed",
+                        "background": "#f4fafd",
+                        "surface-bright": "#f4fafd",
+                        "on-error-container": "#93000a",
+                        "secondary": "#ae2f34",
+                        "on-background": "#161d1f",
+                        "secondary-fixed": "#ffdad8",
+                        "primary-fixed": "#eaddff",
+                        "on-secondary-container": "#6d0010",
+                        "tertiary-fixed": "#7cf6ec",
+                        "error": "#ba1a1a",
+                        "surface": "#f4fafd",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#ff6b6b",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#ede0ff",
+                        "on-tertiary-fixed": "#00201e",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#7ff9ef",
+                        "surface-container-highest": "#dde4e6",
+                        "on-tertiary-fixed-variant": "#00504c",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed": "#25005a",
+                        "secondary-fixed-dim": "#ffb3b0",
+                        "surface-tint": "#732ee4",
+                        "outline": "#7b7487",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#5dd9d0",
+                        "tertiary-container": "#00736d",
+                        "tertiary": "#005854",
+                        "primary-fixed-dim": "#d2bbff",
+                        "on-surface-variant": "#4a4455",
+                        "surface-variant": "#dde4e6",
+                        "surface-container-high": "#e2e9ec",
+                        "outline-variant": "#ccc3d8",
+                        "inverse-surface": "#2b3234"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "base": "8px",
+                        "xl": "80px",
+                        "md": "24px",
+                        "lg": "48px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "xs": "4px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Plus Jakarta Sans"],
+                        "h2": ["Noto Serif"],
+                        "cta": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "h3": ["Noto Serif"],
+                        "h1": ["Noto Serif"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                        "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(124, 58, 237, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-white/70 backdrop-blur-lg border-b border-purple-100/20 shadow-sm">
+<div class="flex justify-between items-center h-20 px-6 max-w-[1200px] mx-auto">
+<a class="text-xl font-bold tracking-tight text-purple-600 italic" href="#">log.vividigital</a>
+<nav class="hidden md:flex gap-8">
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-purple-500 transition-all duration-300" href="#">Baby Shower</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-purple-500 transition-all duration-300" href="#">Wedding</a>
+<a class="text-purple-600 border-b-2 border-purple-600 pb-1 font-semibold transition-all duration-300" href="#">Religious</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-purple-500 transition-all duration-300" href="#">Birthdays</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="transition-all duration-300 hover:opacity-80 scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-slate-900" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button class="transition-all duration-300 hover:opacity-80 scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-slate-900" data-icon="person">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative py-20 px-6 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-20" data-alt="A serene and sacred background image featuring soft-focus white flowers and delicate lace fabrics under warm, golden morning light. The atmosphere is peaceful and ethereal, with subtle lens flares creating a dreamy, celestial mood suitable for a baptism ceremony. The color palette is dominated by creams, whites, and very pale lavender tones, ensuring a high-end light-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYiDzqikVyNnYpZECKYil4zloRvrbloei9qBgOOLjcSWOmx4Osc8X3kxPznbLTLi4Xw_nNbuqAK-wKiIavDK4cBVIHzQrU1rFokRRNCV0JRcRnpeCTFpQCvsvegVaXPkldTbtMC2jvdEH2v4NeGcYfqDifkHKFoYHBr7R5oZKP-8Fm5i3-Sze91KpTPE5zOAgvPFr2a53YVs6-MlhyrB6Mt0L4QOmNy0DS6Qy7q3eG1A6hS4GU_qcIyRcZLTLfyAGJeIwA2bPi"/>
+</div>
+<div class="relative z-10 max-w-[1200px] mx-auto text-center">
+<span class="font-label-sm text-primary uppercase tracking-widest mb-4 block">Celebraciones Sagradas</span>
+<h1 class="font-h1 text-on-surface mb-6">Invitaciones de Bautismo</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Diseños delicados y elegantes para el primer gran sacramento de tu pequeño. Personaliza cada detalle fácilmente en Canva.
+                </p>
+</div>
+</section>
+<!-- Canva Alert Banner -->
+<div class="max-w-[1200px] mx-auto px-6 mb-lg">
+<div class="bg-primary-container/10 border border-primary-container/20 rounded-xl p-6 flex flex-col md:flex-row items-center gap-6">
+<div class="bg-primary-container text-on-primary-container p-3 rounded-lg">
+<span class="material-symbols-outlined text-3xl" data-icon="auto_fix_high">auto_fix_high</span>
+</div>
+<div class="flex-grow text-center md:text-left">
+<h3 class="font-h3 text-primary mb-1">Edición Instantánea en Canva</h3>
+<p class="font-body-md text-on-surface-variant">Nuestras plantillas son 100% editables. Cambia textos, fotos y colores en minutos desde cualquier dispositivo, sin necesidad de software complejo.</p>
+</div>
+<div class="shrink-0">
+<button class="font-cta bg-primary text-on-primary px-8 py-3 rounded-full hover:shadow-lg transition-all duration-300">Ver Tutorial</button>
+</div>
+</div>
+</div>
+<!-- Filters & Grid -->
+<section class="max-w-[1200px] mx-auto px-6 pb-xl">
+<!-- Filter Pills -->
+<div class="flex flex-wrap items-center justify-center gap-sm mb-lg">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-label-sm border border-primary transition-all">Todos los Estilos</button>
+<button class="px-6 py-2 rounded-full bg-white text-on-surface-variant font-label-sm border border-outline-variant hover:border-primary hover:text-primary transition-all">Clásico y Sacro</button>
+<button class="px-6 py-2 rounded-full bg-white text-on-surface-variant font-label-sm border border-outline-variant hover:border-primary hover:text-primary transition-all">Floral Acuarela</button>
+<button class="px-6 py-2 rounded-full bg-white text-on-surface-variant font-label-sm border border-outline-variant hover:border-primary hover:text-primary transition-all">Minimalista Moderno</button>
+<button class="px-6 py-2 rounded-full bg-white text-on-surface-variant font-label-sm border border-outline-variant hover:border-primary hover:text-primary transition-all">Con Foto</button>
+</div>
+<!-- Product Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-gutter">
+<!-- Card 1 -->
+<div class="group relative bg-white border border-purple-100/30 rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-300">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A premium vertical baptism invitation template featuring a gold-leaf cross at the top, surrounded by delicate hand-painted watercolor eucalyptus leaves. The typography is a mix of elegant serif and handwritten script. The card is presented on a minimalist white stone surface with soft shadows, embodying a sacred and sophisticated aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHIX28hvdMl6-WRxS4-SskEzRjVPCcepJy7zLiC-BEr2QZpzZ4egRYPIqZnW9eH55eaCXobZNj5XN0mSoUjSp7cClVG1Lkrv4m1SLr774Jh0deBpM9S1gzn54LuLaZD2JxF_XCxi0MuPM-3zzfoMNdHcUY58GCzSej_qkMameu6qoqJsTB34bR9HkNeHD9AFpd0peuv4z0X6vNE3cwlxg9Oivdxw3LYYUQ7JFLUNauYJNEC44DA5xTVQHX_wf9mn_o8F_JiMNQ"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-container text-on-tertiary-container text-[10px] uppercase font-bold tracking-widest px-3 py-1 rounded-full shadow-sm">Clásico</span>
+</div>
+<div class="absolute top-4 right-4 bg-secondary-container text-on-secondary-container w-14 h-14 rounded-full flex flex-col items-center justify-center font-bold shadow-lg border-2 border-white">
+<span class="text-[10px] leading-none">-15%</span>
+<span class="text-sm">OFF</span>
+</div>
+</div>
+<div class="p-6">
+<h4 class="font-h3 text-lg mb-2 text-on-surface">Cruz de Oro &amp; Eucalipto</h4>
+<div class="flex items-baseline gap-2 mb-4">
+<span class="text-2xl font-bold text-primary">$12.00</span>
+<span class="text-sm text-outline line-through">$15.00</span>
+</div>
+<p class="text-xs text-on-secondary-fixed-variant mb-4 italic font-medium">Extra 10% OFF pagando con Transferencia</p>
+<div class="flex flex-col gap-2">
+<button class="font-cta w-full py-3 bg-primary text-on-primary rounded-lg transition-transform active:scale-95">Comprar Ahora</button>
+<button class="font-cta w-full py-3 bg-white border border-outline-variant text-on-surface-variant rounded-lg hover:bg-surface-container transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="edit">edit</span> Editar en Canva
+                            </button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative bg-white border border-purple-100/30 rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-300">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A modern and tender baptism invitation template featuring a soft pink and cream palette. It includes a placeholder for a baby's photo framed by a delicate circle of watercolor cherry blossoms. The design uses clean, spaced-out sans-serif typography for a minimalist yet heartwarming look, perfect for a little girl's celebration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT4shTYAx84FruKJlPVU1Kobf7pKOfjPrsOcUKIMZ12Q7XZoDR0IwbxylQ_FSWpCMyXqecTbynH0TjCFqpFrDZoFWF-1zLoTH323udj5MiqPuZvy7jYSHti6W87IX9oQ4bJ5yJbPmzR8qTMIvQd9vovS--MwoAMrO4sgBLGu29m9l0Lhz2c_4a7iqHkR6AesYX7dHs68Qy6PZfSGpCOts9JSq3LW_ysdBSFpdpH8mrXYLNlpcDAC9FB1wwAhbtH4qHc-F3f-QO"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-container text-on-tertiary-container text-[10px] uppercase font-bold tracking-widest px-3 py-1 rounded-full shadow-sm">Floral</span>
+</div>
+</div>
+<div class="p-6">
+<h4 class="font-h3 text-lg mb-2 text-on-surface">Acuarela Rosa &amp; Cerezo</h4>
+<div class="flex items-baseline gap-2 mb-4">
+<span class="text-2xl font-bold text-primary">$10.00</span>
+</div>
+<p class="text-xs text-on-secondary-fixed-variant mb-4 italic font-medium">Extra 10% OFF pagando con Transferencia</p>
+<div class="flex flex-col gap-2">
+<button class="font-cta w-full py-3 bg-primary text-on-primary rounded-lg transition-transform active:scale-95">Comprar Ahora</button>
+<button class="font-cta w-full py-3 bg-white border border-outline-variant text-on-surface-variant rounded-lg hover:bg-surface-container transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="edit">edit</span> Editar en Canva
+                            </button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative bg-white border border-purple-100/30 rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-300">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A minimalist baptism invitation design featuring a single, fine-line illustration of a dove carrying an olive branch. The layout is spacious with elegant typography centered in the lower third. The card uses a soft blue and beige color palette, conveying a sense of peace and modern holiness. High-quality paper texture is visible in the preview." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdTmE9OCzDlxu4V820KcJmyL9VQy4CxPDtEgfEorgzR8mBDW5JCgAP_tzRh-ParLrq8w7cQU_ovztkVKMsHNLsqiD-NrOFO4e_UCjjq3bbKFN_F6SnkpkgXkf1--N4UU-exdr1l1yH3jNrxRa29g0-cvDGfyvFB0SdXfN_BDVFHDknPplMuRm5ttsBhOCpxVqbJs5w_M1ntZIIUC52jpzTRc8TsH8eY6PB5soZqsspBNO1pyNYeSLeiyw26AwPQCUsmHJ63-QQ"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-container text-on-tertiary-container text-[10px] uppercase font-bold tracking-widest px-3 py-1 rounded-full shadow-sm">Minimalista</span>
+</div>
+</div>
+<div class="p-6">
+<h4 class="font-h3 text-lg mb-2 text-on-surface">Paz Lineal Minimalista</h4>
+<div class="flex items-baseline gap-2 mb-4">
+<span class="text-2xl font-bold text-primary">$9.00</span>
+</div>
+<p class="text-xs text-on-secondary-fixed-variant mb-4 italic font-medium">Extra 10% OFF pagando con Transferencia</p>
+<div class="flex flex-col gap-2">
+<button class="font-cta w-full py-3 bg-primary text-on-primary rounded-lg transition-transform active:scale-95">Comprar Ahora</button>
+<button class="font-cta w-full py-3 bg-white border border-outline-variant text-on-surface-variant rounded-lg hover:bg-surface-container transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="edit">edit</span> Editar en Canva
+                            </button>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group relative bg-white border border-purple-100/30 rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-300">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An ornate, high-end religious invitation template with intricate laser-cut style borders and vintage floral patterns. The background is a cream parchment texture with deep navy blue and metallic silver accents. The central text field features formal calligraphic script, suitable for a more traditional and solemn baptism ceremony." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkhhVVLRbtgY2tvcnrn_wdhmcy5oKbh1sC7Jj0RFDpzbPB1RN7QyfVxpdITebe6qOpxaxTIi-ZYDGz8UE5-7_O19b0E81ZBLOTt0LWyefpUhhlMt8HH4miPsnAKLqm6LCrB5LffSt0A-FrloByZnrgjEdbY5mT3cGobbTVQbDRuJ9UT3dSpsclPaKFh6tZkmuxYNP7t-k5VM6kl8mY5UksKLFDOnJWgsmB-7hRCzUJhJb7t0_KJp2u4JTr2cchKvVUUkmGk7yP"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-container text-on-tertiary-container text-[10px] uppercase font-bold tracking-widest px-3 py-1 rounded-full shadow-sm">Sacro</span>
+</div>
+</div>
+<div class="p-6">
+<h4 class="font-h3 text-lg mb-2 text-on-surface">Vintage Ornamentado</h4>
+<div class="flex items-baseline gap-2 mb-4">
+<span class="text-2xl font-bold text-primary">$15.00</span>
+</div>
+<p class="text-xs text-on-secondary-fixed-variant mb-4 italic font-medium">Extra 10% OFF pagando con Transferencia</p>
+<div class="flex flex-col gap-2">
+<button class="font-cta w-full py-3 bg-primary text-on-primary rounded-lg transition-transform active:scale-95">Comprar Ahora</button>
+<button class="font-cta w-full py-3 bg-white border border-outline-variant text-on-surface-variant rounded-lg hover:bg-surface-container transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="edit">edit</span> Editar en Canva
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Trust Section -->
+<section class="bg-surface-container-high py-xl">
+<div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-lg items-center">
+<div>
+<h2 class="font-h2 text-on-surface mb-4">¿Buscas algo personalizado?</h2>
+<p class="font-body-lg text-on-surface-variant mb-8">Suscríbete para recibir plantillas gratuitas mensuales y descuentos exclusivos en nuevas colecciones.</p>
+<form class="flex gap-4">
+<input class="flex-grow px-6 py-3 rounded-full border border-outline-variant focus:border-primary outline-none transition-all" placeholder="Tu correo electrónico" type="email"/>
+<button class="font-cta bg-primary text-on-primary px-8 py-3 rounded-full hover:bg-primary-container transition-all">Unirme</button>
+</form>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="glass-card p-6 rounded-xl text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-2" data-icon="verified">verified</span>
+<h4 class="font-cta text-on-surface">Calidad Canva</h4>
+<p class="text-xs text-on-surface-variant">Archivos de alta resolución listos para imprimir.</p>
+</div>
+<div class="glass-card p-6 rounded-xl text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-2" data-icon="support_agent">support_agent</span>
+<h4 class="font-cta text-on-surface">Soporte 24/7</h4>
+<p class="text-xs text-on-surface-variant">Te ayudamos con cualquier duda en tu edición.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto py-12 bg-slate-50 border-t border-slate-200">
+<div class="max-w-[1200px] mx-auto px-8 grid grid-cols-1 md:grid-cols-3 gap-12 font-serif text-slate-600">
+<div>
+<h4 class="text-lg font-black text-slate-800 mb-4">log.vividigital</h4>
+<p class="text-slate-500 mb-6">Plantillas profesionales de Canva para los momentos que importan.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined hover:text-purple-600 cursor-pointer" data-icon="share">share</span>
+<span class="material-symbols-outlined hover:text-purple-600 cursor-pointer" data-icon="mail">mail</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-slate-800 mb-4">Explorar</h4>
+<ul class="space-y-2">
+<li><a class="text-slate-500 hover:text-purple-600 hover:underline transition-all duration-200" href="#">Bautismos</a></li>
+<li><a class="text-slate-500 hover:text-purple-600 hover:underline transition-all duration-200" href="#">Bodas</a></li>
+<li><a class="text-slate-500 hover:text-purple-600 hover:underline transition-all duration-200" href="#">Cumpleaños</a></li>
+<li><a class="text-slate-500 hover:text-purple-600 hover:underline transition-all duration-200" href="#">Primera Comunión</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-800 mb-4">Ayuda</h4>
+<ul class="space-y-2">
+<li><a class="text-slate-500 hover:text-purple-600 hover:underline transition-all duration-200" href="#">Contact Us</a></li>
+<li><a class="text-slate-500 hover:text-purple-600 hover:underline transition-all duration-200" href="#">Shipping Policy</a></li>
+<li><a class="text-slate-500 hover:text-purple-600 hover:underline transition-all duration-200" href="#">Terms of Service</a></li>
+<li><a class="text-slate-500 hover:text-purple-600 hover:underline transition-all duration-200" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-8 mt-12 pt-8 border-t border-slate-200 text-center">
+<p class="text-sm text-slate-400">© 2024 log.vividigital. Professional Canva Templates.</p>
+</div>
+</footer>
+</body></html>

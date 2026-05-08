@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#4a4455",
+                        "outline": "#7b7487",
+                        "on-tertiary-fixed": "#00201e",
+                        "on-tertiary-container": "#7ff9ef",
+                        "outline-variant": "#ccc3d8",
+                        "on-primary-fixed-variant": "#5a00c6",
+                        "surface-container-low": "#eef5f7",
+                        "primary-fixed-dim": "#d2bbff",
+                        "secondary": "#ae2f34",
+                        "primary": "#630ed4",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#410006",
+                        "surface-container": "#e8eff1",
+                        "secondary-fixed-dim": "#ffb3b0",
+                        "surface-tint": "#732ee4",
+                        "on-secondary-fixed-variant": "#8c1520",
+                        "on-secondary-container": "#6d0010",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#ff6b6b",
+                        "on-surface": "#161d1f",
+                        "background": "#f4fafd",
+                        "surface-dim": "#d4dbdd",
+                        "on-primary-container": "#ede0ff",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ffdad8",
+                        "tertiary": "#005854",
+                        "surface-container-high": "#e2e9ec",
+                        "surface-bright": "#f4fafd",
+                        "tertiary-fixed-dim": "#5dd9d0",
+                        "surface-container-highest": "#dde4e6",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#7c3aed",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#d2bbff",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#eaddff",
+                        "on-background": "#161d1f",
+                        "on-tertiary-fixed-variant": "#00504c",
+                        "surface-variant": "#dde4e6",
+                        "inverse-on-surface": "#ebf2f4",
+                        "tertiary-container": "#00736d",
+                        "on-primary-fixed": "#25005a",
+                        "inverse-surface": "#2b3234",
+                        "tertiary-fixed": "#7cf6ec",
+                        "error-container": "#ffdad6",
+                        "surface": "#f4fafd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "sm": "12px",
+                        "md": "24px",
+                        "base": "8px",
+                        "xl": "80px",
+                        "lg": "48px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "h2": ["Noto Serif"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "cta": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "h3": ["Noto Serif"],
+                        "h1": ["Noto Serif"],
+                        "label-sm": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/20 shadow-sm">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-[1200px] mx-auto">
+<span class="font-h3 text-h3 font-bold text-primary">log.vividigital</span>
+<div class="hidden md:flex items-center gap-lg">
+<a class="font-cta text-cta text-on-surface-variant hover:text-primary transition-colors" href="#">Categorías</a>
+<a class="font-cta text-cta text-primary border-b-2 border-primary pb-1" href="#">Próximamente</a>
+<a class="font-cta text-cta text-on-surface-variant hover:text-primary transition-colors" href="#">Contacto</a>
+</div>
+<button class="font-cta text-cta bg-primary-container text-on-primary-container px-lg py-sm rounded-full active:scale-95 duration-200 hover:shadow-lg transition-all">
+                Notificarme
+            </button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-20" data-alt="A luxurious high-end event setting featuring elegant floral arrangements in soft pastels and ethereal white drapery. The atmosphere is sophisticated and celebratory, illuminated by warm, diffused sunlight filtering through large windows. The overall aesthetic is clean, modern, and aspirational, using a palette of soft whites, lavender, and hints of gold to convey a premium digital invitation brand's identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6OjMzCAnhQ9am9y8-zOfd5DxIU-69SpIb5JeJijgwEKC6bfGPjJEgrzaA6RwBCpwDsxPjH5b0Y2ueXjs2UZvDZxfnqjPiTi27T-oxW4D_joXzJtbe2qto6ppbCciTc1-jTcg7vekGTVtmIvcaHQGR-jcDIqoHYrs0M1pBymPsNM8JojLU2PT0M6uYWp_RHQIyy0EA5teBi6w3H9LibYp6a6A4ZXfDxYfJvJcMmMbThR9IJcuZF0m-sqG-WbL0F1RxV80dqJFt"/>
+<div class="absolute inset-0 bg-gradient-to-b from-background/50 via-background to-background"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile max-w-4xl mx-auto">
+<span class="inline-block font-label-sm text-label-sm text-primary bg-primary/10 px-md py-xs rounded-full mb-md">Lanzamiento Oficial Primavera 2024</span>
+<h1 class="font-h1 text-h1 text-on-background mb-md">¡Muy pronto! Elevando tus celebraciones digitales</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg">Estamos creando una experiencia de diseño única para que tus momentos especiales comiencen con la invitación perfecta.</p>
+<!-- Countdown Visual -->
+<div class="flex flex-wrap justify-center gap-md mb-lg">
+<div class="bg-surface-container-highest/50 backdrop-blur-md p-md rounded-xl min-w-[100px] border border-outline-variant/30">
+<span class="block font-h2 text-h2 text-primary">14</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Días</span>
+</div>
+<div class="bg-surface-container-highest/50 backdrop-blur-md p-md rounded-xl min-w-[100px] border border-outline-variant/30">
+<span class="block font-h2 text-h2 text-primary">08</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Horas</span>
+</div>
+<div class="bg-surface-container-highest/50 backdrop-blur-md p-md rounded-xl min-w-[100px] border border-outline-variant/30">
+<span class="block font-h2 text-h2 text-primary">45</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Min</span>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-sm justify-center">
+<button class="bg-primary text-on-primary px-lg py-md rounded-full font-cta text-cta flex items-center justify-center gap-xs hover:shadow-xl hover:shadow-primary/20 transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+                        Notificarme por WhatsApp
+                    </button>
+<button class="border border-primary text-primary px-lg py-md rounded-full font-cta text-cta hover:bg-primary/5 transition-all">
+                        Explorar Colección
+                    </button>
+</div>
+</div>
+</section>
+<!-- Categories Preview (Bento Grid Style) -->
+<section class="py-xl px-margin-mobile md:px-margin-desktop max-w-[1200px] mx-auto">
+<div class="mb-lg">
+<h2 class="font-h2 text-h2 mb-sm">Un adelanto de lo que viene</h2>
+<p class="text-on-surface-variant max-w-2xl">Plantillas editables en Canva diseñadas con elegancia y profesionalismo para cada etapa de tu vida.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md h-auto md:h-[600px]">
+<!-- Wedding Card -->
+<div class="md:col-span-7 relative group overflow-hidden rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-lg transition-all duration-300">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A minimalist and elegant wedding invitation card mockup laying on a textured paper surface surrounded by delicate dried flowers and gold rings. The lighting is soft and natural, emphasizing the high-quality typography and clean layout of the invitation design. The overall mood is romantic, premium, and sophisticated, reflecting a modern-glassmorphic brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5FaYkohhjZyQ69FrUTZhxl7eUMmoZBdn35jF1d_pqlkYtEGX_a5qOdvX2D3IYjS7HBaw1RWgqhIuTgei5Japiu9DSItoZpg26FTW1w2Te3cp1voXH5tUxeo7mrOfrQ07o0HRr5rczHjDkuXN-ROB0wVo6sJGufVKY0nSYtpJfrdpVWfoU3HCRnZJ_iyLhSaFHP8j0u5zbl28qT-_FYuns4KEccKgLQeHwawMzqPjjn1SQcfYv_6yatoLxYr8fwCl8VmASGfgA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg text-on-primary">
+<span class="font-label-sm text-label-sm bg-secondary px-sm py-xs rounded-full mb-xs inline-block">Mágico</span>
+<h3 class="font-h3 text-h3">Bodas &amp; Aniversarios</h3>
+<p class="text-body-md opacity-90">Elegancia atemporal para el día más importante.</p>
+</div>
+</div>
+<!-- Baptism Card -->
+<div class="md:col-span-5 relative group overflow-hidden rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-lg transition-all duration-300">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A soft and airy baby shower or baptism invitation design preview with delicate botanical illustrations in light blue and white. The setting is clean and bright, featuring soft-focus elements like a white baby blanket or nursery decor in the background. The lighting is high-key and serene, conveying a sense of purity and joy for religious celebrations." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnsdDmxkDF70sKLuJH8lRnQqOj1BGXn7a2wOz9p3u53U-EpH-iyU4cCEjoNMC4ZmxrF-XvVXc9Vystn9jH6p8DbDqKNpC0cqYqj-HgZL07LvT19lToB_6uSGXdrOHN-SiV7eomWW1UQT0vpgjSw92mVpc4Jl8URR0OaySR-nYp2n-XicvohfO8-tSFz5ygVq4heotPpKyUrDmDHrWfT_EYI8veoE3vaKAuGgsrQcebmRKK0o6a5OV_n1HnlAHPhRAckV3ZNQp6"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg text-on-primary">
+<span class="font-label-sm text-label-sm bg-tertiary-container text-on-tertiary-container px-sm py-xs rounded-full mb-xs inline-block">Tierno</span>
+<h3 class="font-h3 text-h3">Bautizos &amp; Baby Showers</h3>
+<p class="text-body-md opacity-90">Diseños dulces para nuevas llegadas.</p>
+</div>
+</div>
+<!-- Birthday Card (Wide Bottom) -->
+<div class="md:col-span-12 relative h-[300px] group overflow-hidden rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-lg transition-all duration-300">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A vibrant and festive birthday celebration scene with colorful confetti and modern digital invitation previews displayed on a smartphone screen. The lighting is bright and energetic with subtle lens flares to create a festive atmosphere. The design focuses on celebratory joy and ease of sharing digital invitations for milestone birthdays and parties." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPUqmsok1L42WXBpaDye1TfU07ZR1bPqcmctOcbSC_Jdkz0JvHTvCeYqR782BHu-hysshHGnilAHNJNUJRtsL8yvgDEggtiJ2pc4BMTEBiHGjJi4PMRObxYrYxeFsw5B1nqDJLtw5UieadSjVo-JcK6KUs0-J4zbUdcFcT8dmZ9JqgPb6Jui8JF0t_uec-NBEoIMfiE-o2cHaHO6JNW-SwRn-HiQRzd6fRumd_8P1XopYCZDHu2ROIvN5eCD_vtFi6eKVnltGF"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg text-on-primary">
+<span class="font-label-sm text-label-sm bg-primary-container text-on-primary-container px-sm py-xs rounded-full mb-xs inline-block">Festivo</span>
+<h3 class="font-h3 text-h3">Cumpleaños &amp; Fiestas Temáticas</h3>
+<p class="text-body-md opacity-90">Celebra cada año con un estilo inigualable.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Canva Integration Alert -->
+<section class="bg-surface-container-low py-lg">
+<div class="max-w-[800px] mx-auto px-margin-mobile flex flex-col md:flex-row items-center gap-md text-center md:text-left">
+<div class="bg-primary/10 p-md rounded-full">
+<span class="material-symbols-outlined text-primary text-[40px]" data-icon="brush">brush</span>
+</div>
+<div>
+<h4 class="font-h3 text-h3 text-primary mb-xs">Personalización Ilimitada con Canva</h4>
+<p class="text-on-surface-variant">Nuestras plantillas están optimizadas para Canva. Edita colores, textos y fotos en minutos, sin necesidad de software costoso o habilidades de diseño avanzadas.</p>
+</div>
+</div>
+</section>
+<!-- Contact & Newsletter Area -->
+<section class="py-xl bg-surface">
+<div class="max-w-[600px] mx-auto px-margin-mobile text-center">
+<h3 class="font-h2 text-h2 mb-md">¿Tienes alguna duda?</h3>
+<p class="text-on-surface-variant mb-lg">Estamos aquí para ayudarte a que tu evento sea inolvidable desde el primer clic.</p>
+<div class="flex flex-col gap-sm items-center">
+<a class="flex items-center gap-xs font-cta text-cta text-primary hover:underline" href="mailto:contacto.vividigital@gmail.com">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+                        contacto.vividigital@gmail.com
+                    </a>
+<div class="w-full mt-lg glass-card p-lg rounded-2xl border border-outline-variant/30">
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-outline mb-md">Regístrate para el acceso anticipado</p>
+<form class="flex flex-col sm:flex-row gap-xs">
+<input class="flex-1 px-lg py-md rounded-full border-outline-variant/50 focus:ring-primary focus:border-primary bg-surface/50" placeholder="Tu correo electrónico" type="email"/>
+<button class="bg-primary text-on-primary px-lg py-md rounded-full font-cta text-cta active:scale-95 transition-all" type="submit">
+                                Unirme
+                            </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-xl bg-surface-container-lowest border-t border-outline-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center gap-md py-lg px-margin-mobile md:px-margin-desktop max-w-[1200px] mx-auto">
+<div class="flex flex-col items-center md:items-start gap-xs">
+<span class="font-h3 text-h3 text-primary">log.vividigital</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 log.vividigital. Elevando tus celebraciones.</p>
+</div>
+<div class="flex gap-lg">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Aviso de Privacidad</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Términos de Servicio</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Canva Help</a>
+</div>
+</div>
+</footer>
+</body></html>

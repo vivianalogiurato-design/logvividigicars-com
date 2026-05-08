@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#161d1f",
+                    "on-secondary-fixed": "#410006",
+                    "surface-variant": "#dde4e6",
+                    "surface-container-low": "#eef5f7",
+                    "inverse-primary": "#d2bbff",
+                    "background": "#f4fafd",
+                    "surface-container-high": "#e2e9ec",
+                    "on-secondary-fixed-variant": "#8c1520",
+                    "secondary-container": "#ff6b6b",
+                    "on-background": "#161d1f",
+                    "outline": "#7b7487",
+                    "secondary-fixed": "#ffdad8",
+                    "secondary-fixed-dim": "#ffb3b0",
+                    "primary-fixed-dim": "#d2bbff",
+                    "on-tertiary-fixed-variant": "#00504c",
+                    "error-container": "#ffdad6",
+                    "secondary": "#ae2f34",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "on-error-container": "#93000a",
+                    "primary-container": "#7c3aed",
+                    "surface-bright": "#f4fafd",
+                    "surface-container": "#e8eff1",
+                    "primary": "#630ed4",
+                    "outline-variant": "#ccc3d8",
+                    "tertiary-fixed-dim": "#5dd9d0",
+                    "inverse-on-surface": "#ebf2f4",
+                    "surface-tint": "#732ee4",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#00201e",
+                    "surface-container-highest": "#dde4e6",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#d4dbdd",
+                    "tertiary-fixed": "#7cf6ec",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#6d0010",
+                    "on-tertiary-container": "#7ff9ef",
+                    "tertiary": "#005854",
+                    "inverse-surface": "#2b3234",
+                    "tertiary-container": "#00736d",
+                    "surface": "#f4fafd",
+                    "on-surface-variant": "#4a4455",
+                    "on-primary-container": "#ede0ff",
+                    "primary-fixed": "#eaddff",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed": "#25005a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "48px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "xl": "80px",
+                    "md": "24px",
+                    "margin-desktop": "64px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "sm": "12px"
+            },
+            "fontFamily": {
+                    "h2": ["Noto Serif"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "cta": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "h3": ["Noto Serif"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "h1": ["Noto Serif"]
+            },
+            "fontSize": {
+                    "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<header class="bg-white/70 dark:bg-slate-900/70 backdrop-blur-md docked full-width top-0 sticky z-50 border-b border-slate-200/50 dark:border-slate-800/50 shadow-sm">
+<div class="flex justify-between items-center w-full max-w-[1200px] mx-auto px-6 h-20">
+<div class="text-xl font-bold font-serif text-violet-600 dark:text-violet-400 tracking-tight">log.vividigital</div>
+<nav class="hidden md:flex gap-base">
+<a class="text-slate-600 dark:text-slate-400 hover:text-violet-500 font-serif px-sm py-xs transition-colors duration-200" href="#">Weddings</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-violet-500 font-serif px-sm py-xs transition-colors duration-200" href="#">Baby Shower</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-violet-500 font-serif px-sm py-xs transition-colors duration-200" href="#">Religious</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-violet-500 font-serif px-sm py-xs transition-colors duration-200" href="#">Birthdays</a>
+</nav>
+<div class="flex items-center gap-md">
+<div class="hidden sm:block">
+<span class="material-symbols-outlined text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">language</span>
+<span class="material-symbols-outlined text-slate-600 cursor-pointer hover:text-violet-600 transition-colors ml-xs">payments</span>
+<span class="material-symbols-outlined text-slate-600 cursor-pointer hover:text-violet-600 transition-colors ml-xs">shopping_cart</span>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-[1200px] mx-auto px-gutter py-xl"><div class="mb-lg p-md bg-green-100 border border-green-200 text-green-800 rounded-xl flex items-center gap-sm"><span class="material-symbols-outlined">check_circle</span><p class="font-cta">¡Tu tarjeta está lista para ser enviada!</p></div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-xl items-start">
+<!-- Left: Invitation Preview -->
+<div class="md:col-span-7 sticky top-32">
+<div class="relative group">
+<div class="rounded-xl overflow-hidden shadow-sm border border-outline-variant bg-surface-container-lowest p-sm aspect-[2/3]">
+<img class="w-full h-full object-cover rounded-lg transition-transform duration-500 group-hover:scale-[1.02]" data-alt="A luxurious and elegant digital 15th birthday invitation card displayed on a clean white surface with soft floral petals around it. The design features sophisticated typography with golden accents and soft pastel floral patterns in shades of dusty rose and lavender. High-key, natural morning light creates a festive and aspirational atmosphere. The overall style is modern-glassmorphic with subtle translucency and pristine whitespace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2FW_7PvnSQldQ4e2MetoLrfZF7tNiwXznjRYFAbIz84kYSVAarP3W42L0FDQ-ZitXMGaHu9TflopXuXRq9E9YqYnrrMajlNQ1Tis8kiooAisxGJmhfnPTupH-Kg_m_qdVDmuny0wPKicXy7PVmjFcBSp-ttDMe6zi-eHoINjPHmyFlULutmV810jofFxrDF6JiEr1fbwvccvnMqpg_eovCFNf3gkSe1FcXDD9uhqsDE-SRhaXVRXFUOtQ685u-Qm1EIXdZVWy"/>
+</div>
+<!-- Price Badge -->
+<div class="absolute -top-4 -right-4 bg-secondary text-on-secondary w-24 h-24 rounded-full flex flex-col items-center justify-center shadow-lg transform rotate-12">
+<span class="text-label-sm uppercase">Oferta</span>
+<span class="font-h3 text-xl">$15.000</span>
+</div>
+</div>
+<!-- Canva Integration Banner -->
+<div class="mt-md p-md bg-primary-fixed/30 rounded-xl border border-primary/10 flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary" data-weight="fill">info</span>
+<div>
+<h4 class="font-cta text-on-primary-fixed mb-1">Editable en Canva</h4>
+<p class="text-body-md text-on-surface-variant">Este producto es una plantilla digital. Al comprar, recibirás un enlace de acceso instantáneo para personalizarlo en Canva de forma gratuita.</p>
+</div>
+</div>
+</div>
+<!-- Right: Details & Form -->
+<div class="md:col-span-5 space-y-lg">
+<header>
+<nav class="flex text-label-sm text-outline mb-sm">
+<span>Productos</span>
+<span class="mx-xs">/</span>
+<span>Cumpleaños</span>
+<span class="mx-xs">/</span>
+<span class="text-primary">15 Años</span>
+</nav>
+<h1 class="font-h1 text-h1 text-on-surface mb-xs">Invitación 15 Años - Mis 15</h1>
+<div class="flex gap-md items-baseline">
+<p class="text-h2 font-h2 text-primary">$15.000 ARS</p>
+<p class="text-body-lg text-outline">/ USD $12</p>
+</div>
+</header>
+<!-- Discount Banner -->
+<div class="bg-secondary-fixed text-on-secondary-fixed p-sm rounded-lg flex items-center gap-xs">
+<span class="material-symbols-outlined">account_balance</span>
+<p class="text-label-sm"><strong>10% OFF</strong> pagando por transferencia: <strong>todoimpresiones.vivi</strong></p>
+</div>
+<!-- Customization Form -->
+<section class="glass-panel p-md rounded-xl border border-outline-variant shadow-sm space-y-md">
+<h3 class="font-h3 text-h3 text-on-surface flex items-center gap-xs"><span class="material-symbols-outlined">edit_note</span> Personalización para Edición</h3><p class="text-xs text-on-surface-variant mt-1 mb-4 italic">* Estos campos son requeridos únicamente para la opción 'Edición Personalizada'.</p>
+<form class="space-y-sm"><div class="space-y-xs">
+<label class="text-label-sm text-on-surface-variant block">Nombre/s del agasajado</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant rounded-lg p-sm focus:ring-primary focus:border-primary" placeholder="Ej: María García" type="text"/>
+</div><div class="space-y-xs">
+<label class="text-label-sm text-on-surface-variant block">Nombre de los padres</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant rounded-lg p-sm focus:ring-primary focus:border-primary" placeholder="Ej: Laura y Carlos" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-sm">
+<div class="space-y-xs">
+<label class="text-label-sm text-on-surface-variant block font-bold text-primary">Edad / Años a cumplir</label>
+<input class="w-full bg-surface-container-lowest border-primary/30 border-2 rounded-lg p-sm focus:ring-primary focus:border-primary" placeholder="Ej: 1, 2, 5, 15..." type="text"/>
+</div>
+<div class="space-y-xs">
+<label class="text-label-sm text-on-surface-variant block">Fecha del Evento</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant rounded-lg p-sm focus:ring-primary focus:border-primary" type="date"/>
+</div>
+</div>
+<div class="space-y-xs">
+<label class="text-label-sm text-on-surface-variant block">Ubicación del Evento</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant rounded-lg p-sm focus:ring-primary focus:border-primary" placeholder="Nombre del salón, dirección..." type="text"/>
+</div>
+<div class="space-y-xs">
+<label class="text-label-sm text-on-surface-variant block">Música o Link de referencia (opcional)</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant rounded-lg p-sm focus:ring-primary focus:border-primary" placeholder="Link de Spotify o YouTube..." type="text"/>
+</div>
+<div class="space-y-xs">
+<label class="text-label-sm text-on-surface-variant block">Email de Entrega</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant rounded-lg p-sm focus:ring-primary focus:border-primary" placeholder="tu@email.com" type="email"/>
+</div></form>
+</section>
+<!-- Payment Info -->
+<section class="space-y-sm">
+<h4 class="text-label-sm text-outline uppercase tracking-wider">Métodos de Pago</h4>
+<div class="flex flex-wrap gap-sm">
+<div class="px-sm py-xs bg-surface-container rounded border border-outline-variant flex items-center gap-xs">
+<span class="material-symbols-outlined text-sm">payments</span>
+<span class="text-label-sm">PayPal</span>
+</div>
+<div class="px-sm py-xs bg-surface-container rounded border border-outline-variant flex items-center gap-xs">
+<span class="material-symbols-outlined text-sm">wallet</span>
+<span class="text-label-sm">Mercado Pago</span>
+</div>
+<div class="px-sm py-xs bg-surface-container rounded border border-outline-variant flex items-center gap-xs">
+<span class="material-symbols-outlined text-sm">account_balance</span>
+<span class="text-label-sm">Transferencia (Caja de Ahorros)</span>
+</div>
+</div>
+</section>
+<!-- CTA -->
+<div class="space-y-md">
+<div class="space-y-sm">
+<h4 class="text-label-sm text-outline uppercase tracking-wider">Opciones de Compra</h4>
+<div class="grid grid-cols-1 gap-sm">
+<!-- Option 1: Self-Edit -->
+<button class="group w-full p-md bg-surface-container hover:bg-surface-container-high border-2 border-primary/20 hover:border-primary/50 text-on-surface rounded-xl transition-all active:scale-[0.98] flex flex-col items-start gap-1 text-left">
+<div class="w-full flex justify-between items-center">
+<span class="font-cta text-lg">Comprar Plantilla (Edición en Canva)</span>
+<span class="font-h3 text-primary text-xl">$15.000</span>
+</div>
+<p class="text-xs text-on-surface-variant">Tú mismo editas el diseño en Canva con tus datos. Acceso instantáneo. No requiere completar datos del evento.</p>
+</button>
+<!-- Option 2: Custom Edit -->
+<button class="group w-full p-md bg-primary hover:bg-primary-container text-on-primary rounded-xl shadow-lg transition-all active:scale-[0.98] flex flex-col items-start gap-1 text-left relative overflow-hidden">
+<div class="w-full flex justify-between items-center relative z-10">
+<span class="font-cta text-lg">Comprar con Edición Personalizada</span>
+<span class="font-h3 text-on-primary text-xl">$30.000</span>
+</div>
+<p class="text-xs text-on-primary/80 relative z-10">Nosotros nos encargamos de personalizar todos los datos por ti.</p>
+<span class="material-symbols-outlined absolute -right-2 -bottom-2 text-6xl opacity-10">edit</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 full-width border-t border-slate-200 dark:border-slate-800 mt-16">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-[1200px] mx-auto py-12 px-6">
+<div class="mb-lg md:mb-0">
+<div class="text-lg font-bold font-serif text-slate-900 dark:text-slate-100 mb-xs">log.vividigital</div>
+<p class="font-serif text-sm text-slate-500 dark:text-slate-400">© 2024 log.vividigital. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="font-serif text-sm text-slate-500 dark:text-slate-400 hover:text-violet-500 hover:underline transition-all" href="mailto:contacto.vividigital@gmail.com">Contact: contacto.vividigital@gmail.com</a>
+<a class="font-serif text-sm text-slate-500 dark:text-slate-400 hover:text-violet-500 hover:underline transition-all" href="#">WhatsApp Support</a>
+<a class="font-serif text-sm text-slate-500 dark:text-slate-400 hover:text-violet-500 hover:underline transition-all" href="#">Terms of Service</a>
+<a class="font-serif text-sm text-slate-500 dark:text-slate-400 hover:text-violet-500 hover:underline transition-all" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-8 right-8 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform z-50" href="#">
+<svg class="w-8 h-8 fill-current" viewbox="0 0 24 24">
+<path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.246 2.248 3.484 5.232 3.484 8.412-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.309 1.656zm6.29-4.171c1.589.943 3.191 1.419 4.812 1.419 5.335 0 9.677-4.342 9.68-9.68 0-2.583-1.006-5.011-2.831-6.837-1.826-1.826-4.253-2.831-6.834-2.831-5.337 0-9.679 4.341-9.682 9.68-.001 1.838.523 3.515 1.512 4.938l-.993 3.633 3.738-.982z"></path>
+</svg>
+</a>
+</body></html>

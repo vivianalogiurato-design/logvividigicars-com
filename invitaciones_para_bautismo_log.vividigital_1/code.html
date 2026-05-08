@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Noto+Serif:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#dde4e6",
+                    "primary-container": "#7c3aed",
+                    "secondary": "#ae2f34",
+                    "on-secondary-fixed": "#410006",
+                    "secondary-container": "#ff6b6b",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "outline-variant": "#ccc3d8",
+                    "outline": "#7b7487",
+                    "on-tertiary-fixed-variant": "#00504c",
+                    "on-surface": "#161d1f",
+                    "surface-variant": "#dde4e6",
+                    "surface-container-high": "#e2e9ec",
+                    "surface-dim": "#d4dbdd",
+                    "on-tertiary-container": "#7ff9ef",
+                    "error-container": "#ffdad6",
+                    "inverse-primary": "#d2bbff",
+                    "on-secondary-fixed-variant": "#8c1520",
+                    "surface-container-low": "#eef5f7",
+                    "tertiary": "#005854",
+                    "inverse-surface": "#2b3234",
+                    "tertiary-fixed": "#7cf6ec",
+                    "on-secondary-container": "#6d0010",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed": "#ffdad8",
+                    "primary": "#630ed4",
+                    "on-surface-variant": "#4a4455",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "on-background": "#161d1f",
+                    "surface-bright": "#f4fafd",
+                    "secondary-fixed-dim": "#ffb3b0",
+                    "on-tertiary-fixed": "#00201e",
+                    "background": "#f4fafd",
+                    "error": "#ba1a1a",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#5dd9d0",
+                    "tertiary-container": "#00736d",
+                    "on-primary-fixed": "#25005a",
+                    "on-primary-container": "#ede0ff",
+                    "surface": "#f4fafd",
+                    "primary-fixed-dim": "#d2bbff",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#732ee4",
+                    "surface-container": "#e8eff1",
+                    "inverse-on-surface": "#ebf2f4",
+                    "primary-fixed": "#eaddff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "gutter": "24px",
+                    "sm": "12px",
+                    "margin-mobile": "16px",
+                    "base": "8px",
+                    "lg": "48px",
+                    "margin-desktop": "64px",
+                    "xl": "80px",
+                    "md": "24px"
+            },
+            "fontFamily": {
+                    "cta": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "h2": ["Noto Serif"],
+                    "h1": ["Noto Serif"],
+                    "h3": ["Noto Serif"]
+            },
+            "fontSize": {
+                    "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(99, 14, 212, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md dark:bg-surface-container/80 shadow-sm">
+<div class="flex justify-between items-center max-w-[1200px] mx-auto px-gutter py-sm w-full">
+<div class="flex items-center gap-md">
+<span class="font-h3 text-h3 font-bold text-primary dark:text-primary-fixed-dim tracking-tight">log.vividigital</span>
+<nav class="hidden md:flex items-center gap-md ml-lg">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors" href="#">Weddings</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors" href="#">15th Birthday</a>
+<a class="font-label-sm text-label-sm text-primary dark:text-primary-fixed-dim border-b-2 border-primary pb-1" href="#">Baptism</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors" href="#">Religious</a>
+</nav>
+</div>
+<div class="flex items-center gap-sm">
+<button class="p-2 hover:bg-surface-container-high/50 dark:hover:bg-surface-container-highest/10 rounded-lg transition-all active:scale-95 duration-150 ease-in-out">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim">shopping_cart</span>
+</button>
+<button class="p-2 hover:bg-surface-container-high/50 dark:hover:bg-surface-container-highest/10 rounded-lg transition-all active:scale-95 duration-150 ease-in-out">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-xl pb-xl">
+<!-- Hero Category Section -->
+<section class="max-w-[1200px] mx-auto px-gutter mt-lg mb-xl">
+<div class="flex flex-col md:flex-row items-center gap-xl bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm p-lg border border-outline-variant/30">
+<div class="flex-1 space-y-md text-center md:text-left">
+<div class="inline-flex items-center gap-xs px-base py-xs bg-primary/10 text-primary rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">celebration</span>
+<span>Categoría Premium</span>
+</div>
+<h1 class="font-h1 text-h1 text-on-surface leading-tight">Bautismo</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        Celebra este primer gran paso de fe con diseños que capturan la pureza y alegría del momento. Plantillas 100% editables en Canva con acabados elegantes y minimalistas.
+                    </p>
+</div>
+<div class="flex-1 w-full max-w-md aspect-square relative group overflow-hidden rounded-lg">
+<img alt="Baptism celebration" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A serene and elegant close-up of a baptism celebration setting, featuring soft white linen, delicate baby's breath flowers in a crystal vase, and a beautifully designed paper invitation with gold leaf accents. The lighting is bright and ethereal, using a high-key light mode aesthetic with soft shadows. The color palette is dominated by pristine whites, soft lavenders, and hints of metallic gold, creating a sacred and joyful atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUgw9Kn6QPX912Q4255zzaGhTQt0XciCNSoYfLa4zydXdwkv7tmfO2Z3-VIe3-_ypRfN2yLPMej1l1Ortf7g4PByGE2cRTndfpz00pK6-Lg64_0aPauaD8JzYpDmzh72K14PseeHPROMk2SHTfU90f1oiW6GKr7PPGTsA-6LCJai-EYiSe8KZvx2fPYToGv-gfzvfJQvlDAHF3SXbJXBWA4R8UtOrFrRmLqAXT5TrZ9hfTvKvLbuZ6Bq8fp4DQBSGLLi9FPP1D"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+</div>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="max-w-[1200px] mx-auto px-gutter">
+<div class="flex justify-between items-end mb-lg">
+<div>
+<h2 class="font-h2 text-h2 text-on-surface">Diseños Exclusivos</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Explora nuestras plantillas premium listas para personalizar.</p>
+</div>
+<div class="hidden md:flex gap-base">
+<button class="flex items-center gap-xs px-md py-sm bg-surface-container-high rounded-lg font-cta text-cta text-on-surface-variant hover:bg-surface-container-highest transition-all">
+<span class="material-symbols-outlined">filter_list</span> Filtrar
+                    </button>
+<button class="flex items-center gap-xs px-md py-sm bg-surface-container-high rounded-lg font-cta text-cta text-on-surface-variant hover:bg-surface-container-highest transition-all">
+                        Recientes <span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Grid Layout -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-md">
+<!-- Card 1 -->
+<div class="flex flex-col bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden group hover:shadow-[0_8px_30px_rgb(99,14,212,0.12)] transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img alt="Bautismo Clásico Flores" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A delicate and sophisticated vertical invitation card for a baptism, featuring soft watercolor floral patterns in shades of lavender and cream. The central typography is elegant serif gold lettering. The card is placed on a textured paper background surrounded by real white rose petals. The overall aesthetic is clean, modern, and festive with a soft-focus background creating depth and a premium e-commerce feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxbp1pMuN_VYfbitRldyxurh5PCpCPKBtb1xC9hIF5sJ4-MNaqsQw9BDpcKGOWaxLDBeS80caea3MBBu272OKyGTm_Il9LpzBC76cZDGcUkuQnkh9ah9d5h4jlSPbcnizr4u1ibfBVyu8NIshRuDRa_3o_w9w1qzRrNhi9GW9eE7Bris7FkjXRjpQnLx2O7swENTf612n2dkLpnAjtXp4knVloT1PGOz-p3vsfj0Yflxp4kCO9T2iGmSPORPLjzWerP0GcOTVr"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface-bright/90 backdrop-blur-sm text-primary font-label-sm text-label-sm px-sm py-1 rounded-full shadow-sm">Bautismo</span>
+</div>
+<div class="absolute top-4 right-4 bg-secondary text-on-secondary rounded-full w-14 h-14 flex flex-col items-center justify-center font-bold text-xs shadow-lg transform rotate-12">
+<span>SAVE</span>
+<span>20%</span>
+</div>
+</div>
+<div class="p-md space-y-sm">
+<h3 class="font-h3 text-h3 text-on-surface">Bautismo Clásico Flores</h3>
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-primary font-bold text-lg leading-none">$15.000 ARS</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">$12 USD</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-base pt-sm">
+<button class="font-cta text-cta py-3 border border-primary text-primary rounded-lg hover:bg-primary/5 transition-all active:scale-95">Preview</button>
+<button class="font-cta text-cta py-3 bg-primary text-on-primary rounded-lg hover:bg-primary/90 shadow-sm shadow-primary/20 transition-all active:scale-95">Comprar</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex flex-col bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden group hover:shadow-[0_8px_30px_rgb(99,14,212,0.12)] transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img alt="Bautismo Angelito Celeste" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A minimalist and modern invitation design for a baptism featuring a subtle, stylized angel icon in a soft pastel blue. The card has generous white space and clean serif typography in a dark purple tone. It is showcased leaning against a small marble block on a light gray surface with soft morning light filtering through a window, creating organic shadows. The mood is peaceful and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6hBf3uU3omG8AWGdeoCs_ncL37LEzQUqTW0SL6gMjVhI7wtVr_oJWBtAMGARN4U7jUxxz_5YaIbZm-3M0wIALhdqlrsWB7qBR4SGFRrDgu4ag4EX7OS3CQcXM9itGhthnTAucS_p9vrkT3L5m20l9vXMDWI1JrWclaSHoSdBLnkD0GnekA7ya6bVnSp8UyvlHuFZUc44pOCIUasNI1jPVKMVleweXtzB-3kEnEsvkI0mr4JQ-o2Om3jEMlJcOQYNFFXWKULHr"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface-bright/90 backdrop-blur-sm text-primary font-label-sm text-label-sm px-sm py-1 rounded-full shadow-sm">Bautismo</span>
+</div>
+</div>
+<div class="p-md space-y-sm">
+<h3 class="font-h3 text-h3 text-on-surface">Bautismo Angelito Celeste</h3>
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-primary font-bold text-lg leading-none">$15.000 ARS</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">$12 USD</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-base pt-sm">
+<button class="font-cta text-cta py-3 border border-primary text-primary rounded-lg hover:bg-primary/5 transition-all active:scale-95">Preview</button>
+<button class="font-cta text-cta py-3 bg-primary text-on-primary rounded-lg hover:bg-primary/90 shadow-sm shadow-primary/20 transition-all active:scale-95">Comprar</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex flex-col bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden group hover:shadow-[0_8px_30px_rgb(99,14,212,0.12)] transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img alt="Bautismo Minimal Oro" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="An ultra-minimalist baptism invitation design with heavy focus on typography. The layout uses a classic serif font for the name and a clean sans-serif for the details. The background is a warm off-white paper texture. Delicate gold foil lines frame the edges of the card. It is presented in a flat-lay photography style next to a single white feather and a pair of vintage gold scissors, emphasizing the 'editable template' craft aspect." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAf2vmqZl7cb2t9KpcWdiIinrsC9ySMsOQtzyzFZbwa8DZP4XvHCgj6l1K6aaTnPNzOyRdM3HUBIZKT23mlbU_bSYyd6WgYXaW4YF60Izgdupl5pMCyGBVSOjp8KlojyFqzE4NS3OApWPUxcdAvKbICgIKZ9Lpk9hAtRwmTj50rft0tZa4_4-qJ_UpG3CqNUCHcWnBDawF4vbblNXD08Ujmm4War1xPF2AD8UB9OUbvW2yLjSJC-SwFWCQ9XKkleOGUgvmYawO8"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface-bright/90 backdrop-blur-sm text-primary font-label-sm text-label-sm px-sm py-1 rounded-full shadow-sm">Bautismo</span>
+</div>
+</div>
+<div class="p-md space-y-sm">
+<h3 class="font-h3 text-h3 text-on-surface">Bautismo Minimal Oro</h3>
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-primary font-bold text-lg leading-none">$15.000 ARS</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">$12 USD</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-base pt-sm">
+<button class="font-cta text-cta py-3 border border-primary text-primary rounded-lg hover:bg-primary/5 transition-all active:scale-95">Preview</button>
+<button class="font-cta text-cta py-3 bg-primary text-on-primary rounded-lg hover:bg-primary/90 shadow-sm shadow-primary/20 transition-all active:scale-95">Comprar</button>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="flex flex-col bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden group hover:shadow-[0_8px_30px_rgb(99,14,212,0.12)] transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img alt="Bautismo Botánico" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A lush and organic baptism invitation design featuring detailed illustrations of eucalyptus leaves and olive branches around the borders. The color scheme is soft sage green and charcoal gray on a crisp white card. The card is displayed outdoors on a rustic wooden table with natural dappled sunlight creating a warm, festive outdoor event mood. The design is elegant yet approachable, conveying a high-quality artisanal feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbSetO9scQvuwfcdowT2RcpRgXoxqZ_CghcF2PC9iblyPnlpFwZiLwpUUw0HYhI9wValmQaZe1Qs2ZuRbpN2Ojp_drQytnbGU1uuaO0MKMjr-uZUzktj_OzfakDsBiG7DRuuI-oKWsNHghZGZzFIEoUIobGdTsakHRrG4UrV1t7oURFU2XakfeiH83eovYi5XTnSavBp283H6rCwIf63DUDBoSaf7YjzITU6c-9wSMHE5zzITwOXzJGLOzOapHvnHOJ77ycHKX"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface-bright/90 backdrop-blur-sm text-primary font-label-sm text-label-sm px-sm py-1 rounded-full shadow-sm">Bautismo</span>
+</div>
+</div>
+<div class="p-md space-y-sm">
+<h3 class="font-h3 text-h3 text-on-surface">Bautismo Botánico</h3>
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-primary font-bold text-lg leading-none">$15.000 ARS</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">$12 USD</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-base pt-sm">
+<button class="font-cta text-cta py-3 border border-primary text-primary rounded-lg hover:bg-primary/5 transition-all active:scale-95">Preview</button>
+<button class="font-cta text-cta py-3 bg-primary text-on-primary rounded-lg hover:bg-primary/90 shadow-sm shadow-primary/20 transition-all active:scale-95">Comprar</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Canva Banner -->
+<section class="max-w-[1200px] mx-auto px-gutter mt-xl">
+<div class="bg-primary-container/20 border border-primary/20 rounded-xl p-lg flex flex-col md:flex-row items-center gap-md">
+<div class="bg-white p-sm rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-[48px]" style="font-variation-settings: 'FILL' 1;">edit_note</span>
+</div>
+<div class="text-center md:text-left flex-1">
+<h4 class="font-h3 text-h3 text-primary mb-xs">¿Cómo funciona?</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Nuestras plantillas son exclusivas para <strong>Canva</strong>. Al comprar, recibirás un PDF con un link directo para que puedas editar textos, colores y fotos desde cualquier dispositivo en minutos.</p>
+</div>
+<button class="font-cta text-cta px-lg py-sm bg-primary text-on-primary rounded-full hover:shadow-lg transition-all active:scale-95">Ver Tutorial</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-low w-full mt-xl">
+<div class="max-w-[1200px] mx-auto px-gutter py-lg flex flex-col md:flex-row justify-between items-center gap-md">
+<div class="flex flex-col items-center md:items-start gap-xs">
+<span class="font-h3 text-h3 text-primary">log.vividigital</span>
+<p class="font-body-md text-body-md text-on-surface-variant text-center md:text-left">© 2024 log.vividigital. Elegant Canva Templates for Memorable Events.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors underline font-body-md text-body-md" href="#">PayPal</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline font-body-md text-body-md" href="#">Mercado Pago</a>
+<a class="text-primary font-bold transition-colors underline font-body-md text-body-md" href="#">Bank Transfer (10% OFF)</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline font-body-md text-body-md" href="#">Support</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline font-body-md text-body-md" href="#">Terms</a>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center px-4 py-base lg:hidden bg-surface/90 backdrop-blur-xl dark:bg-surface-dim/90 z-50 rounded-t-xl shadow-[0_-4px_12px_rgba(0,0,0,0.05)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-highest transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-4 py-2 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">celebration</span>
+<span class="font-label-sm text-label-sm">Events</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-highest transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-label-sm text-label-sm">My Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-highest transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">admin_panel_settings</span>
+<span class="font-label-sm text-label-sm">Admin</span>
+</a>
+</nav>
+</body></html>

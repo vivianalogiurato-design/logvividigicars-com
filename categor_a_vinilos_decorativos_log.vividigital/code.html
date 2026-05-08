@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "on-background": "#161d1f",
+                        "surface-dim": "#d4dbdd",
+                        "on-secondary-container": "#6d0010",
+                        "inverse-surface": "#2b3234",
+                        "tertiary-fixed-dim": "#5dd9d0",
+                        "on-tertiary-container": "#7ff9ef",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#ffb3b0",
+                        "primary-fixed-dim": "#d2bbff",
+                        "primary": "#630ed4",
+                        "surface-container-high": "#e2e9ec",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#7b7487",
+                        "on-surface": "#161d1f",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#d2bbff",
+                        "tertiary-fixed": "#7cf6ec",
+                        "primary-fixed": "#eaddff",
+                        "surface-container": "#e8eff1",
+                        "secondary": "#ae2f34",
+                        "on-secondary-fixed": "#410006",
+                        "surface": "#f4fafd",
+                        "on-primary": "#ffffff",
+                        "background": "#f4fafd",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#5a00c6",
+                        "surface-tint": "#732ee4",
+                        "secondary-container": "#ff6b6b",
+                        "on-primary-fixed": "#25005a",
+                        "outline-variant": "#ccc3d8",
+                        "inverse-on-surface": "#ebf2f4",
+                        "on-primary-container": "#ede0ff",
+                        "surface-container-highest": "#dde4e6",
+                        "secondary-fixed": "#ffdad8",
+                        "on-surface-variant": "#4a4455",
+                        "on-tertiary-fixed": "#00201e",
+                        "on-secondary-fixed-variant": "#8c1520",
+                        "tertiary": "#005854",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#dde4e6",
+                        "surface-container-low": "#eef5f7",
+                        "on-tertiary-fixed-variant": "#00504c",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#00736d",
+                        "primary-container": "#7c3aed",
+                        "surface-bright": "#f4fafd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "sm": "12px",
+                        "margin-mobile": "16px",
+                        "xl": "80px",
+                        "md": "24px",
+                        "lg": "48px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "h1": ["Noto Serif"],
+                        "cta": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "h3": ["Noto Serif"],
+                        "h2": ["Noto Serif"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(99, 14, 212, 0.1);
+        }
+        .ambient-lift:hover {
+            box-shadow: 0 20px 40px -15px rgba(99, 14, 212, 0.15);
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-violet-100 dark:border-slate-800 shadow-sm">
+<div class="max-w-[1200px] mx-auto w-full flex justify-between items-center px-6 py-4">
+<div class="text-2xl font-bold text-violet-700 dark:text-violet-300 italic font-h1">log.vividigital</div>
+<div class="hidden md:flex items-center space-x-md font-noto-serif antialiased">
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-violet-500 transition-colors duration-200" href="#">Bodas</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-violet-500 transition-colors duration-200" href="#">Bautismos</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-violet-500 transition-colors duration-200" href="#">Cumpleaños</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-violet-500 transition-colors duration-200" href="#">XV Años</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-violet-500 transition-colors duration-200" href="#">Religiosos</a>
+</div>
+<div class="flex items-center space-x-md">
+<button class="text-slate-600 dark:text-slate-400 transition-transform scale-95 active:scale-90">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button class="text-slate-600 dark:text-slate-400 transition-transform scale-95 active:scale-90">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-[100px] max-w-[1200px] mx-auto px-6">
+<!-- Hero Section -->
+<header class="py-xl flex flex-col items-center text-center space-y-md">
+<span class="bg-primary-fixed text-on-primary-fixed px-4 py-1 rounded-full font-label-sm uppercase tracking-widest">Colección Exclusiva</span>
+<h1 class="font-h1 text-h1 text-on-background">Vinilos Decorativos</h1>
+<p class="font-body-lg text-body-lg max-w-2xl text-on-surface-variant">
+                Transforma cada rincón de tu evento con diseños sofisticados. Desde pizarras de bienvenida hasta frases personalizadas para tus detalles más especiales.
+            </p>
+</header>
+<!-- Category Filters -->
+<div class="flex flex-wrap justify-center gap-sm mb-lg">
+<button class="bg-white border border-outline-variant px-md py-2 rounded-full font-cta text-on-surface-variant hover:border-primary hover:text-primary transition-all">Todos los diseños</button>
+<button class="bg-white border border-outline-variant px-md py-2 rounded-full font-cta text-on-surface-variant hover:border-primary hover:text-primary transition-all">Frases para Frascos</button>
+<button class="bg-white border border-outline-variant px-md py-2 rounded-full font-cta text-on-surface-variant hover:border-primary hover:text-primary transition-all">Pizarras de Bienvenida</button>
+<button class="bg-white border border-outline-variant px-md py-2 rounded-full font-cta text-on-surface-variant hover:border-primary hover:text-primary transition-all">Stickers de Evento</button>
+</div>
+<!-- Canva Integration Banner -->
+<div class="mb-xl p-md rounded-xl bg-primary-fixed/30 border border-primary-fixed flex items-center gap-md">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="auto_awesome">auto_awesome</span>
+<div>
+<h4 class="font-h3 text-primary text-[18px]">Integración con Canva</h4>
+<p class="text-on-surface-variant text-sm">Nuestros modelos marcados como 'Editable' se sincronizan directamente con tu cuenta de Canva para una edición profesional y rápida.</p>
+</div>
+</div>
+<!-- Product Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Product Card 1 -->
+<div class="glass-card rounded-xl overflow-hidden ambient-lift transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close-up of elegant minimalist glass jars decorated with white vinyl script lettering for a wedding celebration. The scene is bathed in soft, natural morning light, creating a clean and airy high-end atmosphere. The jars are arranged on a light wooden surface with subtle floral accents in the background, embodying a sophisticated celebratory mood using violet and soft white tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-oxhLRl36m1KgLQ3FtbBin-6E2auFHhBinWnbFJ_yRUp6ZqjD1RHHIkf7UoiLlAY0FSswmIXs0zlo2cllbGGBuTCAuTep2-kqHw00BpKrjitG0Io94GdUbA8OluExAyMfKlggv_5O1nseiTROfXNy3wX3x1HWrKq26LdUeOWhlfR103xpbKTwRugaITOiSoMfg83gSBtWFVlBQg3mTXyku9QsKniqbdFqkut077H3RW_iCgMF82CQqmKxfNpfWhhpTPcRrirs"/>
+<div class="absolute top-sm right-sm">
+<div class="bg-secondary text-on-secondary h-12 w-12 rounded-full flex items-center justify-center font-bold text-xs shadow-lg">
+                            $15
+                        </div>
+</div>
+<div class="absolute bottom-sm left-sm flex flex-col gap-xs">
+<span class="bg-white/90 backdrop-blur-sm text-primary px-2 py-1 rounded text-[10px] font-bold uppercase">Editable en Canva</span>
+</div>
+</div>
+<div class="p-md space-y-sm">
+<h3 class="font-h3 text-h3 text-[20px]">Pack Frases Amor Eterno</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 italic">Set de 20 frases románticas ideales para frascos de souvenirs y centros de mesa.</p>
+<div class="flex gap-sm pt-sm">
+<button class="flex-1 py-3 border border-primary text-primary font-cta rounded-lg hover:bg-primary-fixed transition-colors">Editar Plantilla</button>
+<button class="flex-1 py-3 bg-primary text-on-primary font-cta rounded-lg hover:bg-primary-container transition-transform active:scale-95">Comprar</button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="glass-card rounded-xl overflow-hidden ambient-lift transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A large, vintage ornate mirror used as a wedding welcome board with elegant gold and white vinyl lettering. The mirror sits on a rustic easel surrounded by lush greenery and soft violet lavender sprigs. The lighting is warm and golden-hour inspired, evoking a sense of premium celebration and timeless elegance in a Mediterranean garden setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByulGsQ2MK2YlNY2mUBZiHeuFv6uPdaZC0mSiBTy2d7wcEa0NV5FxLbwfDFXCjsEcDsLFy7c8KW9XQYkQxvy_1dQWvxh8wKCiwDr2MvdQwssCE_8Fy_PHCMt9ZBAIjlADjxJPeTTQQ8bYD69bCPJqCoVdmg24rgr7ixcAJHoEBkOzrGR6Wc7bJfnZdONjseNZn3LcqaV28wurEYRjxuYIcDRTMlY2cRXXzQU34NAIDV32x2jrpOdxezFGOJ_pR4XgFSs7Dgmt_"/>
+<div class="absolute top-sm right-sm">
+<div class="bg-secondary text-on-secondary h-12 w-12 rounded-full flex items-center justify-center font-bold text-xs shadow-lg">
+                            $45
+                        </div>
+</div>
+<div class="absolute bottom-sm left-sm flex flex-col gap-xs">
+<span class="bg-white/90 backdrop-blur-sm text-on-tertiary-fixed-variant px-2 py-1 rounded text-[10px] font-bold uppercase">Personalización por Vivi</span>
+</div>
+</div>
+<div class="p-md space-y-sm">
+<h3 class="font-h3 text-h3 text-[20px]">Bienvenida Espejada</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 italic">Vinilo de gran formato diseñado a medida para espejos o pizarras de madera.</p>
+<div class="flex gap-sm pt-sm">
+<button class="flex-1 py-3 border border-primary text-primary font-cta rounded-lg hover:bg-primary-fixed transition-colors">Consultar</button>
+<button class="flex-1 py-3 bg-primary text-on-primary font-cta rounded-lg hover:bg-primary-container transition-transform active:scale-95">Comprar</button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="glass-card rounded-xl overflow-hidden ambient-lift transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A flat lay composition of various circular and hexagonal stickers for a baby shower event, featuring soft pastel violet and mint green colors. The stickers display delicate botanical illustrations and playful serif typography. The lighting is bright and high-key, highlighting the premium matte finish of the vinyl materials on a pristine white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDDfTiPsMWFTW4YMcN6G0u63GSYCv6RBgBv-AgZrBeKNZzKyj2aBwZ0Cq2Bxa6n8f3jTc_o4FntlCTWj50zTpO-AgNr4PtwZfawykpDvUlCauTN8ZftllgMLULs09MsyAIAx-etV020GlU90fbgkFsHW2wq011pTXIEwbnRax_7q_B0y4jEtNw246MndHcU6oA3r5teEVaIIzh7cnxhNCwWs0oBFhKckdMQ4jn5Rwh5esgrFP63YoGNuWjADQUzF5vSA74k0yr"/>
+<div class="absolute top-sm right-sm">
+<div class="bg-secondary text-on-secondary h-12 w-12 rounded-full flex items-center justify-center font-bold text-xs shadow-lg">
+                            $12
+                        </div>
+</div>
+<div class="absolute bottom-sm left-sm flex flex-col gap-xs">
+<span class="bg-white/90 backdrop-blur-sm text-on-secondary-fixed-variant px-2 py-1 rounded text-[10px] font-bold uppercase">Listo para Imprimir</span>
+</div>
+</div>
+<div class="p-md space-y-sm">
+<h3 class="font-h3 text-h3 text-[20px]">Stickers Botánicos</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 italic">Plancha de 50 stickers circulares con motivos naturales para cerrar sobres o bolsas.</p>
+<div class="flex gap-sm pt-sm">
+<button class="flex-1 py-3 border border-primary text-primary font-cta rounded-lg hover:bg-primary-fixed transition-colors">Ver Detalles</button>
+<button class="flex-1 py-3 bg-primary text-on-primary font-cta rounded-lg hover:bg-primary-container transition-transform active:scale-95">Comprar</button>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="glass-card rounded-xl overflow-hidden ambient-lift transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A modern wedding table setting featuring dark slate plates and a single white vinyl name tag applied directly to the plate in a beautiful cursive font. Soft candlelight flickers in the background, creating a moody yet sophisticated dinner party vibe. The color palette is dominated by deep violets, blacks, and crisp whites, showcasing a luxurious and intimate celebratory experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxPzqWhhatHf_bu1Az94mcvvWALi6AVEldAbZgcfG_SmK22_z0WzA6NM_38jBGElbIMGpma-D91reO6sVYLI3ApbKM9puN-mJJCQUNcQifEabB-zC4ynyu_mNar233Ik_kq6WVCLz-1WT_tYL7gfhG8b1_SdlyNKsMT70xbxD33wAIU5uV0Xozs-ZG61BSXOsmmBzkjzC0a77A5tEOOwJ31wIaJbiOfY1bIRKiZG68RS3rj-6OvglsM-dSpCDtL5xh85NL1gRJ"/>
+<div class="absolute top-sm right-sm">
+<div class="bg-secondary text-on-secondary h-12 w-12 rounded-full flex items-center justify-center font-bold text-xs shadow-lg">
+                            $28
+                        </div>
+</div>
+<div class="absolute bottom-sm left-sm flex flex-col gap-xs">
+<span class="bg-white/90 backdrop-blur-sm text-primary px-2 py-1 rounded text-[10px] font-bold uppercase">Editable en Canva</span>
+</div>
+</div>
+<div class="p-md space-y-sm">
+<h3 class="font-h3 text-h3 text-[20px]">Naming para Invitados</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 italic">Plantilla para nombres individuales, perfecta para organizar el seating plan con estilo.</p>
+<div class="flex gap-sm pt-sm">
+<button class="flex-1 py-3 border border-primary text-primary font-cta rounded-lg hover:bg-primary-fixed transition-colors">Editar Plantilla</button>
+<button class="flex-1 py-3 bg-primary text-on-primary font-cta rounded-lg hover:bg-primary-container transition-transform active:scale-95">Comprar</button>
+</div>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="glass-card rounded-xl overflow-hidden ambient-lift transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="An elegant white acrylic board with minimalist black vinyl lettering outlining a 'Schedule of Events' for a destination wedding. The board stands against a backdrop of tropical palms under bright, clear sunny lighting. The design is clean and modern, emphasizing high readability and a professional e-commerce presentation with subtle violet shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIWhWnCqthZxtcRPpORHnazx-Qm5gliME9Wtmcl7EAACg_pM3j-2qJi49LGzIeEQYXH9kBvC8TJXRd1qaf6h2gS4HbtvSSH7CwQV29S29ax-3z7NQD8g78s_mH0vuImMTeRpLPZOkyitZEu0Ph0WoJpNeRgsPVAz66FriG5XbAfPShMzqBn6VQ5bd6Yby2tgpnywi_EJYcFpjW-AUZyd_VAd8EJ-5N8sUd6tHyFDLTVycDcQCSWhd9TQNjetzzwUyxwRXff6X8"/>
+<div class="absolute top-sm right-sm">
+<div class="bg-secondary text-on-secondary h-12 w-12 rounded-full flex items-center justify-center font-bold text-xs shadow-lg">
+                            $35
+                        </div>
+</div>
+<div class="absolute bottom-sm left-sm flex flex-col gap-xs">
+<span class="bg-white/90 backdrop-blur-sm text-on-tertiary-fixed-variant px-2 py-1 rounded text-[10px] font-bold uppercase">Personalización por Vivi</span>
+</div>
+</div>
+<div class="p-md space-y-sm">
+<h3 class="font-h3 text-h3 text-[20px]">Cronograma del Evento</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 italic">Panel informativo para que tus invitados no se pierdan ni un solo momento mágico.</p>
+<div class="flex gap-sm pt-sm">
+<button class="flex-1 py-3 border border-primary text-primary font-cta rounded-lg hover:bg-primary-fixed transition-colors">Consultar</button>
+<button class="flex-1 py-3 bg-primary text-on-primary font-cta rounded-lg hover:bg-primary-container transition-transform active:scale-95">Comprar</button>
+</div>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="glass-card rounded-xl overflow-hidden ambient-lift transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Festive party scene featuring large balloons with custom metallic vinyl lettering. The lighting is vibrant and colorful with purple neon highlights, creating a joyous and energetic celebration mood. The balloons are the focal point, showing how vinyl decals can enhance even simple party elements into luxury decor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArZy96HsXOUjjHcB6_ad161JxLCK35teJOSQ0FLvUmKz6zN0KUmTMbBPPV14UGDmfDs2xSCkpAema2vSoa7mHSkeWaWPnbI0rcCMVN58l8F9qKP5HEJTcsfspT_85C96p3LMsQqEhMZWsOsX3TTidggmZdPrMKz7bilwAwU5BZH1BgsyDtdNcJ5cQ-sudTL86Xspcu0Wohl5jfaCmQMd_btXqeGIw78X9YmXBw0Qdaq8ceuxa-B9K1je-H7nqfy4Wd9jdKaqJH"/>
+<div class="absolute top-sm right-sm">
+<div class="bg-secondary text-on-secondary h-12 w-12 rounded-full flex items-center justify-center font-bold text-xs shadow-lg">
+                            $18
+                        </div>
+</div>
+<div class="absolute bottom-sm left-sm flex flex-col gap-xs">
+<span class="bg-white/90 backdrop-blur-sm text-on-secondary-fixed-variant px-2 py-1 rounded text-[10px] font-bold uppercase">Listo para Imprimir</span>
+</div>
+</div>
+<div class="p-md space-y-sm">
+<h3 class="font-h3 text-h3 text-[20px]">Deco Globos Gigantes</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 italic">Frases cortas e impactantes para aplicar en globos de látex o burbujas transparentes.</p>
+<div class="flex gap-sm pt-sm">
+<button class="flex-1 py-3 border border-primary text-primary font-cta rounded-lg hover:bg-primary-fixed transition-colors">Ver Detalles</button>
+<button class="flex-1 py-3 bg-primary text-on-primary font-cta rounded-lg hover:bg-primary-container transition-transform active:scale-95">Comprar</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Custom Order CTA -->
+<section class="mt-xl mb-xl bg-surface-container rounded-3xl p-lg flex flex-col md:flex-row items-center justify-between gap-lg overflow-hidden relative">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full -mr-20 -mt-20 blur-3xl"></div>
+<div class="flex-1 space-y-md z-10">
+<h2 class="font-h2 text-h2 text-on-background">¿Buscas algo totalmente único?</h2>
+<p class="text-body-lg text-on-surface-variant">Realizamos diseños de vinilos personalizados para cualquier superficie y temática. Cuéntanos tu idea y Vivi la hará realidad.</p>
+<button class="bg-primary text-on-primary font-cta px-lg py-4 rounded-full hover:shadow-xl transition-all flex items-center gap-sm">
+                    Hablar con un Diseñador
+                    <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="flex-1 w-full max-w-md z-10">
+<img class="rounded-2xl shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500" data-alt="A clean, professional design studio workspace showing a designer's hand using a stylus on a high-end tablet, sketching elegant floral motifs and calligraphy. The desk is organized with swatches of pastel violet papers, fine liners, and a warm cup of coffee. The lighting is soft and artistic, emphasizing a creative and meticulous design process for custom invitations and vinyls." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6uUXJSZQTybEt1wnVc3oSGhCwecEnuxup4iwfyATynZ5AiDyZ0c0GSVinf2qZfs2j17Ay97odNbOyz3Jj4a2t_bONXbOiKoqnBH2jPG3qZf8encAdBJ6Hwy5yu_460zsVNYPpozW-RjHFgdl3CoHedaLWFPKoBtYqG7SEvv041VzUrzjhCA70MPaGxBLWtBa4YRLuhhMnZ2puDMcq8Ky-amqfxvpk5wEgyClMq9XQ-bA_mnVY6ZQTwhnKI3mMMI191DSrZC9d"/>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 mt-24 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 font-noto-serif text-sm">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center px-8">
+<div class="mb-8 md:mb-0">
+<div class="text-xl font-bold text-slate-900 dark:text-white mb-2">log.vividigital</div>
+<p class="text-slate-500 dark:text-slate-400 max-w-xs italic">Diseños festivos para momentos únicos.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-md mb-8 md:mb-0">
+<a class="text-slate-500 hover:text-violet-600 transition-all hover:underline" href="#">Preguntas Frecuentes</a>
+<a class="text-slate-500 hover:text-violet-600 transition-all hover:underline" href="#">Términos y Condiciones</a>
+<a class="text-slate-500 hover:text-violet-600 transition-all hover:underline" href="#">Métodos de Pago</a>
+<a class="text-slate-500 hover:text-violet-600 transition-all hover:underline" href="#">Contacto</a>
+</div>
+<div class="text-slate-400 text-[12px] opacity-80 hover:opacity-100 transition-opacity">
+                © 2024 log.vividigital. Todos los derechos reservados.
+            </div>
+</div>
+</footer>
+</body></html>

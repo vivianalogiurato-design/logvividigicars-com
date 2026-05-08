@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Noto+Serif:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-highest": "#dde4e6",
+                      "primary-container": "#7c3aed",
+                      "secondary": "#ae2f34",
+                      "on-secondary-fixed": "#410006",
+                      "secondary-container": "#ff6b6b",
+                      "on-primary": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "outline-variant": "#ccc3d8",
+                      "outline": "#7b7487",
+                      "on-tertiary-fixed-variant": "#00504c",
+                      "on-surface": "#161d1f",
+                      "surface-variant": "#dde4e6",
+                      "surface-container-high": "#e2e9ec",
+                      "surface-dim": "#d4dbdd",
+                      "on-tertiary-container": "#7ff9ef",
+                      "error-container": "#ffdad6",
+                      "inverse-primary": "#d2bbff",
+                      "on-secondary-fixed-variant": "#8c1520",
+                      "surface-container-low": "#eef5f7",
+                      "tertiary": "#005854",
+                      "inverse-surface": "#2b3234",
+                      "tertiary-fixed": "#7cf6ec",
+                      "on-secondary-container": "#6d0010",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-fixed": "#ffdad8",
+                      "primary": "#630ed4",
+                      "on-surface-variant": "#4a4455",
+                      "on-primary-fixed-variant": "#5a00c6",
+                      "on-background": "#161d1f",
+                      "surface-bright": "#f4fafd",
+                      "secondary-fixed-dim": "#ffb3b0",
+                      "on-tertiary-fixed": "#00201e",
+                      "background": "#f4fafd",
+                      "error": "#ba1a1a",
+                      "on-error-container": "#93000a",
+                      "tertiary-fixed-dim": "#5dd9d0",
+                      "tertiary-container": "#00736d",
+                      "on-primary-fixed": "#25005a",
+                      "on-primary-container": "#ede0ff",
+                      "surface": "#f4fafd",
+                      "primary-fixed-dim": "#d2bbff",
+                      "on-secondary": "#ffffff",
+                      "surface-tint": "#732ee4",
+                      "surface-container": "#e8eff1",
+                      "inverse-on-surface": "#ebf2f4",
+                      "primary-fixed": "#eaddff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xs": "4px",
+                      "gutter": "24px",
+                      "sm": "12px",
+                      "margin-mobile": "16px",
+                      "base": "8px",
+                      "lg": "48px",
+                      "margin-desktop": "64px",
+                      "xl": "80px",
+                      "md": "24px"
+              },
+              "fontFamily": {
+                      "cta": ["Plus Jakarta Sans"],
+                      "body-lg": ["Plus Jakarta Sans"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "label-sm": ["Plus Jakarta Sans"],
+                      "h2": ["Noto Serif"],
+                      "h1": ["Noto Serif"],
+                      "h3": ["Noto Serif"]
+              },
+              "fontSize": {
+                      "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center max-w-[1200px] mx-auto px-gutter py-sm w-full">
+<div class="font-h3 text-h3 font-bold text-primary tracking-tight">log.vividigital</div>
+<nav class="hidden md:flex items-center gap-md">
+<a class="text-primary border-b-2 border-primary pb-1 font-body-md" href="#">Weddings</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">15th Birthday</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Baptism</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Religious</a>
+</nav>
+<div class="flex items-center gap-base">
+<button class="p-2 hover:bg-surface-container-high/50 rounded-lg transition-all active:scale-95">
+<span class="material-symbols-outlined text-primary">shopping_cart</span>
+</button>
+<button class="p-2 hover:bg-surface-container-high/50 rounded-lg transition-all active:scale-95">
+<span class="material-symbols-outlined text-primary">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-[72px]">
+<!-- Hero Section -->
+<section class="relative w-full overflow-hidden bg-surface-container-low py-xl px-gutter">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row items-center gap-xl relative z-10">
+<div class="w-full md:w-1/2 text-left">
+<h1 class="font-h1 text-h1 text-on-surface mb-md">Crea Momentos Inolvidables con Invitaciones Digitales Editables</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg">Plantillas premium diseñadas para celebrar los hitos más importantes de tu vida. Edita fácilmente en Canva y comparte al instante.</p>
+<div class="flex flex-wrap gap-md">
+<button class="font-cta text-cta bg-primary text-on-primary px-xl py-md rounded-xl hover:opacity-90 transition-all shadow-lg active:scale-95">
+                            Ver Colecciones
+                        </button>
+<button class="font-cta text-cta border-2 border-primary text-primary px-xl py-md rounded-xl hover:bg-primary/5 transition-all active:scale-95">
+                            ¿Cómo funciona?
+                        </button>
+</div>
+</div>
+<div class="w-full md:w-1/2 relative">
+<div class="aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl transform rotate-3 bg-primary-container/10">
+<img class="w-full h-full object-cover" data-alt="An elegant, high-end digital wedding invitation mockup displayed on a modern smartphone. The design features sophisticated typography with gold accents and soft floral borders against a pristine white background. The smartphone rests on a silk fabric surface under soft, warm natural sunlight, creating a luxurious and aspirational atmosphere that reflects the brand's violet-tinged professional aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4sYLrQbBom48zfuawedknJ_kw5rnYeYYDy3nsHPrXyrcPvOy_tUq-rybyWGkgjLPQ7h8gDpzpfr_LkQnpCjBpVxDqOuW6CgWgYcjahnie4EUkw8-jemZgdondPP5G9jE7KPfiqxEp64VRlRPyElLclRgx3zjp8itpPvfEb6uuz1EoQ3s88endfcsuPibqNn9MzKR9VaBye8_VIhgDbgjrFrOrBJ-MlwyR3pTIe9hdBg_vnSBsij6OPpaIFkyX0GkQ8IRLtzw8"/>
+</div>
+<div class="absolute -bottom-base -left-base glass-card p-md rounded-xl shadow-xl flex items-center gap-base">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">stars</span>
+<div>
+<p class="font-label-sm text-label-sm text-primary">DISEÑO EXCLUSIVO</p>
+<p class="font-body-md text-body-md font-semibold text-on-surface">Calidad Premium</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-primary/5 to-transparent pointer-events-none"></div>
+<div class="absolute -top-xl -right-xl w-64 h-64 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+</section>
+<!-- Canva Integration Alert -->
+<section class="max-w-[1200px] mx-auto px-gutter my-lg">
+<div class="bg-primary-fixed text-on-primary-fixed-variant p-md rounded-xl flex items-center gap-md">
+<span class="material-symbols-outlined text-[32px]">auto_fix_high</span>
+<div>
+<h4 class="font-h3 text-h3 text-[18px]">Diseñado para Canva</h4>
+<p class="font-body-md text-body-md">Personaliza colores, textos y fotos sin necesidad de programas complejos. 100% compatible con cuentas gratuitas.</p>
+</div>
+</div>
+</section>
+<!-- Shop by Category -->
+<section class="max-w-[1200px] mx-auto px-gutter py-xl">
+<div class="flex justify-between items-end mb-lg">
+<div>
+<h2 class="font-h2 text-h2 text-on-surface mb-xs">Explora por Categoría</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Encuentra el estilo perfecto para tu evento.</p>
+</div>
+<a class="text-primary font-cta text-cta flex items-center gap-xs group" href="#">
+                    Ver todas <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-md">
+<!-- Category Card: Weddings -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-2xl overflow-hidden relative mb-base bg-surface-container shadow-sm hover:shadow-xl transition-all">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A luxurious wedding table setting featuring elegant stationery, ivory candles, and soft lavender flowers. The lighting is bright and airy with a romantic feel. The visual focus is on a beautifully designed wedding invitation that uses serif typography and clean lines, embodying a high-end celebratory atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj48zssvY5BQ6n8ImD5yVCP0_o9GGXSO8-p6e6FEoxL9eRkcSZkWNEyRLleye2ar7pSIfBiu48mRYgaTAR37y7dNhgsrYJUoq-cx17RDplTcILqimWdzDSkRbsend96dUptQIR-t0nhDdgf_OV5ebao-5H_UTnIHEGzNqKQhp12saMKDYdZdL3DyXcqJdV16vK-9mra90yxxRYarYa40dbSDq85VqTy5nXYPHWlCqul9DCYn4kYOg0-XkPSTGPpYSD0Cs2CNvG"/>
+<div class="absolute top-sm right-sm bg-white/90 backdrop-blur px-sm py-xs rounded-full shadow-sm">
+<span class="font-label-sm text-label-sm text-primary">NUEVO</span>
+</div>
+</div>
+<h3 class="font-h3 text-h3 text-[20px] text-on-surface">Weddings</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Elegancia atemporal</p>
+</div>
+<!-- Category Card: 15th Birthday -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-2xl overflow-hidden relative mb-base bg-surface-container shadow-sm hover:shadow-xl transition-all">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A vibrant and festive scene celebrating a 15th birthday or Quinceañera. Soft pink and violet balloons float in a high-key lit space. The composition includes a digital tablet showcasing a colorful, modern invitation design with glitter effects and bold typography, perfectly capturing a joyful milestone celebration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4fbNbtaUO3_BwjrLMwC_vLaZKOSG3nZ1WH9-1Fz8vGtjAVopT2kKYEUabwDBl_1VEjNsH_4Taak3qWJL2b0UN0tgPvTLrjSar3udF3f9NjbdDv4h_y5G9LwTgRoRiJ_9rE0zzsbQTkhywbdY4E6h3BeUN2sMGd-zyQ2NkYmq2CviE0ObqU-9q0ScF835RBeMma08yX-wraD3Oyze_FZyUQVYjf8qCNUjBz-x_2CjZUMNKmADdDKK-H17n_wyyL-VWUlpscR-j"/>
+</div>
+<h3 class="font-h3 text-h3 text-[20px] text-on-surface">15th Birthday</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Momentos mágicos</p>
+</div>
+<!-- Category Card: Baptism -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-2xl overflow-hidden relative mb-base bg-surface-container shadow-sm hover:shadow-xl transition-all">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A serene and clean baptism-themed aesthetic. The scene features delicate white lace, a silver cross, and pale blue ribbon. A minimalist digital invitation is highlighted, emphasizing clarity and grace through subtle serif fonts and a bright, soft-focused background that feels peaceful and reverent." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJSzd4qYcu7PG3h9PcMzLibNWZWgZj6aOGXGkr2AR1aN6U909B2jJAK89Qn0H_RNJ1OsirK0hTLIsMhv0A9dU-alzkZHbqzHJs2qa7qJXY8FIjzUUFm-upLuzGIWFpZ0FLdZAgMOAzBT47UDu6Kpxm3J3Dak2Gp2VSNFYsa_1rfXqmVLOQn7Lf_K0gjgRuD3ouNXBIznSy7PIIJk9LA00upenRR7h4M0Il3EvJ7wZIlQTDkZ6K1xaVRAB7pbJ9oBcub1wmjvTv"/>
+</div>
+<h3 class="font-h3 text-h3 text-[20px] text-on-surface">Baptism</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Pureza y fe</p>
+</div>
+<!-- Category Card: Religious -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-2xl overflow-hidden relative mb-base bg-surface-container shadow-sm hover:shadow-xl transition-all">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A dignified and respectful religious celebration setting. Soft warm lighting illuminates a wooden table with simple floral arrangements and a textured paper invitation. The design uses classic serif typography and traditional motifs, conveying a sense of community and spiritual importance in a clean, modern way." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABUP2ZVhUvhZNSiaubXTFJnSJ5JBqBmvtbBUMK0tZwHeM2NERvJpeQECaMfUtt1Xrcjwx8IFejXa3kGQK4TewoB_bNzCnw5nrh06xs9EZlJF2FulnYP1MY7ZckxnHuRJjIJ9n-tEZETleaskuCyNL3QcMPdO0-pZU6TjfvM4MiIcREbOFkp-AOgd9s4R79jtwcF6xAj_Dq47zLBzlJ5ueIHWAUFOHIdNyBrEW_GEMvfDz15YSRRK9UMjkiOH3edepcSMMSsfCL"/>
+</div>
+<h3 class="font-h3 text-h3 text-[20px] text-on-surface">Religious</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Eventos sagrados</p>
+</div>
+</div>
+</section>
+<!-- Benefits Section -->
+<section class="bg-surface-container-lowest py-xl border-y border-outline-variant/30">
+<div class="max-w-[1200px] mx-auto px-gutter grid grid-cols-1 md:grid-cols-3 gap-xl">
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-primary text-[32px]">bolt</span>
+</div>
+<h3 class="font-h3 text-h3 text-[20px] mb-base">Instant Delivery</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Recibe tu acceso a la plantilla inmediatamente después de tu compra. Sin esperas.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-primary text-[32px]">edit_note</span>
+</div>
+<h3 class="font-h3 text-h3 text-[20px] mb-base">100% Editable in Canva</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Cambia textos, fuentes, colores e imágenes con unos pocos clics. Muy fácil de usar.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-primary text-[32px]">verified_user</span>
+</div>
+<h3 class="font-h3 text-h3 text-[20px] mb-base">Secure Payment</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Paga de forma segura con PayPal, Mercado Pago o Transferencia Bancaria.</p>
+</div>
+</div>
+</section>
+<!-- Featured Product Preview (Bento Style) -->
+<section class="max-w-[1200px] mx-auto px-gutter py-xl">
+<h2 class="font-h2 text-h2 text-center mb-xl">Invitaciones Destacadas</h2>
+<div class="grid grid-cols-1 md:grid-cols-6 grid-rows-2 gap-md h-[800px] md:h-[600px]">
+<div class="md:col-span-3 md:row-span-2 group relative rounded-2xl overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A close-up shot of a sophisticated wedding invitation card featuring elegant copper foil lettering on charcoal grey paper. The card is placed next to a matching envelope and a sprig of dried lavender. The lighting is soft and directional, highlighting the metallic texture and premium paper quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9hCqg8MokuK2Dt9SmH26RaJ-xbJ0cOI-NwPgljm_KWoqs7ibzvKJbnXOX8pRwOoNmwkpYn6W4MNOc3IT-g_G4wFkmXKCFxIImkDqC1AJfg-FKFhkIGmrainLfxBAZdtk3DhBlmDD_chtBn12fPTLsKEzO7w23WjkMoWSnk_ldma_6DahWEZdqHB13ix1OIuiVRC_mlwitMXg6Ut9P39Ba3XJthhGEDk1AZCUjwei_muzncR2gR-e8IMwU5h3ELd_yk6AGK5q8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-md left-md text-white">
+<span class="font-label-sm text-label-sm bg-primary px-sm py-xs rounded-full">DESTACADO</span>
+<h4 class="font-h3 text-h3 text-white mt-xs">Colección Nupcial "Midnight"</h4>
+<p class="font-body-md">Desde $19.99</p>
+</div>
+</div>
+<div class="md:col-span-3 md:row-span-1 group relative rounded-2xl overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A celebratory 15th birthday scene with gold sparklers and a festive atmosphere. The image is bright and energetic. In the foreground, a digital mockup of an invitation with glitter and elegant font is displayed on a tablet, symbolizing a high-energy party atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9Erc8xKf4a0Zq38-YDfOG5gDsDWbgM4K9w0-_bt3ABA5BS58R1ngc05Zhk5jmxZgZncZh2ijSG-Hg1T6fOiFjleLn8PDKnw70LOx-aXs4QSZjrLcfAwr0aPbFhpb-vlM6igyQnpssfdd6Tx3JlHXSi4sVB8a_4oGSpH_93mFBMWYdwTwYdVW9hNPtj70wujl-WZlbNCOFFFW5i7UZJ6PwztUNUMaU49PCGMGXtQzn2tgsWxmHCUb6Ny7TxLrjhoozAd0gixPr"/>
+<div class="absolute inset-0 bg-black/20"></div>
+<div class="absolute bottom-md left-md text-white">
+<h4 class="font-h3 text-h3 text-[20px]">Golden Celebration</h4>
+</div>
+</div>
+<div class="md:col-span-3 md:row-span-1 group relative rounded-2xl overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A clean and modern baby shower setup featuring light pastel decorations and soft nursery furniture. A minimalist digital invitation is highlighted on a smartphone, showcasing cute illustrations and soft serif typography, radiating warmth and excitement for a new arrival." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkre8mGJ0XdjyDBCXeqCNE1Luhy-RJ8wKb3yrBqZPAs-X7vqzsiFIL4O69ACYYpec5SIFROvJSCvmaUBneenfBL0eHT7ExWjyoCi9e9ezAKRHyUEoAunMiMFKZYqMX68Pc7HEZFmyW-RxyIvNup_h2R9SD4O5t1hmNjwyAdh4EX9jW5MAidLwLHm0QLgQEo5846IL7jTJi9xlTxvRBtT92SpsQronofSu8utCvrXha_cUZtFW6JhHK_zUMvEHgin9gDUC9jHcq"/>
+<div class="absolute bottom-md left-md text-white">
+<h4 class="font-h3 text-h3 text-[20px]">Modern Baby Shower</h4>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full mt-xl border-t border-outline-variant/20">
+<div class="max-w-[1200px] mx-auto px-gutter py-lg flex flex-col md:flex-row justify-between items-start gap-xl">
+<div class="flex flex-col gap-md max-w-[300px]">
+<div class="font-h3 text-h3 text-primary font-bold">log.vividigital</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Elegant Canva Templates for Memorable Events. Diseñamos con amor para tus momentos más especiales.</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-xl">
+<div class="flex flex-col gap-base">
+<h5 class="font-label-sm text-label-sm text-on-surface uppercase tracking-widest">Colecciones</h5>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Bodas</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">XV Años</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Bautizos</a>
+</div>
+<div class="flex flex-col gap-base">
+<h5 class="font-label-sm text-label-sm text-on-surface uppercase tracking-widest">Soporte</h5>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Preguntas Frecuentes</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Contacto</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Términos</a>
+</div>
+<div class="flex flex-col gap-base">
+<h5 class="font-label-sm text-label-sm text-on-surface uppercase tracking-widest">Pagos</h5>
+<span class="text-on-surface-variant font-body-md">PayPal</span>
+<span class="text-on-surface-variant font-body-md">Mercado Pago</span>
+<span class="text-primary font-bold font-body-md">Transfer (10% OFF)</span>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-gutter py-md border-t border-outline-variant/10 flex justify-between items-center">
+<p class="font-body-md text-body-md text-on-surface-variant/70 text-sm">© 2024 log.vividigital. Elegant Canva Templates for Memorable Events.</p>
+<div class="flex gap-base">
+<span class="material-symbols-outlined text-on-surface-variant">Notebook</span>
+<span class="material-symbols-outlined text-on-surface-variant">photo_camera</span>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center px-4 py-base lg:hidden bg-surface/90 backdrop-blur-xl z-50 rounded-t-xl shadow-[0_-4px_12px_rgba(0,0,0,0.05)]">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-4 py-2 active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-highest transition-colors active:scale-90" href="#">
+<span class="material-symbols-outlined">celebration</span>
+<span class="font-label-sm text-label-sm">Events</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-highest transition-colors active:scale-90" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-label-sm text-label-sm">My Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-highest transition-colors active:scale-90" href="#">
+<span class="material-symbols-outlined">admin_panel_settings</span>
+<span class="font-label-sm text-label-sm">Admin</span>
+</a>
+</nav>
+</body></html>

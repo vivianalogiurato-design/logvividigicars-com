@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#25005a",
+                    "tertiary-fixed": "#7cf6ec",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#e8eff1",
+                    "tertiary-fixed-dim": "#5dd9d0",
+                    "on-surface": "#161d1f",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "on-error-container": "#93000a",
+                    "surface-container-high": "#e2e9ec",
+                    "surface": "#f4fafd",
+                    "on-secondary-fixed-variant": "#8c1520",
+                    "surface-tint": "#732ee4",
+                    "on-primary-container": "#ede0ff",
+                    "on-background": "#161d1f",
+                    "inverse-on-surface": "#ebf2f4",
+                    "on-tertiary-fixed": "#00201e",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#005854",
+                    "surface-container-low": "#eef5f7",
+                    "on-tertiary-container": "#7ff9ef",
+                    "secondary-fixed": "#ffdad8",
+                    "tertiary-container": "#00736d",
+                    "inverse-primary": "#d2bbff",
+                    "secondary": "#ae2f34",
+                    "on-tertiary-fixed-variant": "#00504c",
+                    "on-secondary-fixed": "#410006",
+                    "on-secondary-container": "#6d0010",
+                    "secondary-container": "#ff6b6b",
+                    "outline-variant": "#ccc3d8",
+                    "on-surface-variant": "#4a4455",
+                    "primary-container": "#7c3aed",
+                    "surface-bright": "#f4fafd",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-highest": "#dde4e6",
+                    "primary-fixed-dim": "#d2bbff",
+                    "error": "#ba1a1a",
+                    "background": "#f4fafd",
+                    "secondary-fixed-dim": "#ffb3b0",
+                    "primary-fixed": "#eaddff",
+                    "outline": "#7b7487",
+                    "surface-variant": "#dde4e6",
+                    "surface-dim": "#d4dbdd",
+                    "inverse-surface": "#2b3234",
+                    "error-container": "#ffdad6",
+                    "primary": "#630ed4",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "sm": "12px",
+                    "xl": "80px",
+                    "md": "24px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px",
+                    "xs": "4px",
+                    "lg": "48px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "h1": ["Noto Serif"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "cta": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "h3": ["Noto Serif"],
+                    "h2": ["Noto Serif"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background antialiased">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-violet-100 dark:border-slate-800 shadow-sm">
+<div class="flex justify-between items-center px-6 py-4 max-w-[1200px] mx-auto w-full">
+<a class="text-2xl font-bold text-violet-700 dark:text-violet-300 italic font-h1" href="#">log.vividigital</a>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-slate-600 dark:text-slate-400 font-medium font-body-md hover:text-violet-500 transition-colors duration-200" href="#">Bodas</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-body-md hover:text-violet-500 transition-colors duration-200" href="#">Bautismos</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-body-md hover:text-violet-500 transition-colors duration-200" href="#">Cumpleaños</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-body-md hover:text-violet-500 transition-colors duration-200" href="#">XV Años</a>
+<a class="text-violet-700 dark:text-violet-300 border-b-2 border-violet-600 font-semibold font-body-md" href="#">Religiosos</a>
+</nav>
+<div class="flex items-center space-x-4">
+<button class="p-2 transition-transform scale-95 active:scale-90"><span class="material-symbols-outlined text-slate-600">shopping_cart</span></button>
+<button class="p-2 transition-transform scale-95 active:scale-90"><span class="material-symbols-outlined text-slate-600">account_circle</span></button>
+</div>
+</div>
+</header>
+<main class="pt-24 max-w-[1200px] mx-auto px-6">
+<!-- Hero Section -->
+<section class="py-lg flex flex-col items-center text-center">
+<span class="text-primary font-label-sm uppercase tracking-widest mb-base">Celebraciones Sagradas</span>
+<h1 class="font-h1 text-h1 text-on-background mb-md">Invitaciones de Primera Comunión</h1>
+<p class="text-body-lg text-on-surface-variant max-w-2xl mb-lg">
+                Diseños exclusivos que capturan la solemnidad y la luz de este momento único. 
+                Edita fácilmente en Canva y comparte la alegría con tus seres queridos.
+            </p>
+<!-- Promo Banner -->
+<div class="w-full max-w-3xl bg-primary-container text-on-primary-container rounded-xl p-md flex items-center justify-between border border-primary/20">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-3xl">account_balance</span>
+<div class="text-left">
+<p class="font-cta text-cta">15% DE DESCUENTO ADICIONAL</p>
+<p class="text-sm opacity-90">Pagando mediante transferencia bancaria en ARS</p>
+</div>
+</div>
+<div class="hidden sm:block">
+<span class="material-symbols-outlined text-4xl opacity-20">verified_user</span>
+</div>
+</div>
+</section>
+<!-- Category Grid -->
+<section class="py-lg">
+<div class="flex flex-col md:flex-row justify-between items-end mb-lg gap-md">
+<div>
+<h2 class="font-h2 text-h2 text-on-background">Catálogo Exclusivo</h2>
+<p class="text-on-surface-variant font-body-md">Elige el estilo que mejor represente tu fe y elegancia.</p>
+</div>
+<div class="flex gap-sm">
+<button class="px-md py-xs rounded-full border border-outline text-label-sm hover:bg-surface-container-high transition-colors">Filtrar por Estilo</button>
+<button class="px-md py-xs rounded-full border border-outline text-label-sm hover:bg-surface-container-high transition-colors">Ordenar por Precio</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Style: Sacro -->
+<article class="group bg-surface-container-lowest rounded-xl overflow-hidden border border-surface-variant shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img alt="Estilo Sacro" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A solemn and sacred first communion invitation design featuring gold foil religious icons like a chalice and cross on a pristine white textured paper background. The scene is illuminated by soft, heavenly light from a side window, creating deep, elegant shadows and a peaceful atmosphere. High-end e-commerce photography style with a focus on paper texture and gold shimmer." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5ulKqZZ0f8oNVfSfvgLKPC7SC6pAsHfBOnr8fbFy7kmv7U0sE4UbaOgZwSbrAlJsG2xouDX6mnx0y0LMKymwY0wcZYCvuWG99Sov8TqpybVMYdHqNwMTkf53snsG0iOoVfUiYyEeSS9-AOjnHd3B53pDHnhLoQ07gy-g6kIAWxNAX9sE1UJ2-kMAFvyx4Bq8mWmgr_CBL1USYnQkTGxYWourn5ZihK3ThUWU_UlmrDwTh-TWn351KYC6pKXQqHCjwYuf4eCZg"/>
+<div class="absolute top-4 left-4 bg-white/90 px-3 py-1 rounded-full text-label-sm font-bold text-primary glass-panel">Sacro</div>
+<div class="absolute top-4 right-4 bg-secondary-container text-on-secondary-container h-12 w-12 rounded-full flex flex-col items-center justify-center font-bold text-[10px] shadow-lg">
+<span>SAVE</span>
+<span>15%</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-h3 text-h3 mb-xs">Luz Divina</h3>
+<p class="text-on-surface-variant text-sm mb-md">Elegancia tradicional con detalles en oro y tipografías clásicas.</p>
+<div class="flex justify-between items-center mb-md">
+<div>
+<p class="text-xs text-on-surface-variant line-through">USD 12.00</p>
+<p class="font-bold text-lg text-primary">USD 8.50</p>
+</div>
+<div class="text-right">
+<p class="text-xs text-on-surface-variant line-through">ARS 11.500</p>
+<p class="font-bold text-lg text-secondary">ARS 8.200</p>
+</div>
+</div>
+<div class="flex gap-sm">
+<button class="flex-1 border border-primary text-primary font-cta py-sm rounded-lg hover:bg-primary/5 transition-colors">Editar</button>
+<button class="flex-1 bg-primary text-on-primary font-cta py-sm rounded-lg hover:shadow-lg transition-all">Comprar</button>
+</div>
+</div>
+</article>
+<!-- Style: Floral Acuarela -->
+<article class="group bg-surface-container-lowest rounded-xl overflow-hidden border border-surface-variant shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img alt="Floral Acuarela" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A delicate floral watercolor communion invitation with soft pastel pink and lavender flowers framing a central religious message. The aesthetic is clean, light, and airy, set against a blurred background of a sunny spring garden. The lighting is warm and golden, evoking a sense of joy and natural beauty. Professional product shot for a digital template store." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTdRMy5yVBaOYLNp2oie2ymuyVxCfo2a3nF5gJjB0BXF35a5v5zyQZcgD9kvT-vWP2_mvA12kGuaq3JD2TyNgPw6xQcO41k8muSmwLOblWrp_m3wg5ZOHspPE68qEDd7YyGxdIoWMCLzDuR2M7jsm_NONitwWH_N_TGS1amGEWYXl95tIQLKKpbxRN5ucY0ClSsPaFgmRoz3yom6qr-9N9uKSkgjg16yXK3SU0zsHpobemCvieUqlby-s16ILsEKaBlYalt4--"/>
+<div class="absolute top-4 left-4 bg-white/90 px-3 py-1 rounded-full text-label-sm font-bold text-primary glass-panel">Floral Acuarela</div>
+</div>
+<div class="p-md">
+<h3 class="font-h3 text-h3 mb-xs">Jardín de Fe</h3>
+<p class="text-on-surface-variant text-sm mb-md">Suaves pinceladas naturales para una celebración fresca y emotiva.</p>
+<div class="flex justify-between items-center mb-md">
+<div>
+<p class="text-xs text-on-surface-variant">Precio Global</p>
+<p class="font-bold text-lg text-primary">USD 7.90</p>
+</div>
+<div class="text-right">
+<p class="text-xs text-on-surface-variant">Argentina</p>
+<p class="font-bold text-lg text-secondary">ARS 7.500</p>
+</div>
+</div>
+<div class="flex gap-sm">
+<button class="flex-1 border border-primary text-primary font-cta py-sm rounded-lg hover:bg-primary/5 transition-colors">Editar</button>
+<button class="flex-1 bg-primary text-on-primary font-cta py-sm rounded-lg hover:shadow-lg transition-all">Comprar</button>
+</div>
+</div>
+</article>
+<!-- Style: Clásico -->
+<article class="group bg-surface-container-lowest rounded-xl overflow-hidden border border-surface-variant shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img alt="Estilo Clásico" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A minimalist and classic first communion invitation using premium serif typography on off-white heavy cardstock. A single embossed silver dove symbol sits at the top. The lighting is high-key and professional, focusing on the clean lines and sophisticated layout. The mood is respectful, timeless, and high-end, perfect for a formal religious ceremony." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZbBnD0UvxKXDBN5Y9lOQ3e_uB_meRA19JjbnilMqfKKweTAPzQUHpSzoB7dgevreHWrqDhOiHOcQ6TcdU6lHyaWYeAVoGHULZnRirSiLfARJYGgp0e3mFQ7_xKimkYLqYhaQP58li_CTFsjxDs-GBa4PRwUXRGc4eQNM1UaTdtQ518BInlzuEo3TezghvWIDVHI2FDW4QpXi9pAqKineGipkvWQlPKJevrxdT87RUhxmWxFSm8qPEsKGfQpB98rIMQ9eEr7j5"/>
+<div class="absolute top-4 left-4 bg-white/90 px-3 py-1 rounded-full text-label-sm font-bold text-primary glass-panel">Clásico</div>
+</div>
+<div class="p-md">
+<h3 class="font-h3 text-h3 mb-xs">Pureza Minimal</h3>
+<p class="text-on-surface-variant text-sm mb-md">Diseño sobrio y atemporal donde la tipografía es la protagonista.</p>
+<div class="flex justify-between items-center mb-md">
+<div>
+<p class="text-xs text-on-surface-variant">Precio Global</p>
+<p class="font-bold text-lg text-primary">USD 9.00</p>
+</div>
+<div class="text-right">
+<p class="text-xs text-on-surface-variant">Argentina</p>
+<p class="font-bold text-lg text-secondary">ARS 8.800</p>
+</div>
+</div>
+<div class="flex gap-sm">
+<button class="flex-1 border border-primary text-primary font-cta py-sm rounded-lg hover:bg-primary/5 transition-colors">Editar</button>
+<button class="flex-1 bg-primary text-on-primary font-cta py-sm rounded-lg hover:shadow-lg transition-all">Comprar</button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Canva Alert Section -->
+<section class="mt-xl bg-surface-container-low rounded-2xl p-lg flex flex-col md:flex-row items-center gap-lg">
+<div class="flex-1">
+<div class="flex items-center gap-base text-primary mb-sm">
+<span class="material-symbols-outlined">auto_awesome</span>
+<h2 class="font-h2 text-h2">Personaliza en segundos</h2>
+</div>
+<p class="text-body-lg text-on-surface mb-md">Todas nuestras invitaciones son plantillas de <strong>Canva</strong>. No necesitas software costoso ni conocimientos de diseño. Cambia nombres, fechas y fotos con un clic.</p>
+<div class="flex flex-wrap gap-md">
+<div class="flex items-center gap-xs text-sm font-semibold">
+<span class="material-symbols-outlined text-primary">check_circle</span> Acceso inmediato
+                    </div>
+<div class="flex items-center gap-xs text-sm font-semibold">
+<span class="material-symbols-outlined text-primary">check_circle</span> Edición ilimitada
+                    </div>
+<div class="flex items-center gap-xs text-sm font-semibold">
+<span class="material-symbols-outlined text-primary">check_circle</span> Calidad de Impresión
+                    </div>
+</div>
+</div>
+<div class="w-full md:w-1/3 aspect-video bg-white rounded-xl shadow-lg flex items-center justify-center p-md border border-outline-variant">
+<div class="text-center">
+<span class="material-symbols-outlined text-5xl text-violet-300 mb-base">play_circle</span>
+<p class="text-label-sm uppercase text-slate-400">Ver Tutorial de Edición</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 mt-24 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
+<div class="flex flex-col md:flex-row justify-between items-start px-8 max-w-[1200px] mx-auto gap-lg">
+<div class="max-w-sm">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white font-h1 mb-base">log.vividigital</h3>
+<p class="text-slate-500 font-body-md mb-md">© 2024 log.vividigital. Diseños festivos para momentos únicos.</p>
+<div class="space-y-2">
+<div class="flex items-center gap-sm text-slate-600">
+<span class="material-symbols-outlined text-violet-600">mail</span>
+<a class="hover:text-violet-600 transition-colors" href="mailto:contacto.vividigital@gmail.com">contacto.vividigital@gmail.com</a>
+</div>
+<div class="flex items-center gap-sm text-slate-600">
+<span class="material-symbols-outlined text-violet-600">phone_iphone</span>
+<a class="hover:text-violet-600 transition-colors" href="https://wa.me/2214768035">+54 221 476-8035</a>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-xl">
+<div>
+<h4 class="font-bold text-slate-900 mb-md uppercase tracking-wider text-xs">Explorar</h4>
+<ul class="space-y-sm">
+<li><a class="text-slate-500 hover:text-violet-600 transition-all font-body-md text-sm" href="#">Preguntas Frecuentes</a></li>
+<li><a class="text-slate-500 hover:text-violet-600 transition-all font-body-md text-sm" href="#">Términos y Condiciones</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 mb-md uppercase tracking-wider text-xs">Soporte</h4>
+<ul class="space-y-sm">
+<li><a class="text-slate-500 hover:text-violet-600 transition-all font-body-md text-sm" href="#">Métodos de Pago</a></li>
+<li><a class="text-slate-500 hover:text-violet-600 transition-all font-body-md text-sm" href="#">Contacto</a></li>
+</ul>
+</div>
+</div>
+</div>
+</footer>
+<!-- FAB (Only for Home/Catalog pages) -->
+<a class="fixed bottom-8 right-8 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform z-50 flex items-center justify-center" href="https://wa.me/2214768035">
+<span class="material-symbols-outlined text-3xl">chat</span>
+</a>
+</body></html>

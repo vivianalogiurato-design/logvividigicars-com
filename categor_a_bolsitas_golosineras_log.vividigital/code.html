@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bolsitas Golosineras - log.vividigital</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Noto+Serif:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#5dd9d0",
+                        "on-secondary-fixed-variant": "#8c1520",
+                        "on-surface-variant": "#4a4455",
+                        "on-background": "#161d1f",
+                        "on-tertiary-fixed": "#00201e",
+                        "background": "#f4fafd",
+                        "on-primary-container": "#ede0ff",
+                        "surface-container-low": "#eef5f7",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#732ee4",
+                        "on-tertiary-fixed-variant": "#00504c",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#dde4e6",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ffdad8",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#7c3aed",
+                        "on-primary-fixed": "#25005a",
+                        "outline-variant": "#ccc3d8",
+                        "tertiary": "#005854",
+                        "on-secondary-container": "#6d0010",
+                        "secondary": "#ae2f34",
+                        "surface-container-high": "#e2e9ec",
+                        "outline": "#7b7487",
+                        "primary": "#630ed4",
+                        "on-primary-fixed-variant": "#5a00c6",
+                        "inverse-surface": "#2b3234",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed": "#7cf6ec",
+                        "primary-fixed-dim": "#d2bbff",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#161d1f",
+                        "inverse-primary": "#d2bbff",
+                        "tertiary-container": "#00736d",
+                        "secondary-container": "#ff6b6b",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#ebf2f4",
+                        "surface-dim": "#d4dbdd",
+                        "secondary-fixed-dim": "#ffb3b0",
+                        "surface-container": "#e8eff1",
+                        "surface": "#f4fafd",
+                        "on-tertiary-container": "#7ff9ef",
+                        "surface-container-highest": "#dde4e6",
+                        "surface-bright": "#f4fafd",
+                        "on-secondary-fixed": "#410006",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#eaddff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "xs": "4px",
+                        "xl": "80px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "cta": ["Plus Jakarta Sans"],
+                        "h3": ["Noto Serif"],
+                        "h2": ["Noto Serif"],
+                        "h1": ["Noto Serif"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                        "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(123, 116, 135, 0.1);
+        }
+        .ambient-lift:hover {
+            box-shadow: 0 20px 40px -15px rgba(99, 14, 212, 0.15);
+            transform: translateY(-4px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopAppBar -->
+<header class="bg-white/70 backdrop-blur-lg dark:bg-slate-950/70 docked full-width top-0 sticky z-50 border-b border-slate-200/60 dark:border-slate-800/60 shadow-sm">
+<div class="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between">
+<div class="text-2xl font-bold tracking-tight text-violet-600 dark:text-violet-400">log.vividigital</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-500 dark:text-slate-400 hover:text-violet-500 transition-colors font-serif" href="#">Dashboard</a>
+<a class="text-violet-600 dark:text-violet-400 border-b-2 border-violet-600 pb-1 font-semibold font-serif" href="#">Templates</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-violet-500 transition-colors font-serif" href="#">Analytics</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-violet-500 transition-colors font-serif" href="#">Settings</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="pl-10 pr-4 py-1.5 rounded-full bg-surface-container border-none focus:ring-2 focus:ring-primary/20 text-sm w-64" placeholder="Search templates..." type="text"/>
+</div>
+<button class="material-symbols-outlined text-slate-600 hover:bg-slate-50/50 p-2 rounded-full transition-all scale-95 active:scale-90">notifications</button>
+<button class="material-symbols-outlined text-slate-600 hover:bg-slate-50/50 p-2 rounded-full transition-all scale-95 active:scale-90">account_circle</button>
+</div>
+</div>
+</header>
+<main class="max-w-[1200px] mx-auto px-6 pt-12 pb-xl flex gap-gutter">
+<!-- Side Filter Navigation -->
+<aside class="hidden lg:flex flex-col w-64 gap-8 shrink-0">
+<div class="p-6 bg-surface-container-lowest rounded-xl border border-outline-variant/30">
+<h3 class="font-h3 text-h3 text-primary mb-6">Categorías</h3>
+<div class="flex flex-col gap-2">
+<button class="flex items-center gap-3 px-4 py-3 bg-violet-50 dark:bg-violet-900/20 text-violet-700 dark:text-violet-300 rounded-lg font-bold font-serif text-sm transition-transform hover:translate-x-1">
+<span class="material-symbols-outlined">dashboard</span>
+                        Overview
+                    </button>
+<button class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg font-serif text-sm transition-transform hover:translate-x-1">
+<span class="material-symbols-outlined">folder_open</span>
+                        All Templates
+                    </button>
+<button class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg font-serif text-sm transition-transform hover:translate-x-1">
+<span class="material-symbols-outlined">category</span>
+                        Categories
+                    </button>
+</div>
+<div class="mt-10">
+<h4 class="font-label-sm text-label-sm text-outline uppercase tracking-widest mb-4">Filtrar por Evento</h4>
+<div class="space-y-3">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded border-outline-variant text-primary focus:ring-primary/20" type="checkbox"/>
+<span class="text-body-md group-hover:text-primary transition-colors">Cumpleaños Infantiles</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded border-outline-variant text-primary focus:ring-primary/20" type="checkbox"/>
+<span class="text-body-md group-hover:text-primary transition-colors">Baby Showers</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="rounded border-outline-variant text-primary focus:ring-primary/20" type="checkbox"/>
+<span class="text-body-md text-primary font-semibold">Bolsitas Golosineras</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded border-outline-variant text-primary focus:ring-primary/20" type="checkbox"/>
+<span class="text-body-md group-hover:text-primary transition-colors">Bautizos &amp; Comunión</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded border-outline-variant text-primary focus:ring-primary/20" type="checkbox"/>
+<span class="text-body-md group-hover:text-primary transition-colors">Quinceañeras</span>
+</label>
+</div>
+</div>
+</div>
+<div class="p-6 bg-primary-container/10 rounded-xl border border-primary/20">
+<span class="material-symbols-outlined text-primary mb-2" style="font-variation-settings: 'FILL' 1;">info</span>
+<p class="text-label-sm text-on-surface-variant leading-relaxed">Todos nuestros diseños son compatibles con <strong>Canva</strong> para una edición rápida y profesional.</p>
+</div>
+</aside>
+<!-- Content Canvas -->
+<section class="flex-1">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-lg gap-4">
+<div>
+<h1 class="font-h1 text-h1 text-on-background mb-2">Bolsitas Golosineras</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">Diseños exclusivos y festivos para que cada detalle de tu evento sea inolvidable.</p>
+</div>
+<div class="flex gap-2">
+<span class="px-4 py-2 rounded-full bg-surface-container-high text-on-surface text-label-sm flex items-center gap-2 cursor-pointer hover:bg-surface-variant transition-colors">
+                        Recientes <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</span>
+</div>
+</div>
+<!-- Product Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter">
+<!-- Product Card 1 -->
+<div class="glass-card rounded-xl overflow-hidden ambient-lift transition-all duration-300 flex flex-col group">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A collection of colorful pastel candy bags for a baby shower event, featuring soft polka dot patterns and elegant typography. The bags are arranged on a clean white table with soft natural light creating a gentle festive atmosphere. The primary colors are soft violet, mint, and peach, maintaining a professional yet joyful light-mode aesthetic for high-end event planning." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtZ6JnV3kiZ-5X-ZOOjjJAGP-Nipcm8udoUkcixshMpmDpU8EwS0HWhq_yey8CY2gJ44YmV-3Sy8UfZOtJXF-RZPi4dfc1_lealoCPnsAcAitYPrOcZxAHDAeznJpVA3lHjHxyFFrPdndV3oO5gsGpS0przvRCnQUTHu4hXLDaNVdR9RTJGbGSz9hzOxG2kYmEb5IsSqYeReT_ebftVm2hn-tk0AZwMG1yWYao7PB7MRSCdAt4ftSM7e6wtHUzMMuk6wqFY_hB"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-tertiary-fixed text-tertiary px-3 py-1 rounded-full text-label-sm font-bold shadow-sm">Baby Shower</span>
+</div>
+<div class="absolute top-4 right-4 h-12 w-12 bg-secondary-container rounded-full flex items-center justify-center text-white font-bold shadow-lg border-2 border-white">
+                            $15
+                        </div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="font-h3 text-h3 mb-4">Safari Pastel Candy Bag</h3>
+<div class="space-y-3 mb-6">
+<div class="flex items-center justify-between p-2 rounded-lg hover:bg-white/50 transition-colors">
+<span class="text-body-md text-on-surface-variant">Listo para Imprimir</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg hover:bg-white/50 transition-colors">
+<span class="text-body-md text-on-surface-variant">Plantilla Editable</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg hover:bg-white/50 transition-colors">
+<span class="text-body-md text-on-surface-variant">Personalización por Vivi</span>
+<span class="material-symbols-outlined text-outline">add_circle</span>
+</div>
+</div>
+<div class="mt-auto flex flex-col gap-2">
+<button class="w-full py-3 bg-primary text-on-primary font-cta rounded-lg hover:bg-primary-container transition-colors shadow-sm">
+                                Comprar Ahora
+                            </button>
+<button class="w-full py-3 border border-primary/30 text-primary font-cta rounded-lg hover:bg-primary/5 transition-colors">
+                                Editar en Canva
+                            </button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="glass-card rounded-xl overflow-hidden ambient-lift transition-all duration-300 flex flex-col group">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern geometric patterned candy bags for a children's birthday party, showcasing vibrant violet and gold accents on a crisp white background. The scene is illuminated by bright, celebratory lighting that highlights the smooth texture of the high-quality paper. The aesthetic is clean and minimal, reflecting an upscale e-commerce presentation with a touch of whimsical joy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgfCePENGZljjN6xQxPKMU2TxlEEsFQ8XIQ-TU05o8SlGv6xeWCGIg-duEHIo1Jkc2A06QPJE72-mznCXSdqVYA78C5uNdsedPQBAdgMAGnAc1jOxkDVYznFUSlu10Ry6cKGhCWlDKx8BGD-4sQRj7xqrNYUpFoBINbpDkmCDSD4aVEpcUZQyFus2sabvaieIWEBYwV8To0HONUmDEEKPSLX-EQgPOtJIQVO6yzBxSEfOFlgIaGnE6aYK1FaOwOPB0cAMg8MZS"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant px-3 py-1 rounded-full text-label-sm font-bold shadow-sm">Cumpleaños</span>
+</div>
+<div class="absolute top-4 right-4 h-12 w-12 bg-secondary-container rounded-full flex items-center justify-center text-white font-bold shadow-lg border-2 border-white">
+                            $12
+                        </div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="font-h3 text-h3 mb-4">Galaxia Mágica Edition</h3>
+<div class="space-y-3 mb-6">
+<div class="flex items-center justify-between p-2 rounded-lg hover:bg-white/50 transition-colors">
+<span class="text-body-md text-on-surface-variant">Listo para Imprimir</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg hover:bg-white/50 transition-colors">
+<span class="text-body-md text-on-surface-variant">Plantilla Editable</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg hover:bg-white/50 transition-colors">
+<span class="text-body-md text-on-surface-variant">Personalización por Vivi</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<div class="mt-auto flex flex-col gap-2">
+<button class="w-full py-3 bg-primary text-on-primary font-cta rounded-lg hover:bg-primary-container transition-colors shadow-sm">
+                                Comprar Ahora
+                            </button>
+<button class="w-full py-3 border border-primary/30 text-primary font-cta rounded-lg hover:bg-primary/5 transition-colors">
+                                Editar en Canva
+                            </button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="glass-card rounded-xl overflow-hidden ambient-lift transition-all duration-300 flex flex-col group">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Elegant religious-themed candy bags for a baptism ceremony, featuring delicate floral illustrations and silver leaf details. The setting is a bright, airy garden party under soft diffused sunlight. The design emphasizes serenity and sophistication, using a palette of white, lavender, and soft grey to create a high-end, professional look suitable for sentimental religious celebrations." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpn3gJUMba4yLbgdURaa18bUMZ39sppNstusX-ZppsD4T98811iQ0ibv0XFd8oVPwHN0EZRMMQc2G8eCJngUOQtpbiUE8l0YWjf8oJab_ImpYcNrL-z7N3qH-mctohbB07P6oVO_odvsXssMVOVMLUqhW3jq96KYlCnaPpmywiL9CSVssbkGteh0kfc2qFgQQ3de09u5OGqbeB4mfCgdHfOiMaaNQb_KV3e9K5ymOyoD88b0iA5d5TXSyojmSujCFeId7uNkIq"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-tertiary-fixed-dim text-on-tertiary-fixed-variant px-3 py-1 rounded-full text-label-sm font-bold shadow-sm">Bautizo</span>
+</div>
+<div class="absolute top-4 right-4 h-12 w-12 bg-secondary-container rounded-full flex items-center justify-center text-white font-bold shadow-lg border-2 border-white">
+                            $18
+                        </div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="font-h3 text-h3 mb-4">Flores Silvestres Blanca</h3>
+<div class="space-y-3 mb-6">
+<div class="flex items-center justify-between p-2 rounded-lg hover:bg-white/50 transition-colors">
+<span class="text-body-md text-on-surface-variant">Listo para Imprimir</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg hover:bg-white/50 transition-colors">
+<span class="text-body-md text-on-surface-variant">Plantilla Editable</span>
+<span class="material-symbols-outlined text-outline">add_circle</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg hover:bg-white/50 transition-colors">
+<span class="text-body-md text-on-surface-variant">Personalización por Vivi</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<div class="mt-auto flex flex-col gap-2">
+<button class="w-full py-3 bg-primary text-on-primary font-cta rounded-lg hover:bg-primary-container transition-colors shadow-sm">
+                                Comprar Ahora
+                            </button>
+<button class="w-full py-3 border border-primary/30 text-primary font-cta rounded-lg hover:bg-primary/5 transition-colors">
+                                Editar en Canva
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-slate-950 full-width border-t border-slate-200 dark:border-slate-800 pt-8 mt-12 transition-opacity duration-150">
+<div class="max-w-[1200px] mx-auto py-8 px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="font-serif text-xs text-slate-500">
+                © 2024 log.vividigital Admin Portal
+            </div>
+<div class="flex gap-8">
+<a class="font-serif text-xs text-slate-400 hover:text-slate-600 hover:underline decoration-violet-500" href="#">Privacy Policy</a>
+<a class="font-serif text-xs text-slate-400 hover:text-slate-600 hover:underline decoration-violet-500" href="#">Terms of Service</a>
+<a class="font-serif text-xs text-slate-400 hover:text-slate-600 hover:underline decoration-violet-500" href="#">Support</a>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-violet-500 transition-colors">Notebook</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-violet-500 transition-colors">photo_camera</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-violet-500 transition-colors">mail</span>
+</div>
+</div>
+</footer>
+</body></html>

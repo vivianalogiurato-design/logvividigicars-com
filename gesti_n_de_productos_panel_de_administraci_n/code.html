@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Noto+Serif:wght@600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "inverse-on-surface": "#ebf2f4",
+                "inverse-surface": "#2b3234",
+                "on-secondary-container": "#6d0010",
+                "outline-variant": "#ccc3d8",
+                "secondary-fixed-dim": "#ffb3b0",
+                "error": "#ba1a1a",
+                "surface-container-high": "#e2e9ec",
+                "on-tertiary-fixed-variant": "#00504c",
+                "inverse-primary": "#d2bbff",
+                "background": "#f4fafd",
+                "outline": "#7b7487",
+                "surface-container-highest": "#dde4e6",
+                "on-primary-container": "#ede0ff",
+                "primary-container": "#7c3aed",
+                "on-surface-variant": "#4a4455",
+                "on-primary-fixed-variant": "#5a00c6",
+                "on-primary": "#ffffff",
+                "on-error-container": "#93000a",
+                "surface-tint": "#732ee4",
+                "on-tertiary-fixed": "#00201e",
+                "secondary-fixed": "#ffdad8",
+                "secondary": "#ae2f34",
+                "primary-fixed-dim": "#d2bbff",
+                "on-surface": "#161d1f",
+                "tertiary-fixed": "#7cf6ec",
+                "surface-variant": "#dde4e6",
+                "on-secondary": "#ffffff",
+                "secondary-container": "#ff6b6b",
+                "on-primary-fixed": "#25005a",
+                "surface-container": "#e8eff1",
+                "on-tertiary-container": "#7ff9ef",
+                "tertiary": "#005854",
+                "surface": "#f4fafd",
+                "primary": "#630ed4",
+                "surface-dim": "#d4dbdd",
+                "surface-container-lowest": "#ffffff",
+                "tertiary-fixed-dim": "#5dd9d0",
+                "on-tertiary": "#ffffff",
+                "tertiary-container": "#00736d",
+                "surface-container-low": "#eef5f7",
+                "surface-bright": "#f4fafd",
+                "error-container": "#ffdad6",
+                "on-secondary-fixed-variant": "#8c1520",
+                "primary-fixed": "#eaddff",
+                "on-background": "#161d1f",
+                "on-secondary-fixed": "#410006",
+                "on-error": "#ffffff"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "md": "24px",
+                "xs": "4px",
+                "lg": "48px",
+                "base": "8px",
+                "sm": "12px",
+                "margin-mobile": "16px",
+                "gutter": "24px",
+                "xl": "80px",
+                "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                "cta": ["Plus Jakarta Sans"],
+                "label-sm": ["Plus Jakarta Sans"],
+                "h1": ["Noto Serif"],
+                "body-md": ["Plus Jakarta Sans"],
+                "h3": ["Noto Serif"],
+                "body-lg": ["Plus Jakarta Sans"],
+                "h2": ["Noto Serif"]
+            },
+            "fontSize": {
+                "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- SideNavBar -->
+<aside class="h-screen w-64 fixed left-0 top-0 bg-surface-container-low dark:bg-inverse-surface shadow-sm flex flex-col py-6">
+<div class="px-6 mb-10">
+<h1 class="font-h3 text-h3 text-primary dark:text-inverse-primary">log.vividigital</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-70">Panel de Control</p>
+</div>
+<nav class="flex-grow flex flex-col gap-1">
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg px-4 py-3 mx-2 hover:bg-surface-container-highest transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-body-md text-body-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 bg-primary-container text-on-primary-container rounded-lg px-4 py-3 mx-2 hover:bg-surface-container-highest transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-body-md text-body-md">Mis Productos</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg px-4 py-3 mx-2 hover:bg-surface-container-highest transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">upload_file</span>
+<span class="font-body-md text-body-md">Cargar Nuevo</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg px-4 py-3 mx-2 hover:bg-surface-container-highest transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-body-md text-body-md">Ventas</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg px-4 py-3 mx-2 hover:bg-surface-container-highest transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body-md text-body-md">Ajustes</span>
+</a>
+</nav>
+<div class="mt-auto px-4">
+<button class="w-full py-3 bg-primary text-on-primary rounded-xl font-cta text-cta shadow-md hover:bg-primary-container transition-all">
+                Ver Tienda
+            </button>
+<div class="mt-6 flex items-center gap-3 px-2">
+<img alt="Usuario Admin" class="w-10 h-10 rounded-full border-2 border-primary-fixed-dim" data-alt="A professional headshot of a smiling male administrator in a clean modern office setting. The lighting is soft and even, highlighting a friendly and capable expression. The aesthetic is high-key and minimalist, with a soft-focus background of a bright, contemporary workspace that complements the overall lavender and white color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEAaYjvYFogfkkFLEYBLO7EHzDqwb4WN9o_IlhUL7rZTH9Rqt_E_C0Nf4kpNsVfEWCaIvxzfE_Oi3niWz0e67vOf-FOUvLGmJ2EzURSQxb6o7342g0R1pyEZmP0cJKrM-OypOzd-ox1XFryqms8JwLVUyUXZRzEw2Bvkwm5NbHMN2ROfn91z_4n1OPllY7y8U_sXqUXHogjABj-mn0yRFl4L1bwtsDMSkTH-SimjmPJCIZlWhNnK9z47_qXlFMMuD6_gRxeSDf"/>
+<div>
+<p class="font-label-sm text-label-sm font-bold">Admin User</p>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-wider">Editor Senior</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-64 min-h-screen p-margin-desktop bg-background">
+<!-- Header Section -->
+<header class="flex justify-between items-end mb-xl">
+<div>
+<h2 class="font-h1 text-h1 text-primary">Mis Productos</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-2">Gestiona tu catálogo de invitaciones digitales editables.</p>
+</div>
+<button class="flex items-center gap-2 bg-secondary-container text-on-secondary-container px-6 py-4 rounded-xl font-cta text-cta shadow-lg hover:shadow-xl transition-all active:scale-95">
+<span class="material-symbols-outlined">add_circle</span>
+                Agregar Nueva Tarjeta
+            </button>
+</header>
+<!-- Stats Quick Look (Asymmetric Bento) -->
+<section class="grid grid-cols-12 gap-gutter mb-xl">
+<div class="col-span-8 glass-card rounded-xl p-md flex items-center justify-between border-primary-fixed-dim">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-1">Total de Plantillas</span>
+<span class="font-h1 text-h1 text-primary">24</span>
+</div>
+<div class="h-16 w-px bg-outline-variant mx-md"></div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-1">Ventas del Mes</span>
+<span class="font-h1 text-h1 text-secondary">142</span>
+</div>
+<div class="h-16 w-px bg-outline-variant mx-md"></div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-1">Populares</span>
+<div class="flex -space-x-2 mt-1">
+<div class="w-8 h-8 rounded-full bg-primary-fixed-dim flex items-center justify-center text-[10px] border-2 border-white">B</div>
+<div class="w-8 h-8 rounded-full bg-secondary-fixed-dim flex items-center justify-center text-[10px] border-2 border-white">15</div>
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed-dim flex items-center justify-center text-[10px] border-2 border-white">BS</div>
+</div>
+</div>
+</div>
+<div class="col-span-4 bg-primary text-on-primary rounded-xl p-md flex flex-col justify-between shadow-lg">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-4xl opacity-50">auto_awesome</span>
+<span class="font-label-sm text-label-sm bg-on-primary/20 px-3 py-1 rounded-full">Canva Sync</span>
+</div>
+<p class="font-body-md text-body-md font-bold mt-4">Todas tus plantillas están sincronizadas con Canva Pro.</p>
+</div>
+</section>
+<!-- Search & Filter Bar -->
+<section class="flex gap-4 mb-md">
+<div class="flex-grow relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full pl-12 pr-4 py-3 bg-surface-container rounded-xl border-none focus:ring-2 focus:ring-primary font-body-md" placeholder="Buscar por nombre o categoría..." type="text"/>
+</div>
+<div class="flex gap-2">
+<button class="px-4 py-3 bg-surface-container-high rounded-xl font-label-sm text-label-sm flex items-center gap-2 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+                    Filtrar
+                </button>
+<button class="px-4 py-3 bg-surface-container-high rounded-xl font-label-sm text-label-sm flex items-center gap-2 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined">sort</span>
+                    Ordenar
+                </button>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter">
+<!-- Product Card: Wedding -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant group hover:shadow-2xl transition-all duration-300 relative">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img alt="Invitación Boda Elegante" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="An elegant wedding invitation card featuring delicate minimalist typography and soft watercolor lavender floral accents. The card is displayed on a clean, bright marble surface with soft, diffused natural lighting creating a luxurious and serene atmosphere. The overall style is modern-glassmorphic, consistent with a high-end celebration brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtFJcavExSv2KISJnA5L5UZQ9JMjhLOYexW-T_KP8J-WHA_IuIEhcvSpKo9BxTZlHbWlLcrBOR9VbdcwawwERtqrExep-O5KNvqqU2zXBU9DWfOZ_oyBkpcwBi5kpxnDey8UZni0YDNZO7Q4z43OsOef0W2eF2tXQs1qMYL67dDMeo3s3xOGDPyqM6J96mbxRd2taiV5tc3E9rJNbgtHpoGpJsRcGXe-raHyyejfhyH2HSRiXERB9ez8_d59MMXL_xjm2d1_3t"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary-fixed text-primary px-3 py-1 rounded-full font-label-sm text-label-sm">Boda</span>
+</div>
+<div class="absolute top-4 right-4">
+<div class="w-12 h-12 bg-secondary text-on-secondary rounded-full flex flex-col items-center justify-center shadow-lg border-2 border-on-secondary">
+<span class="text-[10px] leading-none uppercase">USD</span>
+<span class="font-bold text-sm">$15</span>
+</div>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-on-primary font-body-md">Ideal para eventos nocturnos y elegantes.</p>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="font-h3 text-h3">Boda Jardín Secreto</h3>
+<div class="flex items-center gap-2 mt-1">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Activo</span>
+</div>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-grow py-3 border border-primary text-primary rounded-lg font-cta text-cta hover:bg-primary/5 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">edit</span>
+                            Editar
+                        </button>
+<button class="p-3 border border-error text-error rounded-lg hover:bg-error/5 transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card: 15 Years -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant group hover:shadow-2xl transition-all duration-300 relative">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img alt="Invitación 15 Años" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A vibrant and festive 15th birthday (Quinceañera) invitation template with shimmering rose gold foil effects and elegant cursive lettering. The card sits in a celebratory setting with soft pink bokeh lights in the background. The lighting is warm and bright, capturing a joyful milestone mood. The design maintains a sophisticated and accessible aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwQCQpsbhN2D9YQWi_qKqcjBVVaowWTSgJDt0YUyKKV0orx4CRZ5rCTGzd9pqB8kfmZjrCxDoB0LNxBYhQ9z11bclwr78fSwDsR3ZcAWUsZC-jLFOaL2L_4XN0rsMGg70hc2x-8iK2MNoS9EWqwLRrsZypKSFA3-KBIdUnKsE6W_gYFHPPABWqlcB3Ly3aPlLDAozd3mFor12kEfHyfgP_GOD_1h3TvWwM0YXlpjpqh04SqYiFQmvznvzXJ3BhLqJ-q4gO0hbn"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary-fixed text-secondary px-3 py-1 rounded-full font-label-sm text-label-sm">15 Años</span>
+</div>
+<div class="absolute top-4 right-4">
+<div class="w-12 h-12 bg-secondary text-on-secondary rounded-full flex flex-col items-center justify-center shadow-lg border-2 border-on-secondary">
+<span class="text-[10px] leading-none uppercase">USD</span>
+<span class="font-bold text-sm">$12</span>
+</div>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="font-h3 text-h3">Mis Dulces 15 Rose</h3>
+<div class="flex items-center gap-2 mt-1">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Borrador</span>
+</div>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-grow py-3 border border-primary text-primary rounded-lg font-cta text-cta hover:bg-primary/5 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">edit</span>
+                            Editar
+                        </button>
+<button class="p-3 border border-error text-error rounded-lg hover:bg-error/5 transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card: Baby Shower -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant group hover:shadow-2xl transition-all duration-300 relative">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img alt="Invitación Baby Shower" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A cute and whimsical baby shower invitation template featuring soft pastel blue and gold star illustrations. The layout is playful yet organized, with elegant serif fonts. The background is a soft-focus nursery setting with gentle, airy lighting that evokes a sense of tenderness and anticipation. The visual style is light and clean, fitting a modern digital shop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVo5daUwyt88edQPeB06NEp6vx0o9k2WxBpKZXoT3_qTALFn1VLDUk_v_75lVRIOM7qhzxgbjhxEfGYx-9paMBswTiI4Wt4_7ez4TpLeAIi5MSwjd3uFAM9HBeKqLKhT2StwnUGlZFm1JlpXFZ8fzzHAxKxe19xAc2CFadL6WyPLFbTuh8KGs5itmgvPzmCdXgEd-k1OMHhMNaOQMXIhY6wJlwAUtj2tcadzSpXNSVYW4cJujssQXFZGbT1haKfdXqC2tAwyuZ"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-fixed text-tertiary px-3 py-1 rounded-full font-label-sm text-label-sm">Baby Shower</span>
+</div>
+<div class="absolute top-4 right-4">
+<div class="w-12 h-12 bg-secondary text-on-secondary rounded-full flex flex-col items-center justify-center shadow-lg border-2 border-on-secondary">
+<span class="text-[10px] leading-none uppercase">USD</span>
+<span class="font-bold text-sm">$10</span>
+</div>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="font-h3 text-h3">Pequeño Marinero</h3>
+<div class="flex items-center gap-2 mt-1">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Activo</span>
+</div>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-grow py-3 border border-primary text-primary rounded-lg font-cta text-cta hover:bg-primary/5 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">edit</span>
+                            Editar
+                        </button>
+<button class="p-3 border border-error text-error rounded-lg hover:bg-error/5 transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Canva Integration Banner -->
+<div class="mt-xl p-md rounded-xl bg-primary-fixed text-on-primary-fixed-variant flex items-center gap-6">
+<div class="w-16 h-16 rounded-full bg-white flex items-center justify-center text-primary-container shadow-sm">
+<span class="material-symbols-outlined text-4xl">integration_instructions</span>
+</div>
+<div>
+<h4 class="font-h3 text-h3 mb-1">Recordatorio de Sincronización</h4>
+<p class="font-body-md text-body-md opacity-80">Al editar una plantilla, los cambios se reflejarán automáticamente en el enlace de Canva compartido con tus clientes. Asegúrate de bloquear las capas fijas antes de publicar.</p>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-8 bg-surface dark:bg-inverse-surface">
+<div class="flex justify-between items-center px-margin-desktop max-w-7xl mx-auto ml-64">
+<div class="flex flex-col gap-1">
+<h3 class="font-h3 text-h3 text-primary">log.vividigital</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-80">© 2024 log.vividigital. Todos los derechos reservados.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Soporte</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Documentación</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Términos</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Privacidad</a>
+</div>
+</div>
+</footer>
+</body></html>

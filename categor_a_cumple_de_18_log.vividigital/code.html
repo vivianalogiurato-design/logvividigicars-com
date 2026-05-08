@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#25005a",
+                    "tertiary-fixed": "#7cf6ec",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#e8eff1",
+                    "tertiary-fixed-dim": "#5dd9d0",
+                    "on-surface": "#161d1f",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "on-error-container": "#93000a",
+                    "surface-container-high": "#e2e9ec",
+                    "surface": "#f4fafd",
+                    "on-secondary-fixed-variant": "#8c1520",
+                    "surface-tint": "#732ee4",
+                    "on-primary-container": "#ede0ff",
+                    "on-background": "#161d1f",
+                    "inverse-on-surface": "#ebf2f4",
+                    "on-tertiary-fixed": "#00201e",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#005854",
+                    "surface-container-low": "#eef5f7",
+                    "on-tertiary-container": "#7ff9ef",
+                    "secondary-fixed": "#ffdad8",
+                    "tertiary-container": "#00736d",
+                    "inverse-primary": "#d2bbff",
+                    "secondary": "#ae2f34",
+                    "on-tertiary-fixed-variant": "#00504c",
+                    "on-secondary-fixed": "#410006",
+                    "on-secondary-container": "#6d0010",
+                    "secondary-container": "#ff6b6b",
+                    "outline-variant": "#ccc3d8",
+                    "on-surface-variant": "#4a4455",
+                    "primary-container": "#7c3aed",
+                    "surface-bright": "#f4fafd",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-highest": "#dde4e6",
+                    "primary-fixed-dim": "#d2bbff",
+                    "error": "#ba1a1a",
+                    "background": "#f4fafd",
+                    "secondary-fixed-dim": "#ffb3b0",
+                    "primary-fixed": "#eaddff",
+                    "outline": "#7b7487",
+                    "surface-variant": "#dde4e6",
+                    "surface-dim": "#d4dbdd",
+                    "inverse-surface": "#2b3234",
+                    "error-container": "#ffdad6",
+                    "primary": "#630ed4",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "sm": "12px",
+                    "xl": "80px",
+                    "md": "24px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px",
+                    "xs": "4px",
+                    "lg": "48px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "h1": ["Noto Serif"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "cta": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "h3": ["Noto Serif"],
+                    "h2": ["Noto Serif"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background">
+<header class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-violet-100 dark:border-slate-800 shadow-sm docked full-width top-0 z-50 fixed w-full">
+<div class="flex justify-between items-center px-6 py-4 max-w-[1200px] mx-auto w-full">
+<div class="text-2xl font-bold text-violet-700 dark:text-violet-300 italic font-h1">log.vividigital</div>
+<nav class="hidden md:flex items-center gap-8 font-noto-serif antialiased">
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-violet-500 transition-colors duration-200" href="#">Bodas</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-violet-500 transition-colors duration-200" href="#">Bautismos</a>
+<a class="text-violet-700 dark:text-violet-300 border-b-2 border-violet-600 font-semibold transition-colors duration-200" href="#">Cumpleaños</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-violet-500 transition-colors duration-200" href="#">XV Años</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-violet-500 transition-colors duration-200" href="#">Religiosos</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="text-slate-600 hover:text-violet-600 scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button class="text-slate-600 hover:text-violet-600 scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-[100px] max-w-[1200px] mx-auto px-6">
+<section class="py-xl flex flex-col items-center text-center">
+<span class="bg-primary-container text-on-primary font-label-sm px-4 py-1 rounded-full mb-base">EDICIÓN EN CANVA</span>
+<h1 class="font-h1 text-h1 text-on-surface mb-md">Cumpleaños de 18</h1>
+<p class="text-body-lg text-on-surface-variant max-w-2xl">
+                Diseños urbanos, modernos y con toda la vibra nocturna para festejar tu mayoría de edad. Editables en minutos, listos para enviar por WhatsApp.
+            </p>
+</section>
+<section class="bg-tertiary-container/10 border border-tertiary-container/20 rounded-xl p-md mb-xl flex flex-col md:flex-row justify-between items-center gap-md">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="payments">payments</span>
+<div>
+<p class="font-cta text-on-surface">10% OFF EXTRA por transferencia</p>
+<p class="text-body-md text-on-surface-variant">Usa el alias: <span class="font-bold text-primary">todoimpresiones.vivi</span></p>
+</div>
+</div>
+<a class="flex items-center gap-xs font-cta text-primary hover:underline" href="#">
+<span class="material-symbols-outlined" data-icon="play_circle">play_circle</span>
+                Ver tutorial de edición
+            </a>
+</section>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mb-xl">
+<article class="glass-card rounded-xl overflow-hidden group transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A high-end modern digital invitation for an 18th birthday party featuring neon violet and deep black aesthetics. The design uses bold sans-serif typography, a background of blurred city night lights, and glassmorphic elements. The lighting is moody and nocturnal with vibrant purple highlights. Professional product photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoN7NhlEIRUQXRBq7GMXzE4d111F0DNfWwwx1T8SiAgaAIAhwokVLfMuy2X8S_Ui8d5XkuRUN4T2DW7Q_fkqK9UwQ6H937OqiwuaU_j_4kn_xvqQNxiQsRdHuJNzj9UOZeU6m4ntit4l933FomLZ9lO98-zoOxB1awJwrIoAGal9B2042baNAO7sX00e03obKlkGC839rKkz5gvs4LzHZyAqASup-0QWtS7Iq6VbDGcPTJNRvC7_fPrdLdFtF4jmNNbDuh7lyd"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary-container text-on-secondary px-3 py-1 rounded-full text-label-sm">BOLICHE STYLE</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md p-2 rounded-full shadow-lg h-16 w-16 flex flex-col items-center justify-center border border-primary/20">
+<span class="text-[10px] text-on-surface-variant line-through">$2.500</span>
+<span class="font-bold text-primary text-lg">$2.250</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-h3 text-h3 mb-xs">Urban Night</h3>
+<p class="text-body-md text-on-surface-variant mb-md">Estilo clubbing con detalles en neón y texturas oscuras.</p>
+<div class="flex flex-col gap-base">
+<button class="w-full py-3 bg-primary text-on-primary font-cta rounded-lg hover:bg-primary/90 transition-colors flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined text-sm" data-icon="shopping_cart">shopping_cart</span> Comprar Ahora
+                        </button>
+<button class="w-full py-3 border border-outline text-primary font-cta rounded-lg hover:bg-primary/5 transition-colors">Editar Plantilla</button>
+</div>
+</div>
+</article>
+<article class="glass-card rounded-xl overflow-hidden group transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A sophisticated 'Elegante Sport' themed birthday invitation with a minimalist luxury feel. The palette features champagne gold, matte black, and crisp white. Clean serif typography is used for the headline '18'. High-key lighting highlights the elegant texture of the digital paper. Modern and premium layout." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0w8FundYzhuZp3WcuqSHaq2VE8bkVsYMYkPkzwSOoUbipxEpIleSrcaDrmpcIqTWi7173-BOb1JOEK56tjH4uhMSVpIzQBYpijuJgpY2JFXQH1yfgJTtVi1DRdN_H0VWyeYbk_dMJZtcC532hvQNH_8S8ClH7E4tRolCPdJTdIjEcunreOzwuDF24HCNBjhlXBTjkRHJQBOwz1eUuB0XqZClcOA6t2ShVuwaH87P1LiEnwvPPAPt92BpteMPf7m_4OGV3zAA1"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-container text-on-tertiary px-3 py-1 rounded-full text-label-sm">ELEGANTE SPORT</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md p-2 rounded-full shadow-lg h-16 w-16 flex flex-col items-center justify-center border border-primary/20">
+<span class="text-[10px] text-on-surface-variant line-through">$2.800</span>
+<span class="font-bold text-primary text-lg">$2.520</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-h3 text-h3 mb-xs">Gold &amp; Matte</h3>
+<p class="text-body-md text-on-surface-variant mb-md">Equilibrio perfecto entre elegancia formal y estilo urbano.</p>
+<div class="flex flex-col gap-base">
+<button class="w-full py-3 bg-primary text-on-primary font-cta rounded-lg hover:bg-primary/90 transition-colors flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined text-sm" data-icon="shopping_cart">shopping_cart</span> Comprar Ahora
+                        </button>
+<button class="w-full py-3 border border-outline text-primary font-cta rounded-lg hover:bg-primary/5 transition-colors">Editar Plantilla</button>
+</div>
+</div>
+</article>
+<article class="glass-card rounded-xl overflow-hidden group transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A minimalist digital invitation for an 18th birthday with a focus on negative space and typography. Simple black text on a soft gray-white background with a single accent of violet. The mood is calm, modern, and artistic. Subtle shadows give a paper-like depth. Minimalist aesthetic, clean lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvEFq_-rEtom7opJ8cbWuezGl3fcvJqir_gKkq_jSVyZFOdwzaZW1WV6olYXNR9N-RNXtMD2jh4cZ4KjswW7zTnuZuQ1hk5yHSVtRRAjCLSww_xCG-Xj-oLeOEAsoa0hZcM_YyM850Mk-uQ9MohXeudORIj86VAuxzdiNzpH23fCfMJPOrHwQrqMoaAOCtgVi23t4b-ANG_aAM_U_LyIntZUQnKP2lrwbRcwHQIjOUrST43eIy-6oBtwsLGFxU41cKqOuvSl-C"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full text-label-sm">MINIMALISTA</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md p-2 rounded-full shadow-lg h-16 w-16 flex flex-col items-center justify-center border border-primary/20">
+<span class="text-[10px] text-on-surface-variant line-through">$1.900</span>
+<span class="font-bold text-primary text-lg">$1.710</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-h3 text-h3 mb-xs">Pure 18</h3>
+<p class="text-body-md text-on-surface-variant mb-md">Menos es más. Tipografía protagonista para un look moderno.</p>
+<div class="flex flex-col gap-base">
+<button class="w-full py-3 bg-primary text-on-primary font-cta rounded-lg hover:bg-primary/90 transition-colors flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined text-sm" data-icon="shopping_cart">shopping_cart</span> Comprar Ahora
+                        </button>
+<button class="w-full py-3 border border-outline text-primary font-cta rounded-lg hover:bg-primary/5 transition-colors">Editar Plantilla</button>
+</div>
+</div>
+</article>
+</div>
+<section class="bg-white rounded-2xl p-lg shadow-xl mb-xl border border-violet-50">
+<div class="flex flex-col md:flex-row gap-lg items-center">
+<div class="w-full md:w-1/2">
+<h2 class="font-h2 text-h2 mb-md text-violet-800">¿Cómo funciona log.vividigital?</h2>
+<ul class="space-y-md">
+<li class="flex gap-md">
+<span class="bg-primary-fixed text-primary h-10 w-10 flex items-center justify-center rounded-full font-bold shrink-0">1</span>
+<div>
+<p class="font-cta">Elegí tu diseño</p>
+<p class="text-on-surface-variant">Explorá nuestras colecciones y comprá el modelo que más te guste.</p>
+</div>
+</li>
+<li class="flex gap-md">
+<span class="bg-primary-fixed text-primary h-10 w-10 flex items-center justify-center rounded-full font-bold shrink-0">2</span>
+<div>
+<p class="font-cta">Recibí el link</p>
+<p class="text-on-surface-variant">Te enviamos un acceso directo a Canva para que edites los datos en segundos.</p>
+</div>
+</li>
+<li class="flex gap-md">
+<span class="bg-primary-fixed text-primary h-10 w-10 flex items-center justify-center rounded-full font-bold shrink-0">3</span>
+<div>
+<p class="font-cta">Enviá y festejá</p>
+<p class="text-on-surface-variant">Descargá como imagen o PDF y compartilo por redes o WhatsApp.</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="w-full md:w-1/2 relative">
+<div class="aspect-video rounded-xl bg-slate-900 overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover opacity-60" data-alt="A screen recording preview of a smartphone screen showing the Canva mobile app interface editing a birthday invitation. The background is a clean studio setup with warm, soft lighting and a laptop. The aesthetic is productive and modern, showcasing the ease of digital editing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDahQ8gcBGCk-Ksk9kWxlvoCvAl35ln7u6RePaohoPrziQ1VteRc9EDJeJu7fOJ7MpYOVlrbmflqzbJezxfJafqr9_zv9MEkdm_6b8-c_Ziq4RZ0pTY1_MqiwDQdQQFQQ_KKWWYsES156KP9HCgU3behueseTzoSZEeTIGWMDITm4IXXWvxruOagLJPgeopYW1DSZ85o-KtvqBQbEiEnuMFU3eRDn089s5F35PriiBSu6l_mfv8qMGmmmXeOlZi20o-34kZa7Pd"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<button class="bg-white h-20 w-20 rounded-full flex items-center justify-center shadow-2xl text-primary hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-5xl" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="w-full py-12 mt-24 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 font-noto-serif text-sm">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-[1200px] mx-auto">
+<div class="mb-6 md:mb-0">
+<div class="text-xl font-bold text-slate-900 dark:text-white mb-2">log.vividigital</div>
+<p class="text-slate-500 max-w-xs">© 2024 log.vividigital. Diseños festivos para momentos únicos.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 text-slate-500">
+<a class="hover:text-violet-600 transition-all hover:underline opacity-80 hover:opacity-100" href="#">Preguntas Frecuentes</a>
+<a class="hover:text-violet-600 transition-all hover:underline opacity-80 hover:opacity-100" href="#">Términos y Condiciones</a>
+<a class="hover:text-violet-600 transition-all hover:underline opacity-80 hover:opacity-100" href="#">Métodos de Pago</a>
+<a class="hover:text-violet-600 transition-all hover:underline opacity-80 hover:opacity-100" href="#">Contacto</a>
+</div>
+</div>
+</footer>
+</body></html>

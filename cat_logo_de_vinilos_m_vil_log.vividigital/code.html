@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#00736d",
+                    "on-primary-fixed": "#25005a",
+                    "on-error-container": "#93000a",
+                    "background": "#f4fafd",
+                    "on-secondary-fixed-variant": "#8c1520",
+                    "surface-container-high": "#e2e9ec",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#7cf6ec",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#2b3234",
+                    "primary-container": "#7c3aed",
+                    "surface-variant": "#dde4e6",
+                    "surface-container-highest": "#dde4e6",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#ccc3d8",
+                    "surface-container-low": "#eef5f7",
+                    "surface-container": "#e8eff1",
+                    "secondary-container": "#ff6b6b",
+                    "tertiary-fixed-dim": "#5dd9d0",
+                    "on-surface-variant": "#4a4455",
+                    "inverse-on-surface": "#ebf2f4",
+                    "inverse-primary": "#d2bbff",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#732ee4",
+                    "primary": "#630ed4",
+                    "on-tertiary-fixed-variant": "#00504c",
+                    "on-background": "#161d1f",
+                    "primary-fixed": "#eaddff",
+                    "on-tertiary-fixed": "#00201e",
+                    "tertiary": "#005854",
+                    "on-secondary-container": "#6d0010",
+                    "secondary-fixed": "#ffdad8",
+                    "outline": "#7b7487",
+                    "on-secondary-fixed": "#410006",
+                    "primary-fixed-dim": "#d2bbff",
+                    "on-primary-container": "#ede0ff",
+                    "on-tertiary-container": "#7ff9ef",
+                    "surface-bright": "#f4fafd",
+                    "secondary-fixed-dim": "#ffb3b0",
+                    "on-surface": "#161d1f",
+                    "surface": "#f4fafd",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "secondary": "#ae2f34",
+                    "on-primary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#d4dbdd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "64px",
+                    "sm": "12px",
+                    "xl": "80px",
+                    "md": "24px",
+                    "gutter": "24px",
+                    "lg": "48px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "cta": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "h2": ["Noto Serif"],
+                    "h3": ["Noto Serif"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "h1": ["Noto Serif"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-violet-100 shadow-sm">
+<nav class="flex justify-between items-center px-6 py-4 max-w-[1200px] mx-auto">
+<div class="text-2xl font-bold font-serif text-violet-600 tracking-tight">log.vividigital</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-500">shopping_bag</span>
+<span class="material-symbols-outlined text-slate-500">help_outline</span>
+</div>
+</nav>
+</header>
+<main class="pt-24 pb-12 px-margin-mobile">
+<!-- Hero & Production Badge -->
+<section class="mb-lg">
+<div class="inline-flex items-center gap-2 bg-tertiary-container/10 px-4 py-2 rounded-full mb-md border border-tertiary-container/20">
+<span class="material-symbols-outlined text-tertiary-container text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-label-sm font-label-sm text-tertiary-container uppercase tracking-widest">Producción Artesanal</span>
+</div>
+<h1 class="font-h1 text-h1 text-on-surface mb-sm leading-tight">Vinilos que transforman tus espacios</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">Catálogo exclusivo de diseños físicos para celebraciones y organización del hogar.</p>
+</section>
+<!-- Category Chips -->
+<div class="flex overflow-x-auto gap-3 pb-md no-scrollbar -mx-margin-mobile px-margin-mobile mb-lg">
+<button class="flex-none px-6 py-3 rounded-full bg-primary-container text-on-primary-container font-label-sm whitespace-nowrap shadow-sm">Todos</button>
+<button class="flex-none px-6 py-3 rounded-full bg-white text-on-surface-variant border border-surface-variant font-label-sm whitespace-nowrap">Welcome Signs</button>
+<button class="flex-none px-6 py-3 rounded-full bg-white text-on-surface-variant border border-surface-variant font-label-sm whitespace-nowrap">Sticker Sheets</button>
+<button class="flex-none px-6 py-3 rounded-full bg-white text-on-surface-variant border border-surface-variant font-label-sm whitespace-nowrap">Jar Labeling</button>
+</div>
+<!-- Product Grid -->
+<div class="grid grid-cols-1 gap-md">
+<!-- Welcome Signs Card -->
+<article class="bg-white rounded-xl overflow-hidden border border-violet-50 group hover:shadow-lg transition-all duration-300">
+<div class="relative aspect-[4/5]">
+<img class="w-full h-full object-cover" data-alt="A large, elegant welcome sign made of frosted acrylic with gold vinyl lettering reading 'Welcome to our Wedding' placed on a rustic wooden easel. The setting is a bright, sun-drenched garden with soft-focus greenery in the background, creating a romantic and high-end celebratory atmosphere. The lighting is warm and airy, emphasizing the clean lines and premium texture of the vinyl application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBy642vG73DtK2pqZRIJxFiqdglF7ngax7suKzzCcs006iAnAqneZ6EI6uyihbt4nOgNZkMJHD3BEp3pKhlfqloj4y9rdrzI3UfIDs0eN8yaI5UqOagjLOodzu1_kHXKrauoGpIL8h88F932mdYWO0uP6ybrlMceACrhi-atpxhnh-9OQnVDu7ioLBlaQxyQOSq7UoxPnBuDltVx7SfPwm0v-aS4iqcH09oliWstOu2Soi1IGBx3_05g6gowGJBo_Ur9lQWr5dJ"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full shadow-sm">
+<span class="text-label-sm font-label-sm text-primary">Welcome Signs</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-h3 text-h3 text-on-surface mb-xs">Welcome Sign Acrílico</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Personalización premium en corte de vinilo de alta calidad para recepciones.</p>
+<div class="flex flex-col gap-3">
+<button class="w-full bg-primary py-4 rounded-lg text-on-primary font-cta flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">forum</span>
+                            Pedir por WhatsApp
+                        </button>
+<button class="w-full bg-white border border-primary text-primary py-4 rounded-lg font-cta">
+                            Consultar presupuesto
+                        </button>
+</div>
+</div>
+</article>
+<!-- Sticker Sheets Card -->
+<article class="bg-white rounded-xl overflow-hidden border border-violet-50 group hover:shadow-lg transition-all duration-300">
+<div class="relative aspect-[4/5]">
+<img class="w-full h-full object-cover" data-alt="A sheet of beautifully designed circular sticker labels featuring botanical illustrations and delicate serif typography in lavender and sage green tones. The stickers are arranged neatly on a matte white paper background, illuminated by soft, natural morning light. The visual style is clean, organized, and professional, suggesting a high-quality handmade production for event favors or home branding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT3Ns0rbFhfH8TG2mlbr0pTsp71HHdvv3V0Pd2niUKlBNXiswToZsSISTskUlYzch4ToI2bI-tfBWRVq1Bbv_U09hSlI_FgtmlIlH-cNIDKwBa-HAfmwpLF_JPr5ED0HXBv-UAllKPHvRMCdwz0vSfyLM3t-9dLQ9IQasAXTztb_tWwVfR7TX58u0YQqaO_QTHDRzZQDzXUfEAtvAyk--o1A26rXC0oLXpHhQZ9pfC8gbnJNAdrYErWT20y6hnAPrSgrXmm9HO"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full shadow-sm">
+<span class="text-label-sm font-label-sm text-primary">Sticker Sheets</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-h3 text-h3 text-on-surface mb-xs">Planilla de Stickers Deco</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Stickers troquelados por planilla, ideales para souvenirs y cierres de bolsa.</p>
+<div class="flex flex-col gap-3">
+<button class="w-full bg-primary py-4 rounded-lg text-on-primary font-cta flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">forum</span>
+                            Pedir por WhatsApp
+                        </button>
+<button class="w-full bg-white border border-primary text-primary py-4 rounded-lg font-cta">
+                            Consultar presupuesto
+                        </button>
+</div>
+</div>
+</article>
+<!-- Jar Labeling Card -->
+<article class="bg-white rounded-xl overflow-hidden border border-violet-50 group hover:shadow-lg transition-all duration-300">
+<div class="relative aspect-[4/5]">
+<img class="w-full h-full object-cover" data-alt="Modern glass kitchen jars labeled with minimalist black vinyl text identifying contents like 'Coffee', 'Sugar', and 'Flour'. The jars are arranged on a clean white countertop in a bright, contemporary kitchen with minimalist decor. The lighting is crisp and bright, showcasing the precision of the vinyl cutouts and the orderly, aesthetic appeal of a well-organized pantry." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAODq_A2DcUMlob7tdDPZLqlaRUpNevZX1f_vvifgga-_M3RepJH6R0yMXIwtsiFgU-7uLrAcQlnSG-t3tnANDZ-PtQu7wDBnvof9TwzK8glFhIdmv_2ZrubTA_SVe-pdcwon13nqnobTGgdc_BZKWcl-4gHllmQlks9MJPU-Ekbg33X05o69AHmCDFb6_DzLN5Iq0OqBGrQ4yKptx9WfDU6RdStD9cyTDm_r1GCAU84TjyZyJE_6j-2h67F649cXwjRmBDWp8N"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full shadow-sm">
+<span class="text-label-sm font-label-sm text-primary">Jar Labeling</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-h3 text-h3 text-on-surface mb-xs">Etiquetas para Frascos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Vinilos resistentes al agua para organizar tu cocina con estilo minimalista.</p>
+<div class="flex flex-col gap-3">
+<button class="w-full bg-primary py-4 rounded-lg text-on-primary font-cta flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">forum</span>
+                            Pedir por WhatsApp
+                        </button>
+<button class="w-full bg-white border border-primary text-primary py-4 rounded-lg font-cta">
+                            Consultar presupuesto
+                        </button>
+</div>
+</div>
+</article>
+</div>
+<!-- Canva Integration Banner -->
+<section class="mt-lg bg-primary-container/10 p-6 rounded-xl border border-primary-container/20 flex flex-col gap-4">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined">auto_fix_high</span>
+<h4 class="font-cta text-cta">Diseños en Canva</h4>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                ¿Prefieres imprimirlo tú mismo? También ofrecemos plantillas editables en Canva para que personalices tus propios vinilos y cartelería.
+            </p>
+<a class="text-primary font-cta flex items-center gap-2" href="#">
+                Ver plantillas digitales
+                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200 mt-xl">
+<div class="max-w-[1200px] mx-auto px-8 py-12 flex flex-col items-center text-center gap-8">
+<div class="font-serif italic font-semibold text-slate-800 text-xl">log.vividigital</div>
+<nav class="flex flex-col gap-4">
+<a class="font-serif text-sm tracking-wide text-slate-500 hover:text-violet-500 transition-all" href="#">Preguntas Frecuentes</a>
+<a class="font-serif text-sm tracking-wide text-slate-500 hover:text-violet-500 transition-all" href="#">Términos de Uso</a>
+<a class="font-serif text-sm tracking-wide text-violet-600 underline" href="#">Contacto WhatsApp</a>
+<a class="font-serif text-sm tracking-wide text-slate-500 hover:text-violet-500 transition-all" href="#">Canva Tutorial</a>
+</nav>
+<div class="flex gap-6 mt-4">
+<span class="material-symbols-outlined text-slate-400">share</span>
+<span class="material-symbols-outlined text-slate-400">favorite</span>
+<span class="material-symbols-outlined text-slate-400">palette</span>
+</div>
+<p class="font-serif text-sm tracking-wide text-slate-500 mt-4">
+                © 2024 log.vividigital. Elevando tus celebraciones.
+            </p>
+</div>
+</footer>
+<!-- Bottom Navigation (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/90 backdrop-blur-md border-t border-violet-50 flex justify-around items-center py-4 px-2 z-50 md:hidden">
+<div class="flex flex-col items-center text-violet-700 font-semibold">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[10px] mt-1">Inicio</span>
+</div>
+<div class="flex flex-col items-center text-slate-500">
+<span class="material-symbols-outlined">category</span>
+<span class="text-[10px] mt-1">Categorías</span>
+</div>
+<div class="flex flex-col items-center text-slate-500">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px] mt-1">Buscar</span>
+</div>
+<div class="flex flex-col items-center text-slate-500">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] mt-1">Perfil</span>
+</div>
+</nav>
+</body></html>

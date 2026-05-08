@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nuevo Producto - log.vividigital</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error": "#ffffff",
+                      "on-secondary-fixed": "#410006",
+                      "primary-fixed": "#eaddff",
+                      "on-background": "#161d1f",
+                      "on-secondary-fixed-variant": "#8c1520",
+                      "surface-container-low": "#eef5f7",
+                      "surface-bright": "#f4fafd",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed-dim": "#5dd9d0",
+                      "on-tertiary": "#ffffff",
+                      "surface-dim": "#d4dbdd",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-container": "#00736d",
+                      "tertiary": "#005854",
+                      "surface": "#f4fafd",
+                      "primary": "#630ed4",
+                      "surface-container": "#e8eff1",
+                      "on-tertiary-container": "#7ff9ef",
+                      "on-primary-fixed": "#25005a",
+                      "secondary-container": "#ff6b6b",
+                      "surface-variant": "#dde4e6",
+                      "on-secondary": "#ffffff",
+                      "secondary-fixed": "#ffdad8",
+                      "surface-tint": "#732ee4",
+                      "on-tertiary-fixed": "#00201e",
+                      "tertiary-fixed": "#7cf6ec",
+                      "secondary": "#ae2f34",
+                      "primary-fixed-dim": "#d2bbff",
+                      "on-surface": "#161d1f",
+                      "on-surface-variant": "#4a4455",
+                      "on-primary-fixed-variant": "#5a00c6",
+                      "on-primary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "on-primary-container": "#ede0ff",
+                      "primary-container": "#7c3aed",
+                      "outline": "#7b7487",
+                      "surface-container-highest": "#dde4e6",
+                      "secondary-fixed-dim": "#ffb3b0",
+                      "surface-container-high": "#e2e9ec",
+                      "on-tertiary-fixed-variant": "#00504c",
+                      "inverse-primary": "#d2bbff",
+                      "background": "#f4fafd",
+                      "error": "#ba1a1a",
+                      "inverse-surface": "#2b3234",
+                      "outline-variant": "#ccc3d8",
+                      "on-secondary-container": "#6d0010",
+                      "inverse-on-surface": "#ebf2f4"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "sm": "12px",
+                      "md": "24px",
+                      "lg": "48px",
+                      "base": "8px",
+                      "xs": "4px",
+                      "xl": "80px",
+                      "margin-desktop": "64px",
+                      "margin-mobile": "16px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "h3": ["Noto Serif"],
+                      "body-lg": ["Plus Jakarta Sans"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "h2": ["Noto Serif"],
+                      "cta": ["Plus Jakarta Sans"],
+                      "label-sm": ["Plus Jakarta Sans"],
+                      "h1": ["Noto Serif"]
+              },
+              "fontSize": {
+                      "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                      "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background min-h-screen">
+<!-- SideNavBar Integration -->
+<aside class="fixed left-0 top-0 h-full flex flex-col h-screen w-64 border-r rounded-r-lg bg-white border-gray-100 shadow-sm z-50">
+<div class="p-6">
+<h1 class="font-bold text-lg text-violet-700">Admin Panel</h1>
+<p class="text-xs text-gray-500">log.vividigital</p>
+</div>
+<nav class="flex-1 px-2 space-y-1">
+<a class="text-gray-500 hover:bg-gray-50 transition-all flex items-center gap-3 px-4 py-3 font-serif text-sm font-medium" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+                Dashboard
+            </a>
+<a class="bg-violet-50 text-violet-700 border-r-4 border-violet-600 flex items-center gap-3 px-4 py-3 font-serif text-sm font-medium translate-x-1 duration-150" href="#">
+<span class="material-symbols-outlined">cloud_upload</span>
+                Cargar Producto
+            </a>
+<a class="text-gray-500 hover:bg-gray-50 transition-all flex items-center gap-3 px-4 py-3 font-serif text-sm font-medium" href="#">
+<span class="material-symbols-outlined">payments</span>
+                Gestión Ventas
+            </a>
+<a class="text-gray-500 hover:bg-gray-50 transition-all flex items-center gap-3 px-4 py-3 font-serif text-sm font-medium" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+                Categorías
+            </a>
+</nav>
+<div class="border-t border-gray-100 p-4 space-y-1">
+<a class="text-gray-500 hover:bg-gray-50 transition-all flex items-center gap-3 px-4 py-3 font-serif text-sm font-medium" href="#">
+<span class="material-symbols-outlined">settings</span>
+                Ajustes
+            </a>
+<a class="text-gray-500 hover:bg-gray-50 transition-all flex items-center gap-3 px-4 py-3 font-serif text-sm font-medium" href="#">
+<span class="material-symbols-outlined">logout</span>
+                Salir
+            </a>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="ml-64 p-md md:p-lg">
+<div class="max-w-[1000px] mx-auto">
+<!-- Header Section -->
+<header class="mb-lg flex flex-col md:flex-row md:items-end justify-between gap-md">
+<div>
+<span class="inline-block px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-label-sm mb-xs">NUEVA PLANTILLA</span>
+<h2 class="font-h2 text-h2 text-on-surface">Crear Producto de Cumpleaños</h2>
+<p class="text-on-surface-variant font-body-md mt-xs">Configura los detalles del diseño y el enlace de edición de Canva.</p>
+</div>
+<div class="flex gap-sm">
+<button class="px-md py-sm border border-outline text-on-surface rounded-lg font-cta text-cta hover:bg-surface-container transition-colors">Guardar Borrador</button>
+<button class="px-md py-sm bg-primary text-on-primary rounded-lg font-cta text-cta shadow-md hover:shadow-lg transition-all flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">publish</span>
+                        Publicar Producto
+                    </button>
+</div>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-lg">
+<!-- Left Column: Form Details -->
+<div class="lg:col-span-7 space-y-md">
+<!-- Information Card -->
+<section class="bg-white rounded-xl border border-surface-variant p-md shadow-sm">
+<h3 class="font-h3 text-h3 text-on-surface mb-md">Detalles Principales</h3>
+<div class="space-y-md">
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-xs">Título del Producto</label>
+<input class="w-full bg-surface rounded-lg border-outline-variant focus:border-primary focus:ring-primary font-body-md p-sm" placeholder="Nombre descriptivo de la invitación" type="text" value="Invitación de Cumpleaños Selva Mágica"/>
+</div>
+<div class="grid grid-cols-2 gap-md">
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-xs">Categoría</label>
+<select class="w-full bg-surface rounded-lg border-outline-variant focus:border-primary focus:ring-primary font-body-md p-sm">
+<option>Bautizos</option>
+<option>Bodas</option>
+<option selected="">Cumpleaños</option>
+<option>XV Años</option>
+</select>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-xs">Colección</label>
+<select class="w-full bg-surface rounded-lg border-outline-variant focus:border-primary focus:ring-primary font-body-md p-sm">
+<option>Infantil</option>
+<option>Botánico</option>
+<option selected="">Animales</option>
+<option>Minimalista</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-xs">Descripción</label>
+<textarea class="w-full bg-surface rounded-lg border-outline-variant focus:border-primary focus:ring-primary font-body-md p-sm" placeholder="Describe el estilo, colores y qué incluye la plantilla..." rows="4">Hermosa invitación con temática de animales de la selva en estilo acuarela. Perfecta para el primer año de vida. Incluye elementos editables como nombre, fecha, hora y ubicación en Canva.</textarea>
+</div>
+</div>
+</section>
+<!-- Link and Integration -->
+<section class="bg-primary-container/10 rounded-xl border border-primary-container/20 p-md">
+<div class="flex items-center gap-sm mb-md">
+<div class="w-10 h-10 bg-primary text-on-primary rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">link</span>
+</div>
+<div>
+<h3 class="font-h3 text-h3 text-primary">Integración Canva</h3>
+<p class="text-label-sm text-primary/70">Este enlace se entregará al cliente tras la compra.</p>
+</div>
+</div>
+<div>
+<label class="block text-label-sm text-on-surface-variant mb-xs">URL de la Plantilla (Template Link)</label>
+<input class="w-full bg-white rounded-lg border-primary-container focus:border-primary focus:ring-primary font-body-md p-sm text-primary" placeholder="https://www.canva.com/design/..." type="url" value="https://www.canva.com/design/DAFv7J2_Xk/edit?layoutQuery=birthday+invitation"/>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="bg-white rounded-xl border border-surface-variant p-md shadow-sm"><h3 class="font-h3 text-h3 text-on-surface mb-md">Precios y Servicios</h3>
+<div class="space-y-lg"><div class="p-sm bg-surface-container-low rounded-lg flex gap-3 items-start border-l-4 border-primary/40 mb-md"><span class="material-symbols-outlined text-primary text-xl">info</span><div><p class="text-label-sm font-bold text-on-surface">Estrategia de Precios</p><p class="text-xs text-on-surface-variant">El <b>Precio Base</b> es para el autoservicio del cliente, mientras que el <b>Precio Premium</b> compensa tu trabajo manual y personalización experta.</p></div></div>
+<!-- Plantilla Editable -->
+<div class="p-md bg-surface-container-lowest rounded-lg border border-outline-variant/30">
+<div class="mb-md">
+<h4 class="font-bold text-on-surface">1. Plantilla Editable (Canva)</h4>
+<p class="text-xs text-on-surface-variant">El cliente recibe un enlace para editar el diseño en su propia cuenta de Canva de forma instantánea.</p>
+</div>
+<div class="grid grid-cols-2 gap-md">
+<div class="relative">
+<label class="block text-label-sm text-on-surface-variant mb-xs">Precio MXN</label>
+<div class="relative">
+<span class="absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant">$</span>
+<input class="w-full bg-surface rounded-lg border-outline-variant pl-8 p-sm font-cta focus:ring-primary" type="number" value="180"/>
+</div>
+</div>
+<div class="relative">
+<label class="block text-label-sm text-on-surface-variant mb-xs">Precio USD</label>
+<div class="relative">
+<span class="absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant">$</span>
+<input class="w-full bg-surface rounded-lg border-outline-variant pl-8 p-sm font-cta focus:ring-primary" type="number" value="10"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Servicio de Edición -->
+<div class="p-md bg-primary-container/5 rounded-lg border border-primary-container/20">
+<div class="mb-md">
+<div class="flex items-center gap-2 mb-1">
+<h4 class="font-bold text-primary">2. Servicio de Edición Personalizada (por Vivi)</h4>
+<span class="px-2 py-0.5 bg-primary text-on-primary text-[10px] rounded-full uppercase">Recomendado</span>
+</div>
+<p class="text-xs text-on-surface-variant">Tú editas el diseño con los datos que el cliente proporcione. Ideal para quienes buscan un acabado profesional sin complicaciones.</p>
+</div>
+<div class="grid grid-cols-2 gap-md">
+<div class="relative">
+<label class="block text-label-sm text-on-surface-variant mb-xs">Precio MXN</label>
+<div class="relative">
+<span class="absolute left-sm top-1/2 -translate-y-1/2 text-primary">$</span>
+<input class="w-full bg-white rounded-lg border-primary-container/30 pl-8 p-sm font-cta focus:ring-primary text-primary" type="number" value="360"/>
+</div>
+</div>
+<div class="relative">
+<label class="block text-label-sm text-on-surface-variant mb-xs">Precio USD</label>
+<div class="relative">
+<span class="absolute left-sm top-1/2 -translate-y-1/2 text-primary">$</span>
+<input class="w-full bg-white rounded-lg border-primary-container/30 pl-8 p-sm font-cta focus:ring-primary text-primary" type="number" value="20"/>
+</div>
+</div>
+</div>
+</div>
+</div></section>
+</div>
+<!-- Right Column: Media & Meta -->
+<div class="lg:col-span-5 space-y-md">
+<!-- Cover Image Upload -->
+<section class="bg-white rounded-xl border border-surface-variant overflow-hidden shadow-sm">
+<div class="p-md border-b border-surface-variant flex justify-between items-center">
+<h3 class="font-h3 text-h3 text-on-surface">Portada del Diseño</h3>
+<button class="text-primary font-cta text-label-sm hover:underline">Cambiar imagen</button>
+</div>
+<div class="relative aspect-[2/3] bg-surface-container group cursor-pointer">
+<img alt="Invitación Selva Mágica Preview" class="w-full h-full object-cover" data-alt="A vertical, high-resolution mockup of a children's birthday invitation with a 'Magic Jungle' theme. The design features soft watercolor illustrations of a friendly lion, giraffe, and zebra surrounded by lush tropical monstera leaves and gold sparkles. The layout uses elegant serif typography for the child's name in a deep violet tone, set against a creamy, textured paper background. The lighting is soft and bright, creating a joyful and premium celebratory mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBPOM1fJ3cflxKhyVWHHs8B2t849OnD9Xv-mhpXJX0FgzYdSAAtTAnlD3bjwRJ_7r_rHuc8Oy735aB0ADNCyWt_UA-TjZ8XCj5lj4poVxMvChLrNs-YPMQlmee6AiE0OtpDY7M7gJPE8S5OC37ltfMJ6ZYTQnTdel7BP_wPobofmwM9YCXPGOy92PS-TJCnn2y5fUafQUJa7vK51plrklburyBF-aN5P-Neoizm1hUQI7PPtQb8_F-_39AbgSejvconkY6UCbU"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+<div class="text-center text-on-primary">
+<span class="material-symbols-outlined text-4xl mb-xs">add_photo_alternate</span>
+<p class="font-cta">Actualizar Portada</p>
+</div>
+</div>
+<!-- Price Badge Overlay -->
+<div class="absolute top-4 right-4 w-16 h-16 bg-secondary-container rounded-full flex flex-col items-center justify-center text-on-secondary-container shadow-lg border-2 border-white">
+<span class="text-[10px] font-bold uppercase tracking-tighter">Oferta</span>
+<span class="font-bold text-lg">$180</span>
+</div>
+</div>
+<div class="p-sm bg-surface-container-low text-center">
+<p class="text-xs text-on-surface-variant">Relación de aspecto recomendada 2:3 (1200x1800px)</p>
+</div>
+</section>
+<!-- Tags & Visibility -->
+<section class="bg-white rounded-xl border border-surface-variant p-md shadow-sm">
+<h3 class="font-h3 text-h3 text-on-surface mb-md">Etiquetas</h3>
+<div class="flex flex-wrap gap-xs mb-md">
+<span class="px-3 py-1 bg-surface-container-high rounded-full text-label-sm text-on-surface flex items-center gap-1">
+                                Selva <button class="material-symbols-outlined text-sm">close</button>
+</span>
+<span class="px-3 py-1 bg-surface-container-high rounded-full text-label-sm text-on-surface flex items-center gap-1">
+                                Animales <button class="material-symbols-outlined text-sm">close</button>
+</span>
+<span class="px-3 py-1 bg-surface-container-high rounded-full text-label-sm text-on-surface flex items-center gap-1">
+                                Acuarela <button class="material-symbols-outlined text-sm">close</button>
+</span>
+<button class="px-3 py-1 border border-dashed border-outline-variant rounded-full text-label-sm text-primary hover:border-primary transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">add</span> Añadir
+                            </button>
+</div>
+<div class="pt-md border-t border-surface-variant">
+<label class="flex items-center gap-sm cursor-pointer group">
+<div class="w-12 h-6 bg-primary rounded-full relative p-1 transition-colors">
+<div class="absolute right-1 top-1 w-4 h-4 bg-white rounded-full shadow-sm"></div>
+</div>
+<div>
+<p class="font-cta text-on-surface group-hover:text-primary transition-colors">Visible en Tienda</p>
+<p class="text-xs text-on-surface-variant">El producto aparecerá inmediatamente.</p>
+</div>
+</label>
+</div>
+</section>
+</div>
+</div>
+<!-- Footer Integration -->
+<footer class="mt-xl py-lg border-t border-gray-200 w-full grid grid-cols-1 md:grid-cols-2 items-center">
+<p class="font-serif text-xs uppercase tracking-widest text-gray-500">
+                    © 2024 log.vividigital. Plantillas de Canva para eventos inolvidables.
+                </p>
+<div class="flex md:justify-end gap-md mt-md md:mt-0">
+<a class="font-serif text-xs uppercase tracking-widest text-gray-500 hover:text-violet-500 underline underline-offset-4 opacity-80 hover:opacity-100" href="#">Privacidad</a>
+<a class="font-serif text-xs uppercase tracking-widest text-gray-500 hover:text-violet-500 underline underline-offset-4 opacity-80 hover:opacity-100" href="#">Términos</a>
+<a class="font-serif text-xs uppercase tracking-widest text-gray-500 hover:text-violet-500 underline underline-offset-4 opacity-80 hover:opacity-100" href="#">Contacto</a>
+<a class="font-serif text-xs uppercase tracking-widest text-gray-500 hover:text-violet-500 underline underline-offset-4 opacity-80 hover:opacity-100" href="#">Ayuda</a>
+</div>
+</footer>
+</div>
+</main>
+<!-- FAB for Quick Help (Internal Admin Support) -->
+<button class="fixed bottom-8 right-8 w-14 h-14 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">help_center</span>
+</button>
+</body></html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#eef5f7",
+                    "surface-container": "#e8eff1",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "inverse-primary": "#d2bbff",
+                    "surface-dim": "#d4dbdd",
+                    "on-secondary-fixed-variant": "#8c1520",
+                    "on-secondary-fixed": "#410006",
+                    "primary": "#630ed4",
+                    "on-surface": "#161d1f",
+                    "inverse-on-surface": "#ebf2f4",
+                    "primary-container": "#7c3aed",
+                    "background": "#f4fafd",
+                    "surface-bright": "#f4fafd",
+                    "on-error-container": "#93000a",
+                    "secondary": "#ae2f34",
+                    "on-background": "#161d1f",
+                    "secondary-fixed": "#ffdad8",
+                    "primary-fixed": "#eaddff",
+                    "on-secondary-container": "#6d0010",
+                    "tertiary-fixed": "#7cf6ec",
+                    "error": "#ba1a1a",
+                    "surface": "#f4fafd",
+                    "error-container": "#ffdad6",
+                    "secondary-container": "#ff6b6b",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#ede0ff",
+                    "on-tertiary-fixed": "#00201e",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#7ff9ef",
+                    "surface-container-highest": "#dde4e6",
+                    "on-tertiary-fixed-variant": "#00504c",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed": "#25005a",
+                    "secondary-fixed-dim": "#ffb3b0",
+                    "surface-tint": "#732ee4",
+                    "outline": "#7b7487",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#5dd9d0",
+                    "tertiary-container": "#00736d",
+                    "tertiary": "#005854",
+                    "primary-fixed-dim": "#d2bbff",
+                    "on-surface-variant": "#4a4455",
+                    "surface-variant": "#dde4e6",
+                    "surface-container-high": "#e2e9ec",
+                    "outline-variant": "#ccc3d8",
+                    "inverse-surface": "#2b3234"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "base": "8px",
+                    "xl": "80px",
+                    "md": "24px",
+                    "lg": "48px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "xs": "4px",
+                    "sm": "12px"
+            },
+            "fontFamily": {
+                    "body-md": ["Plus Jakarta Sans"],
+                    "h2": ["Noto Serif"],
+                    "cta": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "h3": ["Noto Serif"],
+                    "h1": ["Noto Serif"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(124, 58, 237, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-white/70 backdrop-blur-lg border-b border-purple-100/20 shadow-sm">
+<nav class="flex justify-between items-center h-20 px-6 max-w-[1200px] mx-auto">
+<div class="text-xl font-bold tracking-tight text-purple-600 italic">log.vividigital</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-purple-500 transition-all duration-300 hover:opacity-80" href="#">Baby Shower</a>
+<a class="text-purple-600 border-b-2 border-purple-600 pb-1 font-semibold transition-all duration-300" href="#">Wedding</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-purple-500 transition-all duration-300 hover:opacity-80" href="#">Religious</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-purple-500 transition-all duration-300 hover:opacity-80" href="#">Birthdays</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center bg-surface-container-low px-4 py-2 rounded-full border border-outline-variant">
+<span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm font-body-md w-40" placeholder="Buscar plantillas..." type="text"/>
+</div>
+<div class="flex items-center gap-4">
+<button class="scale-95 active:scale-90 transition-transform"><span class="material-symbols-outlined text-purple-600" data-icon="shopping_cart">shopping_cart</span></button>
+<button class="scale-95 active:scale-90 transition-transform"><span class="material-symbols-outlined text-purple-600" data-icon="person">person</span></button>
+</div>
+</div>
+</nav>
+</header>
+<main class="max-w-[1200px] mx-auto px-6">
+<!-- Hero Section -->
+<section class="pt-16 pb-lg text-center">
+<span class="text-label-sm font-cta text-primary-container uppercase tracking-widest mb-4 block">Colección Exclusiva</span>
+<h1 class="font-h1 text-h1 text-on-surface mb-6">Invitaciones de Boda</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Diseños sofisticados y románticos para el día más importante de tu vida. Personaliza cada detalle en Canva y sorprende a tus invitados con elegancia digital.
+            </p>
+</section>
+<!-- Filters & Category Chips -->
+<section class="mb-lg">
+<div class="flex flex-wrap justify-center gap-4 py-6">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-cta text-label-sm shadow-md transition-all">Todos los diseños</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-cta text-label-sm hover:bg-primary-fixed transition-all">Civil</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-cta text-label-sm hover:bg-primary-fixed transition-all">Fiesta</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-cta text-label-sm hover:bg-primary-fixed transition-all">Rústico</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-cta text-label-sm hover:bg-primary-fixed transition-all">Elegante</button>
+</div>
+<div class="bg-primary-container/10 p-4 rounded-xl flex items-center justify-center gap-3 border border-primary-container/20">
+<span class="material-symbols-outlined text-primary" data-icon="info">info</span>
+<p class="text-label-sm text-on-primary-fixed-variant">Ahorrá un 15% pagando mediante transferencia bancaria. ¡Precios en USD!</p>
+</div>
+</section>
+<!-- Product Gallery Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter mb-xl">
+<!-- Invitation Card 1 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant hover:shadow-xl transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sophisticated digital wedding invitation template displayed on a modern smartphone. The design features elegant serif typography and delicate botanical illustrations in soft gold and cream tones. The lighting is warm and ethereal, suggesting a high-end luxury event. Soft focus background of white silk and champagne glasses enhances the romantic mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjwY4aI9SUhRVT-T4Hly5mclXfpdTwDis0lbTn3mHHdtgUbetq-4SixhKOI1ybpdetWwiS_INpoVsb0n8vHL82WJComU1Ut6VgkxBDLborNknyGCc5olyKdrrS_qAd47c5Ri5iVLLwuuvGv0O8sJPC5AMHJkRpwSXNLi6dkovzjr0L0k25JC8oWma8AwN5AL4pdepVthyKurM2OvjN9qk9n5s6MeU47voHepVUR9VjVaWL3dEqtfPYqhJRE_WYwNcMtk41zJe2"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-label-sm font-cta text-secondary uppercase">Elegante</div>
+<div class="absolute top-4 right-4 h-12 w-12 bg-secondary-container text-on-secondary-container rounded-full flex flex-col items-center justify-center font-bold text-xs shadow-lg">
+<span>$12</span>
+<span class="text-[8px] leading-none uppercase">USD</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-h3 text-h3 mb-2">Aura Minimalista</h3>
+<p class="text-body-md text-on-surface-variant mb-6">Limpieza visual y tipografía moderna para una boda de vanguardia.</p>
+<div class="flex flex-col gap-3">
+<button class="w-full py-3 bg-primary text-on-primary rounded-lg font-cta text-cta flex items-center justify-center gap-2 hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span> Comprar Ahora
+                        </button>
+<button class="w-full py-3 border border-primary text-primary rounded-lg font-cta text-cta hover:bg-primary/5 transition-colors">Editar Plantilla</button>
+</div>
+</div>
+</div>
+<!-- Invitation Card 2 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant hover:shadow-xl transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A rustic style wedding invitation with textured paper effects and hand-drawn floral wreaths. The color palette includes earthy terracotta, sage green, and warm beige. The scene is lit with soft natural afternoon sunlight creating gentle shadows across a wooden tabletop. The mood is intimate, warm, and charmingly authentic for an outdoor celebration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrpw29giMpTHZ2hNeH_oVz8C98My1kPYytrDv-gk8mv4TLxb14BOXNqnG6rbsC8-PELAFszptxbP8qxqxc5Ja4e9Et-nt4-CuLX5Jrh7mOciWNfp3J9jouY4xCw_WwrrfnAJWE2Duo26SKPMLwB5DeZObsDFF3OFXggIYHer_68w1k7zZRM5-L52TlWe_tITXEXWYsRsphcq5jXEssZHQ_rrzXt1l1o7TOTRsaXJkyPXmUTp54P0lqaCs1eCgw7pda8-vUzXgc"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-label-sm font-cta text-secondary uppercase">Rústico</div>
+<div class="absolute top-4 right-4 h-12 w-12 bg-secondary-container text-on-secondary-container rounded-full flex flex-col items-center justify-center font-bold text-xs shadow-lg">
+<span>$10</span>
+<span class="text-[8px] leading-none uppercase">USD</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-h3 text-h3 mb-2">Boho Garden</h3>
+<p class="text-body-md text-on-surface-variant mb-6">Detalles botánicos y calidez rústica para celebraciones al aire libre.</p>
+<div class="flex flex-col gap-3">
+<button class="w-full py-3 bg-primary text-on-primary rounded-lg font-cta text-cta flex items-center justify-center gap-2 hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span> Comprar Ahora
+                        </button>
+<button class="w-full py-3 border border-primary text-primary rounded-lg font-cta text-cta hover:bg-primary/5 transition-colors">Editar Plantilla</button>
+</div>
+</div>
+</div>
+<!-- Invitation Card 3 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant hover:shadow-xl transition-all duration-300">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A classic and formal wedding invitation with navy blue backgrounds and silver foil text accents. The digital design is presented on a tablet with a sleek glass screen reflection. High-contrast lighting emphasizes the crisp white typography against the dark background. The atmosphere is prestigious and timeless, perfect for a grand ballroom ceremony." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6Vo0RbizIzNZa0XzkyZ4sn1fNxVr2Ro_Y2NabVsSHfQR2zRhkegI9FHp0h99XDDN9-CsqYoDHaD6RmIDoBxYpwrTfXH0MIKYo2SSeBmWHUTt23AsIwEWbHTHi3jQSQ-sBb5N9d-2a389rBeb8DqBewqPqFTY6nSVqUIf7ZiWrneFlsHbpnrXyVWVli9QvhDRtOht67YaHb2MKZYuOhIuSyFsypJ_D5v0dKUDkvF1JLAisgl7tC03fGBxD1XoUcIPzlC-u8Rdj"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-label-sm font-cta text-secondary uppercase">Fiesta</div>
+<div class="absolute top-4 right-4 h-12 w-12 bg-secondary-container text-on-secondary-container rounded-full flex flex-col items-center justify-center font-bold text-xs shadow-lg">
+<span>$15</span>
+<span class="text-[8px] leading-none uppercase">USD</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-h3 text-h3 mb-2">Midnight Gala</h3>
+<p class="text-body-md text-on-surface-variant mb-6">Elegancia nocturna con toques plateados y contrastes profundos.</p>
+<div class="flex flex-col gap-3">
+<button class="w-full py-3 bg-primary text-on-primary rounded-lg font-cta text-cta flex items-center justify-center gap-2 hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span> Comprar Ahora
+                        </button>
+<button class="w-full py-3 border border-primary text-primary rounded-lg font-cta text-cta hover:bg-primary/5 transition-colors">Editar Plantilla</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Benefits -->
+<section class="mb-xl">
+<h2 class="font-h2 text-h2 text-center mb-12">¿Por qué elegir invitaciones digitales?</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-auto md:h-[500px]">
+<div class="md:col-span-2 md:row-span-2 glass-card p-8 rounded-2xl flex flex-col justify-end relative overflow-hidden group">
+<div class="absolute inset-0 z-0 opacity-10 group-hover:scale-110 transition-transform duration-700">
+<img class="w-full h-full object-cover" data-alt="A festive and lively wedding reception scene with happy guests and elegant table settings. Soft bokeh lighting creates a magical evening atmosphere. The image is filtered with a soft purple tint to align with the brand aesthetic, conveying joy and professional celebration planning." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLPolzqZpvpvfv0OqJmo0lCGBs-EmjOSirQ6cNDRHWILZI_-_lQ-0ozOu_hZ_3zqiQDcOkEoK9aAvXnJoV-crW0-zLj2w2wdg82I4C9jFIYLje14xHUsBmdwoV8T7wjrvUiytcKzoWk8UMlZKGfItl4C0c2SlJmjq7k9QMQbCVyraL2avIhz6BfQvVX3ZZ2IQo4IKTuUOQMRPslI95jqUooO-NLlBTpujEsFItr9mebArtqLPKcmDdgA4T0oj8GY-dr8wkFMrR"/>
+</div>
+<div class="relative z-10">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="eco">eco</span>
+<h4 class="font-h3 text-h3 mb-2">Sostenibilidad &amp; Ahorro</h4>
+<p class="text-on-surface-variant">Elimina el costo de impresión y el impacto ambiental. Distribución ilimitada con un solo clic a todos tus contactos por WhatsApp o redes sociales.</p>
+</div>
+</div>
+<div class="md:col-span-2 bg-surface-container-high p-8 rounded-2xl flex items-center gap-6">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="edit_note">edit_note</span>
+<div>
+<h4 class="font-h3 text-h3 mb-1">Edición Fácil</h4>
+<p class="text-on-surface-variant">Utiliza Canva para cambiar nombres, fechas o colores en minutos sin conocimientos técnicos.</p>
+</div>
+</div>
+<div class="bg-surface-container p-6 rounded-2xl text-center flex flex-col items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-2" data-icon="devices">devices</span>
+<p class="font-cta text-label-sm">Responsive 100%</p>
+</div>
+<div class="bg-primary text-on-primary p-6 rounded-2xl text-center flex flex-col items-center justify-center">
+<span class="material-symbols-outlined text-4xl mb-2" data-icon="bolt">bolt</span>
+<p class="font-cta text-label-sm">Entrega Inmediata</p>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-lg border-t border-outline-variant mb-xl">
+<h2 class="font-h2 text-h2 text-center mb-12">Lo que dicen nuestras novias</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-8 bg-white rounded-xl shadow-sm italic text-on-surface-variant relative">
+<span class="material-symbols-outlined absolute -top-4 -left-2 text-primary-container opacity-20 text-6xl" data-icon="format_quote">format_quote</span>
+                    "La plantilla de Aura Minimalista fue perfecta para nuestro casamiento civil. Súper fácil de editar en Canva y a todos les encantó la comodidad de recibirla por WhatsApp."
+                    <div class="mt-6 flex items-center gap-3 not-italic">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary">M</div>
+<div>
+<p class="font-cta text-label-sm text-on-surface">Martina G.</p>
+<p class="text-xs text-outline">Novia 2024</p>
+</div>
+</div>
+</div>
+<div class="p-8 bg-white rounded-xl shadow-sm italic text-on-surface-variant relative">
+<span class="material-symbols-outlined absolute -top-4 -left-2 text-primary-container opacity-20 text-6xl" data-icon="format_quote">format_quote</span>
+                    "Buscábamos algo rústico pero elegante y la colección Boho fue la respuesta. El descuento por transferencia fue un golazo para nuestro presupuesto."
+                    <div class="mt-6 flex items-center gap-3 not-italic">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary">L</div>
+<div>
+<p class="font-cta text-label-sm text-on-surface">Lucía R.</p>
+<p class="text-xs text-outline">Novia 2024</p>
+</div>
+</div>
+</div>
+<div class="p-8 bg-white rounded-xl shadow-sm italic text-on-surface-variant relative">
+<span class="material-symbols-outlined absolute -top-4 -left-2 text-primary-container opacity-20 text-6xl" data-icon="format_quote">format_quote</span>
+                    "Excelente calidad de diseño. log.vividigital tiene las mejores plantillas de Canva que encontré en el mercado. Muy profesional todo el proceso."
+                    <div class="mt-6 flex items-center gap-3 not-italic">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary">S</div>
+<div>
+<p class="font-cta text-label-sm text-on-surface">Sofía B.</p>
+<p class="text-xs text-outline">Novia 2023</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto py-12 bg-slate-50 border-t border-slate-200">
+<div class="max-w-[1200px] mx-auto px-8 grid grid-cols-1 md:grid-cols-3 gap-12">
+<div>
+<div class="text-lg font-black text-slate-800 mb-4">log.vividigital</div>
+<p class="font-serif text-slate-600 text-sm leading-relaxed">
+                    Elevando tus celebraciones a través de un diseño digital impecable. Especialistas en plantillas profesionales para Canva.
+                </p>
+</div>
+<div>
+<h4 class="font-bold text-slate-800 mb-4">Navegación</h4>
+<ul class="space-y-2">
+<li><a class="font-serif text-slate-500 hover:text-purple-600 hover:underline transition-all" href="#">Contact Us</a></li>
+<li><a class="font-serif text-slate-500 hover:text-purple-600 hover:underline transition-all" href="#">Shipping Policy</a></li>
+<li><a class="font-serif text-slate-500 hover:text-purple-600 hover:underline transition-all" href="#">Terms of Service</a></li>
+<li><a class="font-serif text-slate-500 hover:text-purple-600 hover:underline transition-all" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-800 mb-4">Newsletter</h4>
+<p class="font-serif text-slate-600 text-sm mb-4">Recibí novedades y descuentos exclusivos directamente en tu mail.</p>
+<div class="flex gap-2">
+<input class="bg-white border border-slate-200 rounded px-4 py-2 text-sm w-full focus:ring-1 focus:ring-primary focus:border-primary" placeholder="Tu email" type="email"/>
+<button class="bg-primary text-on-primary px-4 py-2 rounded font-cta text-sm hover:bg-primary-container transition-colors">Enviar</button>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-8 pt-12 text-center text-slate-400 text-xs">
+            © 2024 log.vividigital. Professional Canva Templates.
+        </div>
+</footer>
+</body></html>

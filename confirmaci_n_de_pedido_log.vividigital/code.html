@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#e2e9ec",
+                    "inverse-primary": "#d2bbff",
+                    "surface-dim": "#d4dbdd",
+                    "on-tertiary-container": "#7ff9ef",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#00504c",
+                    "outline": "#7b7487",
+                    "surface-variant": "#dde4e6",
+                    "on-surface": "#161d1f",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#ff6b6b",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#ccc3d8",
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#dde4e6",
+                    "on-secondary-fixed": "#410006",
+                    "secondary": "#ae2f34",
+                    "primary-container": "#7c3aed",
+                    "surface-tint": "#732ee4",
+                    "surface-container": "#e8eff1",
+                    "inverse-on-surface": "#ebf2f4",
+                    "surface": "#f4fafd",
+                    "primary-fixed-dim": "#d2bbff",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#ede0ff",
+                    "on-primary-fixed": "#25005a",
+                    "primary-fixed": "#eaddff",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#00201e",
+                    "background": "#f4fafd",
+                    "surface-bright": "#f4fafd",
+                    "secondary-fixed-dim": "#ffb3b0",
+                    "on-background": "#161d1f",
+                    "tertiary-fixed-dim": "#5dd9d0",
+                    "tertiary-container": "#00736d",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#6d0010",
+                    "tertiary-fixed": "#7cf6ec",
+                    "inverse-surface": "#2b3234",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "primary": "#630ed4",
+                    "on-surface-variant": "#4a4455",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed": "#ffdad8",
+                    "on-secondary-fixed-variant": "#8c1520",
+                    "tertiary": "#005854",
+                    "surface-container-low": "#eef5f7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "12px",
+                    "margin-mobile": "16px",
+                    "xs": "4px",
+                    "gutter": "24px",
+                    "md": "24px",
+                    "xl": "80px",
+                    "margin-desktop": "64px",
+                    "lg": "48px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "h3": ["Noto Serif"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "h2": ["Noto Serif"],
+                    "h1": ["Noto Serif"],
+                    "cta": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(115, 46, 228, 0.1);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed overflow-x-hidden">
+<!-- Top Navigation Bar (Minimalist for Confirmation Screen) -->
+<header class="sticky top-0 z-50 w-full bg-surface/80 backdrop-blur-md">
+<div class="max-w-[1200px] mx-auto px-gutter py-sm flex justify-center items-center">
+<span class="font-h3 text-h3 font-bold text-primary tracking-tight">log.vividigital</span>
+</div>
+</header>
+<main class="min-h-[716px] flex flex-col items-center justify-center py-xl px-gutter relative overflow-hidden">
+<!-- Abstract Background Blobs -->
+<div class="absolute top-[-10%] right-[-10%] w-[400px] h-[400px] bg-primary-fixed/20 blur-[100px] rounded-full -z-10"></div>
+<div class="absolute bottom-[-10%] left-[-10%] w-[300px] h-[300px] bg-secondary-fixed/20 blur-[80px] rounded-full -z-10"></div>
+<section class="max-w-[800px] w-full flex flex-col items-center text-center">
+<!-- Success Icon -->
+<div class="mb-lg p-md bg-primary-container/20 rounded-full inline-flex items-center justify-center">
+<span class="material-symbols-outlined text-[64px] text-primary" style="font-variation-settings: 'FILL' 1;">task_alt</span>
+</div>
+<!-- Main Message -->
+<h1 class="font-h1 text-h1 text-primary mb-sm">¡Pedido Recibido!</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-[600px] mb-lg">
+                Gracias por confiar en log.vividigital para tu evento especial. Tu pedido se ha registrado con éxito y está pendiente de verificación.
+            </p>
+<!-- Order Confirmation Card -->
+<div class="glass-card w-full rounded-xl p-lg mb-lg text-left grid grid-cols-1 md:grid-cols-12 gap-lg shadow-sm">
+<div class="md:col-span-5 flex justify-center items-center">
+<div class="relative w-full aspect-[2/3] max-w-[240px] rounded-lg overflow-hidden shadow-lg border border-surface-variant">
+<img class="w-full h-full object-cover" data-alt="A luxurious and elegant 15th birthday floral invitation card preview. The design features soft watercolor pastel pink roses and gold foil delicate lettering on a pristine white background. The lighting is bright and ethereal, emphasizing the premium paper texture and high-end festive aesthetic consistent with a sophisticated modern-glassmorphic UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvrZ6OUxKow-hMKDZYfbdls4MbKsuzk-_8L13ltVZKcoJzlDaQhWasyhYhPWIRxoMRXHYvb3hyhQbUnMYHiRK4dEY5E6aQecutfVOhFUruRPJp2c0_p1qFnSJ1mCZErBI0XCbU_fUsdob_gc_3lb1Hl-IYCkXXq8gtumZDWAtjnC5ymgvR9pdX6rLm-Y47YcqByNtbggrORtpbk8p32Hac_qAGzSVd1mfa589vLDkE6EkJreLtQHbMaAuT18kpOK1E4b_DOlTm"/>
+<div class="absolute top-2 right-2">
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm px-sm py-xs rounded-full">15 Años</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-7 flex flex-col justify-center">
+<div class="mb-md">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-widest">Detalles del Pedido</span>
+<h2 class="font-h2 text-h2 text-on-surface mt-base">#LV-9801</h2>
+</div>
+<div class="space-y-sm mb-lg">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+<p class="font-body-md text-on-surface">Invitación 15 Años - Estilo Floral</p>
+</div>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">account_balance</span>
+<p class="font-body-md text-on-surface">Método: Transferencia Bancaria</p>
+</div>
+</div>
+<!-- Informational Banner -->
+<div class="bg-primary/5 rounded-lg p-md border border-primary/10">
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary">info</span>
+<div class="flex-1">
+<p class="font-label-sm text-label-sm text-on-surface font-semibold mb-xs">Verificación en Proceso</p>
+<p class="font-body-md text-on-surface-variant text-[14px]">
+                                    El acceso a tu plantilla de Canva será enviado a tu email automáticamente una vez que validemos el comprobante de transferencia.
+                                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Primary Action -->
+<div class="flex flex-col md:flex-row gap-md w-full justify-center">
+<a class="bg-primary text-on-primary font-cta text-cta px-lg py-md rounded-lg flex items-center justify-center gap-sm hover:scale-[1.02] active:scale-95 transition-all duration-150 shadow-md" href="/">
+<span class="material-symbols-outlined">shopping_bag</span>
+                    Volver a la tienda
+                </a>
+<button class="bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-cta text-cta px-lg py-md rounded-lg flex items-center justify-center gap-sm hover:bg-surface-container-low active:scale-95 transition-all duration-150">
+<span class="material-symbols-outlined">support_agent</span>
+                    Contactar Soporte
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full mt-xl">
+<div class="max-w-[1200px] mx-auto px-gutter py-lg flex flex-col md:flex-row justify-between items-center gap-md">
+<div class="flex flex-col items-center md:items-start gap-xs">
+<span class="font-h3 text-h3 text-primary">log.vividigital</span>
+<p class="font-body-md text-on-surface-variant text-center md:text-left max-w-[350px]">
+                    © 2024 log.vividigital. Elegant Canva Templates for Memorable Events.
+                </p>
+</div>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors underline font-body-md" href="#">PayPal</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline font-body-md" href="#">Mercado Pago</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline font-body-md font-bold" href="#">Bank Transfer (10% OFF)</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline font-body-md" href="#">Support</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline font-body-md" href="#">Terms</a>
+</div>
+</div>
+</footer>
+</body></html>

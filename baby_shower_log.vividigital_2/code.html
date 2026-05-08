@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Noto+Serif:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#ffb3b0",
+                        "on-secondary-fixed-variant": "#8c1520",
+                        "surface-container-high": "#e2e9ec",
+                        "tertiary": "#005854",
+                        "surface-container-highest": "#dde4e6",
+                        "on-secondary-container": "#6d0010",
+                        "on-tertiary-fixed": "#00201e",
+                        "on-surface": "#161d1f",
+                        "on-tertiary-fixed-variant": "#00504c",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#ebf2f4",
+                        "secondary-fixed": "#ffdad8",
+                        "surface-container": "#e8eff1",
+                        "surface-tint": "#732ee4",
+                        "primary-container": "#7c3aed",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#eaddff",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#ede0ff",
+                        "tertiary-fixed-dim": "#5dd9d0",
+                        "on-background": "#161d1f",
+                        "on-primary-fixed-variant": "#5a00c6",
+                        "primary-fixed-dim": "#d2bbff",
+                        "on-tertiary-container": "#7ff9ef",
+                        "outline": "#7b7487",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#4a4455",
+                        "outline-variant": "#ccc3d8",
+                        "surface-dim": "#d4dbdd",
+                        "surface": "#f4fafd",
+                        "secondary": "#ae2f34",
+                        "tertiary-container": "#00736d",
+                        "secondary-container": "#ff6b6b",
+                        "background": "#f4fafd",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#2b3234",
+                        "on-primary-fixed": "#25005a",
+                        "inverse-primary": "#d2bbff",
+                        "surface-container-low": "#eef5f7",
+                        "on-secondary-fixed": "#410006",
+                        "primary": "#630ed4",
+                        "surface-variant": "#dde4e6",
+                        "tertiary-fixed": "#7cf6ec",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#f4fafd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "xl": "80px",
+                        "margin-desktop": "64px",
+                        "base": "8px",
+                        "md": "24px",
+                        "xs": "4px",
+                        "lg": "48px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "cta": ["Plus Jakarta Sans"],
+                        "h2": ["Noto Serif"],
+                        "h1": ["Noto Serif"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "h3": ["Noto Serif"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-white/70 backdrop-blur-lg border-b border-purple-100/20 shadow-sm">
+<nav class="flex justify-between items-center h-20 px-6 max-w-[1200px] mx-auto">
+<div class="flex items-center gap-8">
+<a class="text-xl font-bold tracking-tight text-purple-600 italic" href="#">log.vividigital</a>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-purple-600 border-b-2 border-purple-600 pb-1 font-semibold" href="#">Baby Shower</a>
+<a class="text-slate-600 font-medium hover:text-purple-500 transition-all duration-300 hover:opacity-80" href="#">Wedding</a>
+<a class="text-slate-600 font-medium hover:text-purple-500 transition-all duration-300 hover:opacity-80" href="#">Religious</a>
+<a class="text-slate-600 font-medium hover:text-purple-500 transition-all duration-300 hover:opacity-80" href="#">Birthdays</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="transition-transform scale-95 active:scale-90 p-2 text-slate-600">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button class="transition-transform scale-95 active:scale-90 p-2 text-slate-600">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="flex-grow w-full max-w-[1200px] mx-auto px-6 py-lg">
+<!-- Hero Section -->
+<section class="mb-xl">
+<div class="flex flex-col md:flex-row items-center gap-lg">
+<div class="flex-1 space-y-md">
+<span class="font-label-sm text-label-sm text-primary px-4 py-1 bg-primary-fixed rounded-full">TEMPLATES</span>
+<h1 class="font-h1 text-h1 text-on-surface">Baby Shower Invitations</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        Discover elegant, whimsical, and modern Canva templates designed to celebrate your new arrival. Easy to customize and ready to print.
+                    </p>
+</div>
+<div class="flex-1 w-full relative">
+<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-xl">
+<img class="w-full h-full object-cover" data-alt="A beautiful flat lay of modern baby shower invitation templates on a soft pastel blue surface. The scene is filled with soft natural light, featuring delicate dried flowers, a small pair of baby shoes, and minimalist typography on high-quality paper. The aesthetic is clean, joyful, and professional, reflecting a premium celebratory mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0DDgUl0j88ZlAvQmnKV5gvwAZXbFNhQB29MaXPr7aaePH9LnPdnuP6gDLyPMAJeJbp_LnxyU8Twa5Q6p0oOy2Nz1DzCVNzf_5pXnpHy0f3JfI8i9-y6bOssCqMV-SKNOwM-kW7nSXft8MT65v1VcYxorfheIQEjnQ3gWks9kDGc7DLgqeHwjnft8Fj0VSIQ4Vd3f0TPBpz0gqsFThXwIizbBpP3-LcLwiVzXZxyNfn4Qhqdiz92qEDiN-3H2Ick8dvy-HnD5F"/>
+</div>
+<div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-xl border border-white/40 shadow-lg hidden md:block">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-cta text-cta">Edit instantly in Canva</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Filters & Tools -->
+<section class="mb-lg border-b border-surface-variant pb-md">
+<div class="flex flex-wrap items-center justify-between gap-md">
+<div class="flex items-center gap-sm overflow-x-auto pb-2 md:pb-0 scrollbar-hide">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-cta text-sm whitespace-nowrap">All Styles</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-cta text-sm whitespace-nowrap hover:bg-surface-container-highest transition-colors">Minimalist</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-cta text-sm whitespace-nowrap hover:bg-surface-container-highest transition-colors">Floral</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-cta text-sm whitespace-nowrap hover:bg-surface-container-highest transition-colors">Boho</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-cta text-sm whitespace-nowrap hover:bg-surface-container-highest transition-colors">Whimsical</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-cta text-sm whitespace-nowrap hover:bg-surface-container-highest transition-colors">Modern</button>
+</div>
+<div class="flex items-center gap-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sort by:</span>
+<select class="bg-transparent border-none font-cta text-sm focus:ring-0 cursor-pointer">
+<option>Featured</option>
+<option>Newest</option>
+<option>Price: Low to High</option>
+<option>Price: High to Low</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-md">
+<!-- Card 1 -->
+<div class="group relative flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden border border-surface-variant/30 hover:shadow-[0_20px_50px_rgba(99,14,212,0.15)] transition-all duration-300">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A minimalist baby shower invitation card with elegant serif typography and a single hand-drawn botanical branch. The background is a warm ivory color, and the design is clean and sophisticated. The image is captured in a high-key studio setting with soft shadows, highlighting the premium texture of the paper." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTe9HjPgTpDfRPnp0f9oUjSCnkTjbEQkzJeABez61S6jKPXRJ6QW8J_ywmjHb1ZW0ZJ868mWED6PIyCkbyQZLYyhj7Su3EPLy3qibfbFoQXAKM8UxFQeCJndRDFv_vmHJxVBd4CN1ADuFfO-V2EvLkL4mG7lfZpFHeTTZ2_2gkPW1mJRzBlRWR7t3M9hkuoYJaCm3gdU7O4PvVOcQ-IVyzBU4VSC8_7lE2t9ABriejxDjz4u85dZm3MvXz7v1QGNaScXfiBIdV"/>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-[12px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Minimalist</span>
+<div class="absolute top-4 right-4 h-12 w-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold text-sm shadow-lg">
+                        $12
+                    </div>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h3 class="font-h3 text-h3 mb-2">Serene Eucalyptus</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">A calm, modern design perfect for a gender-neutral celebration.</p>
+<div class="grid grid-cols-2 gap-3">
+<button class="py-3 px-2 border-2 border-primary text-primary font-cta text-sm rounded-lg hover:bg-primary-fixed transition-colors text-center">Preview</button>
+<button class="py-3 px-2 bg-primary text-on-primary font-cta text-sm rounded-lg hover:opacity-90 transition-opacity text-center">Buy Now</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden border border-surface-variant/30 hover:shadow-[0_20px_50px_rgba(99,14,212,0.15)] transition-all duration-300">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A whimsical baby shower invitation featuring watercolor hot air balloons and fluffy clouds in soft blue and gold tones. The design is playful and dreamy, with cursive gold foil typography. The lighting is warm and ethereal, creating a magical atmosphere suitable for a first birthday or baby shower." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzo0m67GjqvHT2aQ3--0aJg29mmCiNMQ3dbEBJsvRCGx5rApJbmqoucQCelM8pDYcunP1XYvTwnG_cQrAUhgHOkQuKDuaSZaVpZOTaBJHwNxXI73MTz9kgyCfKT4us8OWXktfE3zjnW41nKyl9pXWTlK8VgrkZtLiLS2ha1DCsmCW6nXO2cOXEqxcKcegXxCgXeZxl_YVtCLB0Zoch1vc3pPHQa7eETkLIvjtpmY6peoTgHxw-PPNZFSPwnGTsY6_6vi5wXCEI"/>
+<span class="absolute top-4 left-4 bg-tertiary-fixed text-on-tertiary-fixed text-[12px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Whimsical</span>
+<div class="absolute top-4 right-4 h-12 w-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold text-sm shadow-lg">
+                        $15
+                    </div>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h3 class="font-h3 text-h3 mb-2">Cloud Nine Dreams</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Soft watercolors and gold foil accents for a magical day.</p>
+<div class="grid grid-cols-2 gap-3">
+<button class="py-3 px-2 border-2 border-primary text-primary font-cta text-sm rounded-lg hover:bg-primary-fixed transition-colors text-center">Preview</button>
+<button class="py-3 px-2 bg-primary text-on-primary font-cta text-sm rounded-lg hover:opacity-90 transition-opacity text-center">Buy Now</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden border border-surface-variant/30 hover:shadow-[0_20px_50px_rgba(99,14,212,0.15)] transition-all duration-300">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A vintage floral baby shower invitation with deep rose and sage green illustrations. The card has a textured paper effect and classic serif fonts. The overall look is timeless and romantic, staged in a setting with antique books and lace, emphasizing a traditional and sophisticated event style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnkKNr91Pc9uWupAr70voQysAPusXSM4sXbjLc0RhDE4jYjuesVybwV9NLSZoQhGh3v0S6hE361ClwRsO6U-T-scile2zce6X01fRlw-4eZJ-eq0rc5I7fAaPq8UqXX5o9u82Y64hi5ZjoNRFczrTeqggY_nIE-j90iPjZK_AASe_zEMG5KhOC9YestFCzY6TGiQOX-zySMqjktj3fbwwniuCn7_c4U3q3_1gafrnXSqGuh5V_Cz4qkEDnSiO5Mtl8H1FUzpCk"/>
+<span class="absolute top-4 left-4 bg-secondary-fixed text-on-secondary-fixed-variant text-[12px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Floral</span>
+<div class="absolute top-4 right-4 h-12 w-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold text-sm shadow-lg">
+                        $14
+                    </div>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h3 class="font-h3 text-h3 mb-2">Wildflower Bloom</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Delicate hand-painted florals for a garden-themed shower.</p>
+<div class="grid grid-cols-2 gap-3">
+<button class="py-3 px-2 border-2 border-primary text-primary font-cta text-sm rounded-lg hover:bg-primary-fixed transition-colors text-center">Preview</button>
+<button class="py-3 px-2 bg-primary text-on-primary font-cta text-sm rounded-lg hover:opacity-90 transition-opacity text-center">Buy Now</button>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group relative flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden border border-surface-variant/30 hover:shadow-[0_20px_50px_rgba(99,14,212,0.15)] transition-all duration-300">
+<div class="aspect-[2/3] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A modern boho baby shower invitation with terracotta abstract shapes and sun illustrations. The design uses earthy tones and minimalist line art. The card is displayed against a backdrop of pampas grass and natural wood, creating a warm, organic, and trendy aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCugmBMDOlmZyfB0l_vsjd5XQCuWdxTAWvezRmqoDZmJEoYti2HcsErIpWApYLCk1o1wJ66oBxprCDeO4bzKUlKtmccCVkaTfMCCzbpvcdwfROVan_etbIR8AL7mbwWWb5HhaWAxV4XtISy7ltssAhXT2-b_zyXNdDpy6v0eOq39SDHc9SWziRlcSPTaTkhlKRP3NgRK0OaFtvhq8vlHut_GRccm2Oq5UrZ52k-mxEBy_EhCjoP9MUEc6CD2Jm2sI3o-XHAWisg"/>
+<span class="absolute top-4 left-4 bg-primary-fixed text-on-primary-fixed-variant text-[12px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Boho</span>
+<div class="absolute top-4 right-4 h-12 w-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold text-sm shadow-lg">
+                        $13
+                    </div>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h3 class="font-h3 text-h3 mb-2">Terracotta Sun</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Earthy tones and organic shapes for the modern bohemian mama.</p>
+<div class="grid grid-cols-2 gap-3">
+<button class="py-3 px-2 border-2 border-primary text-primary font-cta text-sm rounded-lg hover:bg-primary-fixed transition-colors text-center">Preview</button>
+<button class="py-3 px-2 bg-primary text-on-primary font-cta text-sm rounded-lg hover:opacity-90 transition-opacity text-center">Buy Now</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Canva Information Banner -->
+<section class="mt-xl">
+<div class="bg-primary-fixed p-lg rounded-xl flex flex-col md:flex-row items-center gap-md">
+<div class="h-16 w-16 bg-primary rounded-full flex items-center justify-center text-on-primary shrink-0 shadow-lg">
+<span class="material-symbols-outlined text-3xl" data-icon="brush">brush</span>
+</div>
+<div class="text-center md:text-left">
+<h3 class="font-h3 text-h3 text-on-primary-fixed mb-1">Effortless Canva Integration</h3>
+<p class="font-body-md text-body-md text-on-primary-fixed-variant">
+                        Our templates are 100% editable in Canva. No software needed—simply click the link in your purchase confirmation to start customizing fonts, colors, and layouts in your browser.
+                    </p>
+</div>
+<a class="md:ml-auto bg-primary text-on-primary font-cta text-cta px-8 py-4 rounded-lg shadow-md hover:scale-105 transition-transform whitespace-nowrap" href="#">
+                    Learn How It Works
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200 mt-auto py-12">
+<div class="max-w-[1200px] mx-auto px-8 grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="space-y-4">
+<span class="text-lg font-black text-slate-800">log.vividigital</span>
+<p class="font-serif text-slate-600">Elevating celebrations through professional design. Our Canva templates empower you to create high-end invitations effortlessly.</p>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-slate-800">Support</h4>
+<a class="font-serif text-slate-500 hover:text-purple-600 hover:underline transition-colors" href="#">Contact Us</a>
+<a class="font-serif text-slate-500 hover:text-purple-600 hover:underline transition-colors" href="#">Shipping Policy</a>
+<a class="font-serif text-slate-500 hover:text-purple-600 hover:underline transition-colors" href="#">Terms of Service</a>
+<a class="font-serif text-slate-500 hover:text-purple-600 hover:underline transition-colors" href="#">Privacy Policy</a>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-slate-800">Join the Celebration</h4>
+<p class="font-serif text-slate-600 text-sm">Sign up for design tips and exclusive new template releases.</p>
+<div class="flex">
+<input class="bg-white border border-slate-200 rounded-l-lg px-4 py-2 w-full focus:ring-1 focus:ring-purple-600 outline-none" placeholder="Your email" type="email"/>
+<button class="bg-purple-600 text-white px-4 py-2 rounded-r-lg font-cta">Join</button>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-8 mt-12 pt-8 border-t border-slate-200 text-center">
+<p class="font-serif text-slate-600">© 2024 log.vividigital. Professional Canva Templates.</p>
+</div>
+</footer>
+</body></html>

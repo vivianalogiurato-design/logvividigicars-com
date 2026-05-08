@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Noto+Serif:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#ebf2f4",
+                    "inverse-surface": "#2b3234",
+                    "on-secondary-container": "#6d0010",
+                    "outline-variant": "#ccc3d8",
+                    "secondary-fixed-dim": "#ffb3b0",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#e2e9ec",
+                    "on-tertiary-fixed-variant": "#00504c",
+                    "inverse-primary": "#d2bbff",
+                    "background": "#f4fafd",
+                    "outline": "#7b7487",
+                    "surface-container-highest": "#dde4e6",
+                    "on-primary-container": "#ede0ff",
+                    "primary-container": "#7c3aed",
+                    "on-surface-variant": "#4a4455",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#732ee4",
+                    "on-tertiary-fixed": "#00201e",
+                    "secondary-fixed": "#ffdad8",
+                    "secondary": "#ae2f34",
+                    "primary-fixed-dim": "#d2bbff",
+                    "on-surface": "#161d1f",
+                    "tertiary-fixed": "#7cf6ec",
+                    "surface-variant": "#dde4e6",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#ff6b6b",
+                    "on-primary-fixed": "#25005a",
+                    "surface-container": "#e8eff1",
+                    "on-tertiary-container": "#7ff9ef",
+                    "tertiary": "#005854",
+                    "surface": "#f4fafd",
+                    "primary": "#630ed4",
+                    "surface-dim": "#d4dbdd",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#5dd9d0",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#00736d",
+                    "surface-container-low": "#eef5f7",
+                    "surface-bright": "#f4fafd",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#8c1520",
+                    "primary-fixed": "#eaddff",
+                    "on-background": "#161d1f",
+                    "on-secondary-fixed": "#410006",
+                    "on-error": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "24px",
+                    "xs": "4px",
+                    "lg": "48px",
+                    "base": "8px",
+                    "sm": "12px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "xl": "80px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "cta": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "h1": ["Noto Serif"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "h3": ["Noto Serif"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "h2": ["Noto Serif"]
+            },
+            "fontSize": {
+                    "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .glass-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(204, 195, 216, 0.3);
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- SideNavBar -->
+<aside class="h-screen w-64 fixed left-0 top-0 bg-surface-container-low dark:bg-inverse-surface shadow-sm flex flex-col py-6 z-50">
+<div class="px-6 mb-8">
+<h1 class="font-h3 text-h3 text-primary dark:text-inverse-primary mb-1">log.vividigital</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Panel de Control</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg px-4 py-3 mx-2 transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-body-md text-body-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg px-4 py-3 mx-2 transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-body-md text-body-md">Mis Productos</span>
+</a>
+<!-- Active Tab: Cargar Nuevo -->
+<a class="flex items-center gap-3 bg-primary-container text-on-primary-container rounded-lg px-4 py-3 mx-2 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">upload_file</span>
+<span class="font-body-md text-body-md font-bold">Cargar Nuevo</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg px-4 py-3 mx-2 transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-body-md text-body-md">Ventas</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg px-4 py-3 mx-2 transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body-md text-body-md">Ajustes</span>
+</a>
+</nav>
+<div class="px-4 mt-auto">
+<button class="w-full py-3 bg-primary text-on-primary font-cta text-cta rounded-xl shadow-lg hover:opacity-90 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">visibility</span>
+                Ver Tienda
+            </button>
+<div class="mt-6 flex items-center gap-3 px-2">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary font-bold">UA</div>
+<div>
+<p class="font-label-sm text-label-sm font-bold">Usuario Admin</p>
+<p class="text-[10px] text-on-surface-variant">Administrator</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-64 min-h-screen p-margin-desktop">
+<!-- Header Section -->
+<header class="max-w-5xl mx-auto mb-lg">
+<nav class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm mb-4">
+<span>Productos</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-primary">Cargar Nuevo</span>
+</nav>
+<h2 class="font-h2 text-h2 text-on-surface mb-2">Nueva Tarjeta de Invitación</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Completa los detalles para publicar una nueva plantilla en la tienda.</p>
+</header>
+<!-- Form Layout: Bento Grid Style -->
+<form class="max-w-5xl mx-auto grid grid-cols-12 gap-gutter">
+<!-- Main Details Column -->
+<div class="col-span-12 lg:col-span-8 space-y-gutter">
+<!-- Basic Information Card -->
+<section class="glass-card rounded-xl p-md shadow-sm">
+<h3 class="font-h3 text-h3 mb-md flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">info</span>
+                        Información Básica
+                    </h3>
+<div class="space-y-md">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-xs">Título de la tarjeta</label>
+<input class="w-full bg-surface-container rounded-lg border-none focus:ring-2 focus:ring-primary px-4 py-3 font-body-md" placeholder="Ej: Invitación Elegante de Boda - Flores Pastel" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-md">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-xs">Categoría</label>
+<select class="w-full bg-surface-container rounded-lg border-none focus:ring-2 focus:ring-primary px-4 py-3 font-body-md appearance-none">
+<option>Seleccionar categoría</option>
+<option>Boda</option>
+<option>Baby Shower</option>
+<option>Bautismo</option>
+<option>Quinceañera</option>
+<option>Cumpleaños</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-xs">Canva Template Link</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">link</span>
+<input class="w-full bg-surface-container rounded-lg border-none focus:ring-2 focus:ring-primary pl-10 pr-4 py-3 font-body-md" placeholder="https://canva.com/..." type="url"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Description Card -->
+<section class="glass-card rounded-xl p-md shadow-sm">
+<h3 class="font-h3 text-h3 mb-md flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">description</span>
+                        Descripción del Producto
+                    </h3>
+<textarea class="w-full bg-surface-container rounded-lg border-none focus:ring-2 focus:ring-primary px-4 py-3 font-body-md" placeholder="Describe los detalles de la tarjeta, qué elementos son editables y el estilo visual..." rows="6"></textarea>
+<!-- Canva Integration Info -->
+<div class="mt-md bg-primary-fixed/30 rounded-lg p-4 flex gap-4 items-start border border-primary-fixed">
+<span class="material-symbols-outlined text-primary">info</span>
+<div>
+<p class="font-label-sm text-label-sm font-bold text-primary">Información de Integración Canva</p>
+<p class="text-on-surface-variant text-[14px]">Al guardar, este enlace se enviará automáticamente al cliente tras la compra. Asegúrate de que el enlace de la plantilla esté configurado como "Enlace para usar como plantilla".</p>
+</div>
+</div>
+</section>
+</div>
+<!-- Sidebar Form Column -->
+<div class="col-span-12 lg:col-span-4 space-y-gutter">
+<!-- Pricing Card -->
+<section class="glass-card rounded-xl p-md shadow-sm">
+<h3 class="font-h3 text-h3 mb-md flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">payments</span>
+                        Precio
+                    </h3>
+<div class="space-y-md">
+<div class="relative">
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-xs">Precio en Pesos (ARS)</label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 font-bold text-on-surface-variant">$</span>
+<input class="w-full bg-surface-container rounded-lg border-none focus:ring-2 focus:ring-primary pl-8 pr-4 py-3 font-body-md" placeholder="0.00" type="number"/>
+</div>
+</div>
+<div class="relative">
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-xs">Precio en Dólares (USD)</label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 font-bold text-on-surface-variant">U$D</span>
+<input class="w-full bg-surface-container rounded-lg border-none focus:ring-2 focus:ring-primary pl-12 pr-4 py-3 font-body-md" placeholder="0.00" type="number"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Media/Upload Card -->
+<section class="glass-card rounded-xl p-md shadow-sm border-dashed border-2 border-outline-variant hover:border-primary transition-colors cursor-pointer group">
+<div class="flex flex-col items-center justify-center py-lg text-center">
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center mb-md group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-[32px]">upload</span>
+</div>
+<h4 class="font-h3 text-h3 mb-xs">Subir Portada</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant px-4">JPG, PNG o WEBP. Recomendado 2:3 (1000x1500px)</p>
+</div>
+</section>
+<!-- Preview Placeholder -->
+<div class="rounded-xl overflow-hidden shadow-sm relative aspect-[2/3] bg-surface-container-highest flex items-center justify-center group">
+<img class="w-full h-full object-cover opacity-30 grayscale transition-all group-hover:opacity-100 group-hover:grayscale-0" data-alt="A sophisticated floral wedding invitation template design with soft pastel watercolor flowers surrounding elegant gold serif typography on a textured cream paper background. The scene is photographed from above with natural soft morning light and a shallow depth of field, highlighting the premium quality of the stationery in a clean professional e-commerce style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI1Kj7iMgEl6vgqUxex4Z0Zbo9N4HMs5hLEvegqHfJaqnnFulBYmP1ejQKJJ3w29vtJhUNaIdCwTo4Yrv0XZbJJqbNKYMgoPo7vliGv0x3wU5k_ccb8d-FI9JSVyrWf0xVygYHTjKBi_G8iqxwqlbtwEmtr3Yuv677MlQQ6rZT0nTHMh_t4fyvA10ksZup5hHK27OxXpTipI_x7W7iV6jqWhLgYfQO9veHYJegOE96Sy77Ede7d_1c3XiVYFpoJWNywy3_JtgF"/>
+<div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none group-hover:hidden">
+<span class="material-symbols-outlined text-on-surface-variant text-[48px]">image</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-2">Vista previa de imagen</p>
+</div>
+<!-- Status Chip -->
+<div class="absolute top-4 right-4 bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-3 py-1 rounded-full shadow-sm">
+                        Nuevo Producto
+                    </div>
+</div>
+<!-- Action Buttons -->
+<div class="pt-4 space-y-3">
+<button class="w-full py-4 bg-primary text-on-primary font-cta text-cta rounded-xl shadow-xl hover:scale-[1.02] active:scale-95 transition-all" type="submit">
+                        Publicar Producto
+                    </button>
+<button class="w-full py-4 border border-outline text-on-surface-variant font-cta text-cta rounded-xl hover:bg-surface-container transition-all" type="button">
+                        Guardar como Borrador
+                    </button>
+</div>
+</div>
+</form>
+<!-- Footer -->
+<footer class="w-full py-8 mt-xl flex justify-between items-center max-w-7xl mx-auto">
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 log.vividigital. Todos los derechos reservados.</p>
+<div class="flex gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Soporte</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Documentación</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Términos</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Privacidad</a>
+</div>
+</footer>
+</main>
+<!-- FAB Overlay (Only for main screens, but contextually shown here as 'Help') -->
+<button class="fixed bottom-8 right-8 w-14 h-14 bg-secondary text-on-secondary rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-40">
+<span class="material-symbols-outlined">help</span>
+</button>
+</body></html>

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Message Center | log.vividigital</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#2b3234",
+                        "tertiary": "#005854",
+                        "outline": "#7b7487",
+                        "error": "#ba1a1a",
+                        "surface-container": "#e8eff1",
+                        "surface-dim": "#d4dbdd",
+                        "on-surface-variant": "#4a4455",
+                        "on-secondary-fixed": "#410006",
+                        "surface-tint": "#732ee4",
+                        "surface-container-high": "#e2e9ec",
+                        "surface-container-highest": "#dde4e6",
+                        "on-primary-fixed-variant": "#5a00c6",
+                        "surface-container-low": "#eef5f7",
+                        "on-secondary": "#ffffff",
+                        "surface": "#f4fafd",
+                        "primary-container": "#7c3aed",
+                        "outline-variant": "#ccc3d8",
+                        "primary-fixed": "#eaddff",
+                        "surface-variant": "#dde4e6",
+                        "on-secondary-fixed-variant": "#8c1520",
+                        "on-surface": "#161d1f",
+                        "inverse-on-surface": "#ebf2f4",
+                        "tertiary-container": "#00736d",
+                        "surface-bright": "#f4fafd",
+                        "secondary-fixed-dim": "#ffb3b0",
+                        "on-tertiary-container": "#7ff9ef",
+                        "on-tertiary-fixed": "#00201e",
+                        "primary-fixed-dim": "#d2bbff",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#d2bbff",
+                        "on-primary-fixed": "#25005a",
+                        "on-secondary-container": "#6d0010",
+                        "on-background": "#161d1f",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#630ed4",
+                        "secondary-fixed": "#ffdad8",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#ae2f34",
+                        "tertiary-fixed": "#7cf6ec",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#00504c",
+                        "on-primary-container": "#ede0ff",
+                        "background": "#f4fafd",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#5dd9d0",
+                        "secondary-container": "#ff6b6b",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "sm": "12px",
+                        "margin-desktop": "64px",
+                        "base": "8px",
+                        "xl": "80px",
+                        "md": "24px",
+                        "gutter": "24px",
+                        "lg": "48px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Noto Serif"],
+                        "cta": ["Plus Jakarta Sans"],
+                        "h2": ["Noto Serif"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "h1": ["Noto Serif"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(204, 195, 216, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface">
+<!-- SideNavBar -->
+<aside class="h-screen w-64 fixed left-0 top-0 z-50 bg-surface-container-low border-r border-outline-variant/30 flex flex-col p-md gap-sm shadow-md">
+<div class="flex items-center gap-sm mb-lg">
+<div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div>
+<h1 class="font-h3 text-[18px] text-primary leading-none">Admin Panel</h1>
+<p class="font-body-md text-[12px] text-on-surface-variant opacity-70">Manage Invitations</p>
+</div>
+</div>
+<nav class="flex flex-col gap-xs flex-1">
+<a class="flex items-center gap-sm p-sm text-on-surface-variant hover:bg-surface-container-high rounded-xl hover:translate-x-1 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-cta text-cta">Dashboard</span>
+</a>
+<a class="flex items-center gap-sm p-sm bg-primary-container text-on-primary-container rounded-xl font-bold transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+<span class="font-cta text-cta text-white">Inbox</span>
+</a>
+<a class="flex items-center gap-sm p-sm text-on-surface-variant hover:bg-surface-container-high rounded-xl hover:translate-x-1 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+<span class="font-cta text-cta">Sent</span>
+</a>
+<a class="flex items-center gap-sm p-sm text-on-surface-variant hover:bg-surface-container-high rounded-xl hover:translate-x-1 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="archive">archive</span>
+<span class="font-cta text-cta">Archived</span>
+</a>
+<a class="flex items-center gap-sm p-sm text-on-surface-variant hover:bg-surface-container-high rounded-xl hover:translate-x-1 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-cta text-cta">Customers</span>
+</a>
+</nav>
+<div class="pt-md border-t border-outline-variant/20 flex flex-col gap-xs">
+<a class="flex items-center gap-sm p-sm text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-cta text-cta">Help Center</span>
+</a>
+<a class="flex items-center gap-sm p-sm text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-cta text-cta">Logout</span>
+</a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="ml-64 min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 sticky z-40 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm h-20">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-[1200px] mx-auto h-full">
+<div class="flex items-center gap-md">
+<span class="font-h2 text-h2 font-bold text-primary">log.vividigital</span>
+</div>
+<div class="flex items-center gap-md">
+<div class="hidden md:flex items-center gap-base">
+<button class="p-base rounded-full hover:bg-surface-container-high/50 text-on-surface-variant transition-all">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-base rounded-full hover:bg-surface-container-high/50 text-on-surface-variant transition-all">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</div>
+<div class="h-10 w-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img alt="Admin Avatar" class="w-full h-full object-cover" data-alt="A professional headshot of a confident female administrator in a modern office environment. She is smiling gently at the camera, wearing professional attire. The lighting is bright and high-key with soft pastel violet backgrounds that match a festive digital brand identity. The overall style is clean and sophisticated with high-end editorial quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVKb5pqPfL69TpbfLGW0X1tlYVekapjhczDRShZZmcDXNAOAd2wfw0A-8HZHQpVxgf_errvJaXlfox4L934wHnarb5sZK-n0LdAAfRXsOM3dFJHzQJNTHSYfZ1uitSqdICVe_a3uh1PTvoqlmm3fvoE9JUOppuJ4nvMwF88InGyzKsYamrpGqywdMBLv0Ku5TNptJEeEimAFhwDSxd5ZnTKYspYWoweZRRu8c3JPOq07giisd2_uMVX5HuRQNqHKbDuqJzi0T_"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Message Center Canvas -->
+<section class="max-w-[1200px] mx-auto w-full px-margin-desktop py-lg">
+<div class="flex justify-between items-end mb-lg">
+<div>
+<h2 class="font-h2 text-h2 text-on-surface mb-xs">Message Center</h2>
+<p class="font-body-md text-on-surface-variant">Manage customer inquiries and template requests from all event categories.</p>
+</div>
+<div class="flex gap-sm">
+<div class="relative">
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border border-outline-variant/30 rounded-xl font-body-md focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Search messages..." type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]" data-icon="search">search</span>
+</div>
+</div>
+</div>
+<!-- Bento Grid Inbox Layout -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Active Conversation / Selection List -->
+<div class="col-span-12 lg:col-span-5 flex flex-col gap-base">
+<!-- Message Card 1 (Selected) -->
+<div class="glass-card p-md rounded-xl border-l-4 border-l-primary shadow-sm hover:translate-x-1 transition-all cursor-pointer">
+<div class="flex justify-between items-start mb-xs">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-container font-bold">
+                                    AM
+                                </div>
+<div>
+<h4 class="font-cta text-cta text-on-surface">Alessandra Meyer</h4>
+<span class="text-[12px] font-label-sm text-primary uppercase tracking-wider">Boda (Wedding)</span>
+</div>
+</div>
+<span class="text-[12px] font-body-md text-on-surface-variant">10:45 AM</span>
+</div>
+<p class="font-body-md text-on-surface-variant line-clamp-2 mb-sm">Hola, ¿es posible cambiar el color de las flores en la plantilla de boda "Elegancia Pura" a un tono lavanda?</p>
+<div class="flex justify-between items-center">
+<button class="flex items-center gap-xs px-sm py-1 rounded-full bg-primary/10 text-primary font-cta text-[12px] hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-[16px]" data-icon="translate">translate</span>
+                                Translate to English
+                            </button>
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="star" data-weight="fill">star</span>
+</div>
+</div>
+<!-- Message Card 2 -->
+<div class="glass-card p-md rounded-xl border border-outline-variant/10 shadow-sm hover:translate-x-1 transition-all cursor-pointer opacity-80">
+<div class="flex justify-between items-start mb-xs">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed font-bold">
+                                    JL
+                                </div>
+<div>
+<h4 class="font-cta text-cta text-on-surface">Julian Lopez</h4>
+<span class="text-[12px] font-label-sm text-secondary uppercase tracking-wider">Baby Shower</span>
+</div>
+</div>
+<span class="text-[12px] font-body-md text-on-surface-variant">Yesterday</span>
+</div>
+<p class="font-body-md text-on-surface-variant line-clamp-2 mb-sm">I'm having trouble downloading the Canva template. The link says it's expired. Can you help?</p>
+<div class="flex justify-between items-center">
+<div class="h-6"></div> <!-- Spacer for consistency -->
+<span class="material-symbols-outlined text-outline-variant text-[20px]" data-icon="star">star</span>
+</div>
+</div>
+<!-- Message Card 3 -->
+<div class="glass-card p-md rounded-xl border border-outline-variant/10 shadow-sm hover:translate-x-1 transition-all cursor-pointer opacity-80">
+<div class="flex justify-between items-start mb-xs">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-bold">
+                                    EC
+                                </div>
+<div>
+<h4 class="font-cta text-cta text-on-surface">Elena Castillo</h4>
+<span class="text-[12px] font-label-sm text-tertiary-container uppercase tracking-wider">Bautizo</span>
+</div>
+</div>
+<span class="text-[12px] font-body-md text-on-surface-variant">Oct 24</span>
+</div>
+<p class="font-body-md text-on-surface-variant line-clamp-2 mb-sm">Cette invitation est magnifique! Est-il possible d'ajouter une deuxième photo au dos de la carte?</p>
+<div class="flex justify-between items-center">
+<button class="flex items-center gap-xs px-sm py-1 rounded-full bg-primary/10 text-primary font-cta text-[12px] hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-[16px]" data-icon="translate">translate</span>
+                                Translate to English
+                            </button>
+<span class="material-symbols-outlined text-outline-variant text-[20px]" data-icon="star">star</span>
+</div>
+</div>
+</div>
+<!-- Conversation Detail -->
+<div class="col-span-12 lg:col-span-7 flex flex-col glass-card rounded-2xl p-lg h-fit">
+<div class="flex justify-between items-center border-b border-outline-variant/20 pb-md mb-lg">
+<div class="flex items-center gap-md">
+<div class="w-14 h-14 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-container font-bold text-lg">
+                                AM
+                            </div>
+<div>
+<h3 class="font-h3 text-h3 text-on-surface">Alessandra Meyer</h3>
+<p class="font-body-md text-on-surface-variant">alessandra.m@email.com • Local Time: 4:45 PM</p>
+</div>
+</div>
+<div class="flex gap-sm">
+<button class="p-base rounded-lg border border-outline-variant hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined" data-icon="archive">archive</span>
+</button>
+<button class="p-base rounded-lg border border-outline-variant hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+<!-- Message Bubble Thread -->
+<div class="flex flex-col gap-lg mb-xl">
+<!-- Incoming -->
+<div class="max-w-[85%] self-start">
+<div class="bg-surface-container-low p-md rounded-2xl rounded-tl-none border border-outline-variant/10 shadow-sm">
+<p class="font-body-md text-on-surface mb-sm">Hola, ¿es posible cambiar el color de las flores en la plantilla de boda "Elegancia Pura" a un tono lavanda? Mi boda tiene esa temática y me encanta el diseño pero necesito ajustar los colores.</p>
+<div class="mt-md pt-md border-t border-outline-variant/20">
+<div class="flex items-center gap-xs text-primary mb-xs">
+<span class="material-symbols-outlined text-[18px]" data-icon="translate">translate</span>
+<span class="font-cta text-[14px]">Translated to English:</span>
+</div>
+<p class="font-body-md text-on-surface italic bg-white/50 p-sm rounded-lg">"Hello, is it possible to change the color of the flowers in the 'Pure Elegance' wedding template to a lavender tone? My wedding has that theme and I love the design but I need to adjust the colors."</p>
+</div>
+</div>
+<span class="text-[12px] font-body-md text-on-surface-variant ml-sm mt-xs block">10:45 AM</span>
+</div>
+<!-- Template Preview Linked -->
+<div class="max-w-[300px] self-start ml-lg">
+<div class="glass-card rounded-xl overflow-hidden shadow-md group border-2 border-primary/20">
+<div class="relative aspect-[2/3]">
+<img alt="Wedding Template" class="w-full h-full object-cover" data-alt="A high-end wedding invitation template featuring delicate white floral illustrations and gold foil typography on a premium textured paper background. The design is elegant and minimalist, showcased in a soft, bright studio lighting with lavender accents in the background to match the customer request. The overall mood is romantic, celebrations-oriented, and sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQrJiwBySwe8Mp774JebrhgXPWSykp9sCy4OzZ8mDrsfusk1BQaOpZcsETWand8yGyZcl1yGX5u_WHbbQP77AKJHLrLyGLJmzuoNo7rP7zZ4yt07SdbKlL2HdWjU2sD1VQpKy33jYSkv_qh7l90Z13SlLTKS0sJ8UQmuc2bN_mm-nXRYo7tPFMdfRHmR_pihVaSC_FWRgN68u6yar3V67wNUM-U8z4HZIjMtDSBv383m43_EWWPsM5Yy4PT2oKCX_6wjgvlDyi"/>
+<div class="absolute top-sm right-sm bg-primary text-on-primary px-sm py-xs rounded-full font-label-sm text-[10px]">INQUIRY PRODUCT</div>
+</div>
+<div class="p-sm bg-white/80">
+<p class="font-cta text-[14px] text-on-surface truncate">Elegancia Pura - Canva Template</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Reply Area -->
+<div class="mt-auto pt-lg border-t border-outline-variant/20">
+<div class="bg-surface-container p-sm rounded-2xl flex flex-col gap-sm">
+<textarea class="w-full bg-transparent border-none focus:ring-0 font-body-md resize-none h-24 p-sm" placeholder="Type your response here..." spellcheck="false"></textarea>
+<div class="flex justify-between items-center px-sm pb-sm">
+<div class="flex gap-xs">
+<button class="p-xs text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="attach_file">attach_file</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="mood">mood</span>
+</button>
+</div>
+<button class="bg-primary hover:bg-primary-container text-white font-cta px-lg py-sm rounded-xl transition-all active:scale-95 flex items-center gap-sm">
+                                    Send Reply
+                                    <span class="material-symbols-outlined text-[20px]" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Canva Integration Alert -->
+<div class="mt-xl p-md bg-primary-container/10 border border-primary/20 rounded-2xl flex items-center gap-md">
+<div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="info">info</span>
+</div>
+<div>
+<h4 class="font-cta text-cta text-primary">Canva Template Direct Support</h4>
+<p class="font-body-md text-on-surface-variant">Remember that technical issues with link generation are usually resolved by regenerating the link in the Canva Admin Panel. These messages should be prioritized for immediate resolution.</p>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-lg mt-xl bg-surface-container-lowest border-t border-outline-variant/20">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center px-margin-desktop">
+<p class="font-body-md text-body-md text-on-surface-variant opacity-70">© 2024 log.vividigital Admin Console. All rights reserved.</p>
+<div class="flex gap-md mt-md md:mt-0">
+<a class="font-body-md text-body-md text-on-surface-variant opacity-70 hover:text-primary underline transition-opacity" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant opacity-70 hover:text-primary underline transition-opacity" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-surface-variant opacity-70 hover:text-primary underline transition-opacity" href="#">Canva Licensing</a>
+</div>
+</div>
+</footer>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-margin-desktop right-margin-desktop w-16 h-16 rounded-full bg-primary text-white shadow-xl flex items-center justify-center hover:scale-105 active:scale-95 transition-all z-50">
+<span class="material-symbols-outlined text-[32px]" data-icon="edit_square">edit_square</span>
+</button>
+</body></html>

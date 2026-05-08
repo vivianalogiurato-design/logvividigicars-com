@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#2b3234",
+                    "tertiary": "#005854",
+                    "outline": "#7b7487",
+                    "error": "#ba1a1a",
+                    "surface-container": "#e8eff1",
+                    "surface-dim": "#d4dbdd",
+                    "on-surface-variant": "#4a4455",
+                    "on-secondary-fixed": "#410006",
+                    "surface-tint": "#732ee4",
+                    "surface-container-high": "#e2e9ec",
+                    "surface-container-highest": "#dde4e6",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "surface-container-low": "#eef5f7",
+                    "on-secondary": "#ffffff",
+                    "surface": "#f4fafd",
+                    "primary-container": "#7c3aed",
+                    "outline-variant": "#ccc3d8",
+                    "primary-fixed": "#eaddff",
+                    "surface-variant": "#dde4e6",
+                    "on-secondary-fixed-variant": "#8c1520",
+                    "on-surface": "#161d1f",
+                    "inverse-on-surface": "#ebf2f4",
+                    "tertiary-container": "#00736d",
+                    "surface-bright": "#f4fafd",
+                    "secondary-fixed-dim": "#ffb3b0",
+                    "on-tertiary-container": "#7ff9ef",
+                    "on-tertiary-fixed": "#00201e",
+                    "primary-fixed-dim": "#d2bbff",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#d2bbff",
+                    "on-primary-fixed": "#25005a",
+                    "on-secondary-container": "#6d0010",
+                    "on-background": "#161d1f",
+                    "surface-container-lowest": "#ffffff",
+                    "primary": "#630ed4",
+                    "secondary-fixed": "#ffdad8",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#ae2f34",
+                    "tertiary-fixed": "#7cf6ec",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#00504c",
+                    "on-primary-container": "#ede0ff",
+                    "background": "#f4fafd",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#5dd9d0",
+                    "secondary-container": "#ff6b6b",
+                    "on-error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "margin-mobile": "16px",
+                    "sm": "12px",
+                    "margin-desktop": "64px",
+                    "base": "8px",
+                    "xl": "80px",
+                    "md": "24px",
+                    "gutter": "24px",
+                    "lg": "48px"
+            },
+            "fontFamily": {
+                    "h3": ["Noto Serif"],
+                    "cta": ["Plus Jakarta Sans"],
+                    "h2": ["Noto Serif"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "h1": ["Noto Serif"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface">
+<!-- TopNavBar -->
+<header class="bg-white/70 dark:bg-slate-900/70 backdrop-blur-md border-b border-slate-200/50 dark:border-slate-800/50 shadow-sm docked full-width top-0 sticky z-50">
+<nav class="flex justify-between items-center w-full max-w-[1200px] mx-auto px-6 h-20">
+<div class="text-xl font-bold font-serif text-violet-600 dark:text-violet-400 tracking-tight">log.vividigital</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-600 dark:text-slate-400 hover:text-violet-500 font-body-md" href="#">Bodas</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-violet-500 font-body-md" href="#">Baby Shower</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-violet-500 font-body-md" href="#">Religioso</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-violet-500 font-body-md" href="#">Cumpleaños</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined text-slate-600 hover:text-violet-600 transition-colors active:scale-95">language</button>
+<button class="material-symbols-outlined text-slate-600 hover:text-violet-600 transition-colors active:scale-95">payments</button>
+<button class="material-symbols-outlined text-slate-600 hover:text-violet-600 transition-colors active:scale-95">shopping_cart</button>
+</div>
+</nav>
+</header>
+<main class="max-w-[1200px] mx-auto px-6 py-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Intro Section -->
+<div class="lg:col-span-5 py-md">
+<h1 class="font-h1 text-h1 text-on-surface mb-md">Ponte en contacto con nosotros</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg max-w-md">Ya sea que estés planeando una boda o una pequeña reunión familiar, estamos aquí para ayudarte a crear la invitación perfecta.</p>
+<div class="space-y-md">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary p-3 bg-primary-fixed rounded-xl">mail</span>
+<div>
+<p class="font-label-sm text-label-sm uppercase text-outline mb-1">Envíanos un correo</p>
+<p class="font-body-md text-body-md text-on-surface">contacto.vividigital@gmail.com</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary p-3 bg-primary-fixed rounded-xl">chat</span>
+<div>
+<p class="font-label-sm text-label-sm uppercase text-outline mb-1">WhatsApp Support</p>
+<p class="font-body-md text-body-md text-on-surface">Disponible de lunes a viernes, 9am - 6pm</p>
+</div>
+</div>
+</div>
+<div class="mt-xl relative rounded-xl overflow-hidden aspect-video shadow-lg">
+<img alt="Studio environment" class="object-cover w-full h-full" data-alt="A serene and bright creative studio workspace filled with high-quality paper samples, elegant wedding invitations, and a modern computer screen showing graphic design software. The lighting is soft and natural, coming from a large nearby window, highlighting a sophisticated color palette of violets and soft whites. The overall mood is professional, creative, and aspirational, representing a high-end digital invitation business." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYvS_YShJ3bUBZ8GwqFc9nNUjkoTjOjF8GwDiPV6Zeo6zKP2HtrrxbaJAaAS8DhbcULqd3ImZ3ht-wl-tqL3fuDPurq0aOQItH9XYvsYxpqnPCu5OpVh3K7VlQg8OzgMF8gxofgopTsUwmliPzPEO_kLQh0QMA1CFaKbrBxg_Zpc5eT9mY1M3ndVUpRBfztaipLfuKtQDgaoIV_PNtmkrL5slx8OtQFRdohL9BfCssObCZVdJ28BmRUnJI2Cel_syu7CY0kjWl"/>
+</div>
+</div>
+<!-- Form Section -->
+<div class="lg:col-span-7">
+<div class="glass-card p-lg rounded-xl shadow-sm border border-outline-variant/30">
+<form class="space-y-md">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="name">Nombre</label>
+<input class="w-full px-4 py-3 bg-surface-container-lowest border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all font-body-md outline-none" id="name" name="name" placeholder="Tu nombre completo" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="email">Correo electrónico</label>
+<input class="w-full px-4 py-3 bg-surface-container-lowest border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all font-body-md outline-none" id="email" name="email" placeholder="email@example.com" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="subject">Asunto</label>
+<select class="w-full px-4 py-3 bg-surface-container-lowest border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all font-body-md outline-none appearance-none" id="subject" name="subject">
+<option disabled="" selected="" value="">Selecciona una opción</option>
+<option value="weddings">Consulta sobre bodas</option>
+<option value="support">Soporte técnico</option>
+<option value="custom">Solicitud de diseño personalizado</option>
+<option value="billing">Facturación y pagos</option>
+<option value="other">Otro</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="message">Mensaje</label>
+<textarea class="w-full px-4 py-3 bg-surface-container-lowest border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-all font-body-md outline-none resize-none" id="message" name="message" placeholder="¿Cómo podemos ayudarte hoy?" rows="5"></textarea>
+</div>
+<div class="pt-sm">
+<button class="w-full md:w-auto px-lg py-4 bg-primary text-on-primary font-cta text-cta rounded-full shadow-lg hover:bg-primary-container transition-all hover:scale-[1.02] active:scale-95" type="submit">Enviar Mensaje</button>
+</div>
+<div class="mt-md flex items-center gap-3 p-4 bg-surface-container-low border border-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">info</span>
+<p class="font-body-md text-on-surface-variant italic">Responderemos a tu correo lo antes posible</p>
+</div>
+</form>
+</div>
+</div>
+</div>
+</main>
+<!-- Canva Integration Alert -->
+<section class="max-w-[1200px] mx-auto px-6 mb-xl">
+<div class="bg-primary-fixed/30 border border-primary-fixed p-md rounded-xl flex flex-col md:flex-row items-center gap-md">
+<span class="material-symbols-outlined text-primary text-3xl">auto_fix</span>
+<div class="text-center md:text-left">
+<p class="font-h3 text-on-primary-fixed mb-1">Plantillas Editables en Canva</p>
+<p class="font-body-md text-on-primary-fixed-variant">Todos nuestros productos digitales están diseñados para personalizarse fácilmente en Canva. No se requiere software profesional, solo tu creatividad y nuestras elegantes bases.</p>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 full-width border-t border-slate-200 dark:border-slate-800 mt-16">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-[1200px] mx-auto py-12 px-6">
+<div class="mb-8 md:mb-0 text-center md:text-left">
+<div class="text-lg font-bold font-serif text-slate-900 dark:text-slate-100 mb-2">log.vividigital</div>
+<p class="font-serif text-sm text-slate-500 dark:text-slate-400">© 2024 log.vividigital. Todos los derechos reservados.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+<a class="font-serif text-sm text-slate-500 hover:text-violet-500 hover:underline transition-all" href="mailto:contacto.vividigital@gmail.com">Contacto: contacto.vividigital@gmail.com</a>
+<a class="font-serif text-sm text-slate-500 hover:text-violet-500 hover:underline transition-all" href="#">Soporte por WhatsApp</a>
+<a class="font-serif text-sm text-slate-500 hover:text-violet-500 hover:underline transition-all" href="#">Términos de Servicio</a>
+<a class="font-serif text-sm text-slate-500 hover:text-violet-500 hover:underline transition-all" href="#">Política de Privacidad</a>
+</div>
+</div>
+</footer>
+</body></html>

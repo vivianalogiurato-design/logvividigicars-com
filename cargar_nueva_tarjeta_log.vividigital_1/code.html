@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#25005a",
+                    "background": "#f4fafd",
+                    "on-background": "#161d1f",
+                    "tertiary": "#005854",
+                    "surface-variant": "#dde4e6",
+                    "on-tertiary-fixed": "#00201e",
+                    "on-error-container": "#93000a",
+                    "surface": "#f4fafd",
+                    "on-surface-variant": "#4a4455",
+                    "surface-bright": "#f4fafd",
+                    "on-secondary-fixed": "#410006",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#2b3234",
+                    "surface-container-highest": "#dde4e6",
+                    "primary-fixed-dim": "#d2bbff",
+                    "primary": "#630ed4",
+                    "secondary-fixed": "#ffdad8",
+                    "inverse-primary": "#d2bbff",
+                    "primary-fixed": "#eaddff",
+                    "on-surface": "#161d1f",
+                    "primary-container": "#7c3aed",
+                    "outline": "#7b7487",
+                    "on-tertiary-fixed-variant": "#00504c",
+                    "secondary-fixed-dim": "#ffb3b0",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#7cf6ec",
+                    "tertiary-fixed-dim": "#5dd9d0",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#e8eff1",
+                    "outline-variant": "#ccc3d8",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#d4dbdd",
+                    "surface-container-high": "#e2e9ec",
+                    "secondary": "#ae2f34",
+                    "on-tertiary-container": "#7ff9ef",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#6d0010",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "tertiary-container": "#00736d",
+                    "inverse-on-surface": "#ebf2f4",
+                    "surface-container-low": "#eef5f7",
+                    "on-secondary-fixed-variant": "#8c1520",
+                    "on-primary-container": "#ede0ff",
+                    "secondary-container": "#ff6b6b",
+                    "surface-tint": "#732ee4"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "sm": "12px",
+                    "xs": "4px",
+                    "md": "24px",
+                    "lg": "48px",
+                    "gutter": "24px",
+                    "xl": "80px",
+                    "margin-desktop": "64px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "cta": ["Plus Jakarta Sans"],
+                    "h1": ["Noto Serif"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "h2": ["Noto Serif"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "h3": ["Noto Serif"]
+            },
+            "fontSize": {
+                    "cta": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-white/70 backdrop-blur-lg dark:bg-slate-950/70 border-b border-slate-200/60 dark:border-slate-800/60 shadow-sm fixed top-0 w-full z-50">
+<div class="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between">
+<div class="text-2xl font-bold tracking-tight text-violet-600 dark:text-violet-400">log.vividigital</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-slate-500 dark:text-slate-400 hover:text-violet-500 transition-colors font-serif text-slate-800" href="#">Dashboard</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-violet-500 transition-colors font-serif text-slate-800" href="#">Templates</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-violet-500 transition-colors font-serif text-slate-800" href="#">Analytics</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-violet-500 transition-colors font-serif text-slate-800" href="#">Settings</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-600 cursor-pointer hover:bg-slate-50/50 p-2 rounded-full transition-all">notifications</span>
+<span class="material-symbols-outlined text-slate-600 cursor-pointer hover:bg-slate-50/50 p-2 rounded-full transition-all">account_circle</span>
+</div>
+</div>
+</header>
+<div class="flex flex-1 pt-16">
+<!-- SideNavBar -->
+<aside class="hidden lg:flex flex-col p-4 gap-2 h-screen w-64 border-r border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900/50 backdrop-blur-xl sticky top-16">
+<div class="px-4 py-6 mb-4">
+<h2 class="text-lg font-black text-violet-600">Admin Panel</h2>
+<p class="text-xs text-slate-500">Manage Canva Assets</p>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-transform duration-200 hover:translate-x-1 font-serif text-sm font-medium" href="#">
+<span class="material-symbols-outlined">dashboard</span> Overview
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-transform duration-200 hover:translate-x-1 font-serif text-sm font-medium" href="#">
+<span class="material-symbols-outlined">folder_open</span> All Templates
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 bg-violet-50 dark:bg-violet-900/20 text-violet-700 dark:text-violet-300 rounded-lg font-bold font-serif text-sm font-medium transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">add_box</span> New Upload
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-transform duration-200 hover:translate-x-1 font-serif text-sm font-medium" href="#">
+<span class="material-symbols-outlined">category</span> Categories
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-transform duration-200 hover:translate-x-1 font-serif text-sm font-medium" href="#">
+<span class="material-symbols-outlined">payments</span> Sales
+                </a>
+</nav>
+<div class="mt-auto p-4">
+<button class="w-full py-3 bg-primary text-on-primary rounded-xl font-cta text-cta hover:opacity-90 transition-all shadow-md">Create Template</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 max-w-[1200px] mx-auto px-6 py-12">
+<header class="mb-12">
+<h1 class="font-h1 text-h1 text-on-background mb-4">Nueva Invitación Digital</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Completa los detalles a continuación para publicar una nueva plantilla en la tienda. Asegúrate de que los enlaces de Canva estén configurados correctamente para el acceso del cliente.</p>
+</header>
+<!-- Canva Integration Alert -->
+<div class="mb-8 p-4 bg-primary-fixed border border-primary-fixed-dim rounded-xl flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-fixed-variant mt-1">info</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-primary-fixed-variant mb-1">Información de Integración</p>
+<p class="text-sm text-on-primary-fixed-variant opacity-80">Este producto será entregado automáticamente como una plantilla de Canva. Verifica que el enlace de plantilla permita la copia directa.</p>
+</div>
+</div>
+<!-- Main Form Bento Layout -->
+<form class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Left Column: Core Details -->
+<div class="md:col-span-8 flex flex-col gap-md">
+<div class="glass-card p-md rounded-xl shadow-sm border border-outline-variant/30">
+<div class="flex flex-col gap-4">
+<div>
+<label class="block font-label-sm text-label-sm mb-2 text-on-surface-variant">Nombre de la Tarjeta</label>
+<input class="w-full bg-white/50 border border-outline-variant rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none" placeholder="Ej: Invitación Boda Minimalista Eucalipto" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-sm text-label-sm mb-2 text-on-surface-variant">Categoría</label>
+<select class="w-full bg-white/50 border border-outline-variant rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none appearance-none">
+<option>Boda / Matrimonio</option>
+<option>Baby Shower</option>
+<option>Bautismo / Primera Comunión</option>
+<option>Quinceañera</option>
+<option>Cumpleaños Infantil</option>
+</select>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div>
+<label class="block font-label-sm text-label-sm mb-2 text-on-surface-variant">Precio Base</label>
+<input class="w-full bg-white/50 border border-outline-variant rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary outline-none" placeholder="0.00" type="number"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm mb-2 text-on-surface-variant">Precio Premium</label>
+<input class="w-full bg-white/50 border border-outline-variant rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary outline-none" placeholder="0.00" type="number"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Canva Links Section -->
+<div class="glass-card p-md rounded-xl shadow-sm border border-outline-variant/30">
+<h3 class="font-h3 text-h3 mb-6 text-primary flex items-center gap-2">
+<span class="material-symbols-outlined">link</span> Enlaces de Canva
+                        </h3>
+<div class="space-y-6">
+<div class="relative group">
+<label class="block font-label-sm text-label-sm mb-2 text-on-surface-variant">Enlace de Plantilla (Edición)</label>
+<div class="flex items-center gap-3 bg-white/50 border border-outline-variant rounded-lg px-4 py-3 focus-within:ring-2 focus-within:ring-primary">
+<span class="material-symbols-outlined text-slate-400">edit_note</span>
+<input class="w-full bg-transparent outline-none" placeholder="https://www.canva.com/design/..." type="url" value="https://www.canva.com/design/DAE_placeholder_link"/>
+</div>
+<p class="mt-2 text-xs text-slate-500 italic">Instrucciones: En Canva, ve a "Compartir" &gt; "Más" &gt; "Enlace de plantilla". Este es el enlace que recibirá el cliente para editar su propia copia.</p>
+</div>
+<div class="relative group">
+<label class="block font-label-sm text-label-sm mb-2 text-on-surface-variant">Enlace de Visualización (Preview)</label>
+<div class="flex items-center gap-3 bg-white/50 border border-outline-variant rounded-lg px-4 py-3 focus-within:ring-2 focus-within:ring-primary">
+<span class="material-symbols-outlined text-slate-400">visibility</span>
+<input class="w-full bg-transparent outline-none" placeholder="https://www.canva.com/design/view/..." type="url"/>
+</div>
+<p class="mt-2 text-xs text-slate-500 italic">Instrucciones: En Canva, ve a "Compartir" &gt; "Enlace de solo lectura". Se usará para que los clientes vean la invitación en vivo antes de comprar.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Media & Actions -->
+<div class="md:col-span-4 flex flex-col gap-md">
+<!-- Image Upload Area -->
+<div class="glass-card p-md rounded-xl shadow-sm border border-outline-variant/30 text-center">
+<label class="block font-label-sm text-label-sm mb-4 text-on-surface-variant text-left">Imagen de Portada (2:3)</label>
+<div class="border-2 border-dashed border-outline-variant rounded-xl p-8 flex flex-col items-center justify-center cursor-pointer hover:border-primary hover:bg-primary/5 transition-all group">
+<span class="material-symbols-outlined text-4xl text-slate-300 group-hover:text-primary mb-4">cloud_upload</span>
+<p class="text-sm font-medium text-slate-600">Arrastra tu imagen aquí</p>
+<p class="text-xs text-slate-400 mt-1">PNG, JPG hasta 5MB</p>
+<input class="hidden" type="file"/>
+</div>
+<!-- Preview Placeholder -->
+<div class="mt-4 aspect-[2/3] w-full rounded-lg overflow-hidden bg-surface-container relative">
+<img class="w-full h-full object-cover opacity-40" data-alt="A sophisticated vertical invitation card template leaning against a textured plaster wall in a bright, sun-drenched studio. The invitation features elegant serif typography and delicate botanical illustrations in a soft sage green and gold palette. The mood is luxurious, festive, and professional, perfectly capturing a high-end wedding aesthetic. Soft morning light creates gentle shadows, highlighting the premium paper texture of the digital mock-up." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxWTwYHMnlp00aoKWP2LUtr64BI6GJ_FeW8upYQ4ORw3YEGPvi7tCF-DztnGQAeJ-mTmxcRiI2FXPlxk-BTNnjRuCvXo2SL_F17ZXMhVC7zvCgQErga2BDz7AtbqiZxLIE1I0xbVbz5vxVvZu7lvVCVCpTprzbX8jmRpTnd3sfbV-M7OqP8WbKnpLmlWXXtUtrOdTtDdN468vwg8p3tZmyz_DTWivKdVEZos-xtDh1UekaJybKFYXQyDgySEut92focvYMnSi_"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="bg-white/90 px-4 py-2 rounded-full text-xs font-bold text-primary shadow-sm">Vista Previa</span>
+</div>
+</div>
+</div>
+<!-- Pricing Rules Card -->
+<div class="bg-secondary-fixed p-md rounded-xl shadow-sm">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-on-secondary-fixed-variant">sell</span>
+<h4 class="font-label-sm text-on-secondary-fixed-variant">Estrategia de Precios</h4>
+</div>
+<ul class="text-xs text-on-secondary-fixed-variant space-y-2 opacity-80">
+<li class="flex gap-2"><span>•</span> El precio base es para descarga inmediata y edición por el cliente.</li>
+<li class="flex gap-2"><span>•</span> El precio premium incluye personalización manual realizada por Vivi.</li>
+</ul>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-3">
+<button class="w-full py-4 bg-primary-container text-on-primary-container rounded-xl font-cta text-cta hover:shadow-lg transition-all flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">publish</span> Publicar Plantilla
+                        </button>
+<button class="w-full py-4 border border-outline text-on-surface rounded-xl font-cta text-cta hover:bg-surface-container transition-all" type="button">
+                            Guardar Borrador
+                        </button>
+</div>
+</div>
+</form>
+</main>
+</div>
+<!-- Footer -->
+<footer class="bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 mt-12">
+<div class="max-w-[1200px] mx-auto py-8 px-6 flex flex-col md:flex-row justify-between items-center">
+<p class="font-serif text-xs text-slate-500 mb-4 md:mb-0">© 2024 log.vividigital Admin Portal</p>
+<div class="flex gap-6">
+<a class="font-serif text-xs text-slate-400 hover:text-slate-600 hover:underline decoration-violet-500 transition-opacity" href="#">Privacy Policy</a>
+<a class="font-serif text-xs text-slate-400 hover:text-slate-600 hover:underline decoration-violet-500 transition-opacity" href="#">Terms of Service</a>
+<a class="font-serif text-xs text-slate-400 hover:text-slate-600 hover:underline decoration-violet-500 transition-opacity" href="#">Support</a>
+</div>
+</div>
+</footer>
+</body></html>
